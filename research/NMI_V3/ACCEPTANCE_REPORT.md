@@ -9,7 +9,7 @@ Evidence: `CONFIGURATION_RESULTS/REPORT.md` (frozen test set, 120 base tasks, 9 
 |---|---|---|
 | A | literature (local evidence only; web blocked), code audit, protocol fixes, four-metric evaluator | DONE — `LITERATURE_AND_TRANSFER.md`, `CODE_AUDIT.md`, `FOUR_METRIC_DEFINITIONS.md`, `marl/v3/metrics.py` |
 | B | graph configuration (N, release, allocation, schedule), exact reference, configuration arms | DONE — validation (45) + frozen test (120) |
-| C | scheduling baselines (STPG, CCBS, BTPG-max, uncertainty-aware), high-conflict topologies, station keeping during holds | NOT RUN |
+| C | scheduling baselines (STPG, CCBS, uncertainty-aware switching), high-conflict configurations, station keeping during holds | PILOT DONE, TEST NOT RUN — validation pilot and frozen protocol in `COORDINATION_RESULTS/REPORT.md` and `EXPERIMENT_PLAN.md`; the 120-task test run is pending |
 | D–G | variable-size interaction-aware RL, predictor, ablations, multi-seed comparison incl. PAC-NMPC | NOT RUN (design in `LOCAL_INTERACTION_RL.md`) |
 | H | Fig. 1–6 and Extended Data | Fig. 2 drafted from Phase B (`research/figures/NMI_v3/`); others NOT RUN |
 | I | physical magnetic validation | NOT RUN — protocol only (`MAGNETIC_VALIDATION/PROTOCOL.md`) |
@@ -40,6 +40,12 @@ Evidence: `CONFIGURATION_RESULTS/REPORT.md` (frozen test set, 120 base tasks, 9 
   time-only plan has the same success and time.
 * Execution-time TPG has no measurable effect under the proposed configuration.
 * Adaptive N gives no outcome gain over a well-chosen fixed N; the gain is fewer clusters.
+* Phase C pilot (validation set, design decisions only): among the passage-order coordinators, nothing
+  separates `tpg`, `stpg`, `ccbs` and the measured-progress switching — identical on every metric of
+  both configuration sources, with 0 switches for nominal STPG and a 93% fallback rate for the adapted
+  CCBS. Only the in-corridor headway gate changes outcomes, and its first design livelocked
+  (success 64 → 27% on the crossing source). Seven iterations are recorded in
+  `COORDINATION_RESULTS/REPORT.md`.
 * First validation run (`*_v0_deadlock_bug.*`) used a planner that treated catheter transit > 60 s as a
   deadlock; it was discarded before the test run and kept for the record. A later fix (catheter speed
   read from the planner instance) does not change results at the registered speed; re-execution of

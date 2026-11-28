@@ -1,7 +1,8 @@
 # V3 experiment plan
 
-Status: Phase A and Phase B registered 2026-11-28 **before** the validation and test runs.
-Phases C–I are planned, not run (see `ACCEPTANCE_REPORT.md`).
+Status: Phase A and Phase B registered 2026-11-28 **before** the validation and test runs; Phase C
+registered 2026-11-28 after its validation pilot and before its test run. Phases D–I are planned, not
+run (see `ACCEPTANCE_REPORT.md`).
 
 ## Phase B: autonomous configuration with a fixed local controller
 
@@ -64,6 +65,61 @@ repeated runs are identical; variability comes from tasks.
 **Not tuned.** w_wait = 1, w_risk = 0.5, ε = 0.10 and all deployment parameters are fixed in
 `configs/v3/assumptions.json` before the validation run. Sensitivity to these values is reported on
 the validation set only.
+
+## Phase C: temporal coordination at execution with a fixed configuration
+
+Status: registered 2026-11-28 after the validation pilot (`COORDINATION_RESULTS/REPORT.md`) and
+**before** the test run.
+
+**Question.** Once the configuration is fixed, does the coordination layer (passage order plus the
+in-corridor headway gate, with station keeping during holds) reduce spacing violations and conflicts
+without costing success or mission time?
+
+**Fixed for every arm.** Everything Phase B fixed, plus: the configuration of each task is taken from a
+Phase B run and never re-planned; local controller = pure pursuit; hold mode = station keeping except in
+the `tpg_zero_hold` ablation; d_safe = 2 mm, headway radius d_safe + 0.8 mm, headway hold cap 5 s.
+
+**Task set (frozen).** The same 120 test base tasks as Phase B (set hash `3882f0f2bba18e2d…`), each run
+under two configuration sources: `ordinary` = the proposed Phase B configuration (optimised release),
+`shared` = the fixed root-release configuration (N = min(3, m)). The `crossing` source stays on the
+validation set: it is a diagnostic condition built to stress the gate, not a clinical configuration.
+
+**Arms** (coordination layer × hold mode; local controller identical). The proposed gate is
+`marl/v3/coordination.py:HeadwayGate` with d_hold = d_safe + 0.8 mm, d_min = d_safe, cap 5 s,
+give-up 20 s, escape `swap_then_exempt`, hysteresis `violation`, frozen from the pilot (v7).
+
+| arm | passage order | headway gate | hold | purpose |
+|---|---|---|---|---|
+| none | — | — | zero | no coordination (spacing shield only) |
+| tpg | offline release-aware TPG | — | station | reference |
+| tpg_zero_hold | offline TPG | — | zero | isolates station keeping |
+| stpg | switchable TPG, nominal, 2 s | — | station | published switching baseline (adapted) |
+| ccbs | continuous-time precedence search | — | station | published precedence baseline (adapted) |
+| proposed_no_headway | measured-progress switching, 1 s, 2 s hysteresis | — | station | isolates the headway gate |
+| **proposed** | measured-progress switching | frozen gate (v7) | station | full coordination layer |
+| abl_hw_instant | measured-progress switching | no engagement clock (`proposed:instant`) | station | isolates keeping an engagement across steps |
+| abl_hw_swap_only | measured-progress switching | caps only swap, never give up (`proposed:swap_only`) | station | isolates the give-up escape |
+| abl_hw_unbounded | measured-progress switching | no cap (`proposed:unbounded`) | station | the pilot v1 rule, kept to show the livelock on the test set |
+
+**Pre-registered hypotheses** (per source, paired by `base_task_hash`, reference = `tpg`)
+
+| id | metric | hypothesis | minimal meaningful effect |
+|---|---|---|---|
+| HC1 | tasks with an executed spacing violation | proposed < tpg | −5 percentage points |
+| HC2 | spacing violation (pair·s) | proposed < tpg | −0.2 pair·s paired mean |
+| HC3 | T_last (deadline-scored) | proposed not worse than tpg | upper 95% bound < +10 s |
+| HC4 | success | proposed not worse than tpg | lower 95% bound > −5 percentage points |
+| HC5 | hold drift (mm, proposed vs tpg_zero_hold), on tasks where both arms hold for ≥ 1 s (INCONCLUSIVE if fewer than 10 such tasks in a source) | station keeping < zero command | −0.1 mm |
+
+Verdicts as in Phase B: for HC1, HC2 and HC5, PASS if the 95% interval of the paired difference excludes
+zero in the hypothesised direction and the point estimate reaches the minimal effect; for the two
+non-inferiority hypotheses HC3 and HC4, PASS if the interval stays inside the margin. The three
+headway ablations and the two published baselines are reported with the same intervals and are not used
+for verdicts.
+
+**Statistics.** As Phase B: paired differences per base task against `tpg` within each source, 95%
+two-level bootstrap intervals (territories, then tasks; 4,000 replicates), exact McNemar for binary
+outcomes. One execution per (task, source, arm).
 
 ## Known limits of Phase B
 

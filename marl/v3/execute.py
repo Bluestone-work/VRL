@@ -34,7 +34,13 @@ def release_aware_tpg(env, tours, station_path, d_min, release_s):
                            release_offsets=release_s)
 
 
-def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=False, local='pursuit'):
+def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=False, local='pursuit',
+                      coordination=None, hold_mode='zero', controller_factory=None, latency_steps=1,
+                      variation=None, wall_projection=True):
+    """coordination in {none, tpg, stpg, ccbs, proposed} (default: tpg if tpg else none);
+    hold_mode 'zero' (legacy zero command) or 'station' (PI position hold);
+    controller_factory(ep, ctx) -> callable(ep, est, targets, rule, hold) giving local commands
+    before wall projection (default: SettleGuard on the pursuit rule)."""
     from scripts.benchmark_lysis import LysisEpisode, SettleGuard
     from marl.deployable_sensing import DeployableConfig
     from marl.vessel_sdf import VesselSDF, project_local_commands
@@ -49,9 +55,11 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
     started = time.monotonic()
     ep = LysisEpisode(n, task.anatomy, task.seed, horizon=deadline, d_min=d_safe, sensing='image', shield=shield,
                       tpg=False, navigation=True, flow_inlet_mm_s=flow, dynamic_obstacle_count=task.obstacles,
-                      sense_cfg=DeployableConfig(latency_steps=1), env_factory=scene.env_factory(config.release_stations))
-    if task.variation > 0:
-        attach_variation(ep, task.variation, pulsatile, int(cfg['resources']['n_max']))
+                      sense_cfg=DeployableConfig(latency_steps=int(latency_steps)),
+                      env_factory=scene.env_factory(config.release_stations))
+    var_s = task.variation if variation is None else float(variation)
+    if var_s > 0:
+        attach_variation(ep, var_s, pulsatile, int(cfg['resources']['n_max']))
     env = ep.env
     tours = [list(t) for t in config.tours]
     owner = [None] * len(scene.targets)
@@ -60,13 +68,29 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
             owner[t] = i
     if any(o is None for o in owner):
         raise ValueError('configuration does not cover every target')
-    coord = None
-    if tpg and n > 1:
+    from marl.v3.coordination import StationKeeper, build, predicted_acyclic
+    coordination = coordination or ('tpg' if tpg else 'none')
+    rel = [x if x is not None else 0. for x in config.release_times]
+    coord = sched = None
+    acyclic = True
+    if coordination != 'none' and n > 1:
         _, station_path = ep.bm._station_paths(env)
-        rel = [x if x is not None else 0. for x in config.release_times]
-        coord = release_aware_tpg(env, tours, station_path, d_safe, rel)
+        coord, sched = build(coordination, env, tours, station_path, d_safe, rel, deadline)
         ep.coord = coord
-    guard = SettleGuard(ep)
+        acyclic = predicted_acyclic(coord, rel)
+    keeper = StationKeeper(n, float(env.config.control_dt_s))
+    hold_anchor = np.full((n, 3), np.nan); drift_int = np.zeros(n); drift_max = np.zeros(n); held_s = np.zeros(n)
+    ctx = dict(tours=tours, release_stations=list(config.release_stations), release_times=rel, d_safe=d_safe,
+               deadline=deadline, n_targets=len(scene.targets))
+    controller = controller_factory(ep, ctx) if controller_factory is not None else SettleGuard(ep)
+    from marl.v3.vessel_graph import VesselGraph
+    _vg = VesselGraph(env) if (coordination == 'proposed' and n > 1) else None  # headway needs depths
+
+    def sched_depth(est):
+        return [float(_vg.depth[int(st)]) if _vg is not None else 0. for st in est.station]
+
+    def finished_mask():
+        return next_index >= np.asarray([len(t) for t in tours])
     sdf = VesselSDF(ep.sensor)
     rec = FourMetricRecorder(n, len(scene.targets), d_safe=d_safe, body_radius=float(env.config.robot_radius_mm),
                              deadline=deadline, tol=tol, target_owner=owner)
@@ -94,29 +118,61 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
         ep.navigation_targets = np.where(targets >= 0, targets, current)
         safe_targets = np.where(targets >= 0, targets, current)
         rule = ep.ctl.act(safe_targets, est)
+        if sched is not None:
+            sched.update(t_now, env.active[:n].copy())
         hold = coord.gate(est.pos, est.active) if coord is not None else np.zeros(n, bool)
-        hold = np.asarray(hold, bool).copy()
-        guarded = guard(ep, est, safe_targets, rule, hold)
+        hold = np.asarray(hold, bool).copy() & env.active[:n]
+        ctx.update(delivered=next_index >= np.asarray([len(t) for t in tours]), current=current.copy(),
+                   hold=hold.copy(), t=t_now)
+        guarded = np.asarray(controller(ep, est, safe_targets, rule, hold), float)
         frames = ep.ctl.frames(est)
-        local, _ = project_local_commands(guarded, est, targets, hold, frames, sdf, ep.ctl.body)
+        if sched is not None and getattr(sched, 'headway', None) is not None:
+            depth = sched_depth(est)
+            can_block = ~finished_mask()                 # a parked, delivered cluster never blocks
+            extra = sched.headway.extra_hold(est, frames, guarded, lambda i: depth[i], t_now, can_block) & can_block
+            hold |= extra & env.active[:n]
+            ctx['hold'] = hold.copy()
+        station = hold & (hold_mode == 'station')
+        for i in range(n):
+            if station[i]:
+                guarded[i] = frames[i] @ keeper.command(i, est.pos[i])
+            else:
+                keeper.release(i)
+        gate_mask = hold & ~station                 # zero-command holds only
+        if wall_projection:
+            local, _ = project_local_commands(guarded, est, targets, gate_mask, frames, sdf, ep.ctl.body)
+        else:
+            local = np.clip(guarded, -1., 1.)
+            local[gate_mask | (targets < 0) | ~est.active] = 0.
         # per-cluster wall rewrite flags (project_local_commands only returns a count)
         pre = np.clip(np.asarray(guarded, float), -1., 1.)
-        wall_rw = np.array([bool(est.active[i] and not hold[i] and targets[i] >= 0 and
+        wall_rw = np.array([bool(est.active[i] and not gate_mask[i] and targets[i] >= 0 and
                                  np.linalg.norm(pre[i] - local[i]) > 1e-6) for i in range(n)])
-        pre_shield = local.copy(); pre_shield[hold] = 0.
+        pre_shield = local.copy(); pre_shield[gate_mask] = 0.
         active_before = env.active[:n].copy()
-        done_env, out = ep.step(est, local, hold)
+        done_env, out = ep.step(est, local, gate_mask)
         shield_changed = np.linalg.norm(ep.prev_local - pre_shield, axis=1) > 1e-9
         info = ep.info
         dt = float(info['step_duration_s']); t_now = float(env.elapsed_s)
         _, lumen, radial, _ = env.transport.coordinates(env.positions_mm[:n], env.edges[:n], env.solution)
         clearance = lumen - radial - env.body_radius[:n]
+        P_true = env.positions_mm[:n]
+        for i in range(n):
+            if hold[i] and env.active[i]:
+                if not np.isfinite(hold_anchor[i]).all():
+                    hold_anchor[i] = P_true[i]
+                d = float(np.linalg.norm(P_true[i] - hold_anchor[i]))
+                drift_int[i] += d * dt; drift_max[i] = max(drift_max[i], d); held_s[i] += dt
+            else:
+                hold_anchor[i] = np.nan
         dist = env._target_distances()[np.arange(n), current]
+        newly = np.zeros(n)
         for i in range(n):
             if next_index[i] >= len(tours[i]) or not env.active[i]:
                 continue
             if np.isfinite(dist[i]) and dist[i] <= tol:
                 rec.mark_arrival(int(tours[i][next_index[i]]), t_now)
+                newly[i] += 1.
                 next_index[i] += 1
                 if next_index[i] < len(tours[i]):
                     current[i] = tours[i][next_index[i]]
@@ -127,6 +183,9 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
                    lost_now=out['lost'], clearance=clearance, hold=hold, shield_changed=shield_changed,
                    wall_rewritten=wall_rw, cmd_world=ep.sent_world, actual_velocity=env.velocity_mm_s,
                    delivered_mask=delivered_mask)
+        if hasattr(controller, 'after_step'):
+            ctx.update(current=current.copy())
+            controller.after_step(ep, out, info, ctx, newly)
         if trace is not None:
             trace.append(dict(t=t_now, pos=env.positions_mm[:n].round(4).tolist(), active=env.active[:n].tolist(),
                               parked=env.parked.tolist(), hold=hold.tolist(), shield=shield_changed.tolist(),
@@ -142,7 +201,25 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
     sp = ep.spacing.summary()
     summary = rec.summary(substep_violation_pair_s=float(sp['spacing_violation_pair_s']))
     summary.update(seconds=float(time.monotonic() - started), elapsed_s=float(env.elapsed_s),
-                   tpg=bool(coord is not None), shield=bool(shield), local=local,
-                   tpg_zones=len(coord.zones) if coord is not None else 0)
+                   tpg=bool(coord is not None), shield=bool(shield), local=local, coordination=coordination,
+                   hold_mode=hold_mode, latency_steps=int(latency_steps), variation_strength=float(var_s),
+                   wall_projection=bool(wall_projection),
+                   tpg_zones=len(coord.zones) if coord is not None else 0,
+                   schedule_acyclic=bool(acyclic),
+                   schedule_switches=int(getattr(sched, 'switches', 0)) if sched is not None else 0,
+                   headway_holds=int(sched.headway.holds) if getattr(sched, 'headway', None) is not None else 0,
+                   headway_timeouts=int(sched.headway.timeouts) if getattr(sched, 'headway', None) is not None else 0,
+                   headway_chained_drops=int(sched.headway.chained) if getattr(sched, 'headway', None) is not None else 0,
+                   headway_holds_in_violation=int(sched.headway.holds_in_violation) if getattr(sched, 'headway', None) is not None else 0,
+                   headway_given_up=int(sched.headway.given_up) if getattr(sched, 'headway', None) is not None else 0,
+                   schedule_solves=int(getattr(sched, 'solves', 0)) if sched is not None else 0,
+                   schedule_predicted_deadlocks=int(getattr(sched, 'predicted_deadlocks', 0)) if sched is not None else 0,
+                   ccbs_fallback_to_tpg=bool(getattr(sched, 'fallback_to_tpg', False)),
+                   hold_drift_mean_mm=float(drift_int.sum() / held_s.sum()) if held_s.sum() > 0 else None,
+                   hold_drift_max_mm=float(drift_max.max()) if held_s.sum() > 0 else None)
+    if hasattr(controller, 'finish'):
+        controller.trajectories = controller.finish(summary)
+        summary.update(candidate_counts=getattr(controller, 'choice_counts', np.zeros(0)).tolist(),
+                       decision_time_s=float(getattr(controller, 'decide_time', 0.)))
     ep.close()
     return summary, trace

@@ -32,3 +32,33 @@ $PY scripts/make_nmi_figures_v3.py --out research/figures/NMI_v3 --only fig2
 The runner is resumable: it skips (base_task_hash, arm) pairs already present without an error.
 Every row stores the git commit, `assumptions_version`, `base_task_hash` and `configuration_hash`.
 Runtime on 18 worker processes: validation ≈ 35 min, test ≈ 2 h.
+
+## Phase C validation pilot (design decisions; see COORDINATION_RESULTS/REPORT.md)
+
+```bash
+# high-conflict configuration source
+python scripts/v3/build_crossing_configs.py --tasks research/NMI_V3/CONFIGURATION_RESULTS/tasks_validation.json \
+  --out research/NMI_V3/COORDINATION_RESULTS/crossing_configs_validation.jsonl
+
+# coordination arms on the root-release (shared) and crossing configuration sources
+python scripts/v3/run_coordination_experiments.py --tasks research/NMI_V3/CONFIGURATION_RESULTS/tasks_validation.json \
+  --phase-b-runs research/NMI_V3/CONFIGURATION_RESULTS/validation_runs.jsonl \
+  --plan 'shared:tpg,tpg_zero_hold,proposed,proposed_no_headway' --source-arm shared=fixedN3_root \
+  --out research/NMI_V3/COORDINATION_RESULTS/validation_pilot.jsonl
+python scripts/v3/run_coordination_experiments.py --tasks research/NMI_V3/CONFIGURATION_RESULTS/tasks_validation.json \
+  --phase-b-runs research/NMI_V3/COORDINATION_RESULTS/crossing_configs_validation.jsonl \
+  --plan 'crossing:none,tpg,tpg_zero_hold,stpg,ccbs,proposed,proposed_no_headway' --source-arm crossing=crossing \
+  --out research/NMI_V3/COORDINATION_RESULTS/validation_pilot.jsonl
+
+python scripts/v3/summarize_coordination.py --runs <runs.jsonl> --out <summary.json> --reference tpg
+```
+
+`validation_pilot.jsonl` holds the first headway design (v1). The iterations are
+`validation_pilot_headway_v{2..7}.jsonl`, arm `proposed` in each; v7 is the frozen design and equals
+the current default. Iterations v2-v6 are reproducible through the gate flags (`marl/v3/coordination.py:build`):
+v2/v3 = `proposed:one_band,instant`, v4 = `proposed:instant,swap_only`, v5 = `proposed:sticky,swap_only`,
+v6 = `proposed:swap_only`. (With `instant` the engagement clock resets every step, so the cap never
+fires and the escape flag makes no difference — v2 and v3 are the same run.) The v1 rule is **not**
+reachable by flags: it predates the chain rule and the parked-blocker exclusion, which are
+unconditional in the current gate. Its rows stay in `validation_pilot.jsonl` as the record, and
+`proposed:unbounded` is the closest arm the current code can run (no cap, everything else on).

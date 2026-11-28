@@ -538,3 +538,56 @@ class Planner:
                                         logs={str(k): v for k, v in logs.items()}, sim_calls=self.sim_calls,
                                         epsilon=self.eps, n_candidates=ks))
         return cfg
+
+
+def crossing_configuration(planner, k, min_violation_s=2., min_travel_mm=5., cap=4000):
+    """Pre-defined high-conflict condition for Phase C: the best-bound configuration with k clusters
+    whose plan, executed WITHOUT coordination on the planning model, violates d_safe for at least
+    min_violation_s after both clusters have travelled min_travel_mm from their release points
+    (a merge or crossing downstream, which a TPG can gate).  Returns (Configuration or None, log)."""
+    t0 = time.monotonic()
+    cands = []
+    for tours in ordered_tour_sets(planner.m, k):
+        for nodes in itertools.product(*planner._node_options(tours, 'optimized')):
+            for order in itertools.permutations(range(k)):
+                T, R, _ = planner.free_completion(tours, list(nodes), list(order))
+                cands.append((T, tours, list(nodes), list(order)))
+    cands.sort(key=lambda x: x[0])
+    checked = 0
+    for T, tours, nodes, order in cands[:cap]:
+        checked += 1
+        dense = [planner._dense(nodes[c], tours[c]) for c in range(k)]
+        rel = planner.release_times([nodes[c] for c in order]); r = np.empty(k); r[list(order)] = rel
+        steps = int(np.ceil(planner.deadline / planner.dt))
+        viol = 0.
+        for step in range(steps):
+            t = step * planner.dt
+            pos = []
+            for c in range(k):
+                kk = int((t - r[c]) / planner.dt)
+                if kk < 0:
+                    pos.append(None); continue
+                P = dense[c][0]
+                pos.append((P[min(kk, len(P) - 1)], float(np.linalg.norm(P[min(kk, len(P) - 1)] - P[0]))))
+            for a in range(k):
+                for b in range(a + 1, k):
+                    if pos[a] is None or pos[b] is None:
+                        continue
+                    if pos[a][1] >= min_travel_mm and pos[b][1] >= min_travel_mm and \
+                            np.linalg.norm(pos[a][0] - pos[b][0]) < planner.d_safe:
+                        viol += planner.dt
+        if viol >= min_violation_s:
+            pred, routes = planner.predicted(tours, nodes, order)
+            cath = planner.release_times([nodes[c] for c in order])
+            planned = list(pred['release_times_pred'])
+            for pos_, c in enumerate(order):
+                if planned[c] is None:
+                    planned[c] = cath[pos_]
+            cfg = Configuration(method='crossing', n=k, tours=[list(map(int, t)) for t in tours],
+                                release_stations=[int(x) for x in nodes], release_order=[int(x) for x in order],
+                                release_times=[float(x) for x in planned], routes=[[int(s) for s in rt] for rt in routes],
+                                predicted=dict(pred, downstream_free_violation_s=viol), certificate='crossing_condition',
+                                planning_time_s=float(time.monotonic() - t0),
+                                search=dict(checked=checked, candidates=len(cands)))
+            return cfg, dict(checked=checked, candidates=len(cands), found=True)
+    return None, dict(checked=checked, candidates=len(cands), found=False)
