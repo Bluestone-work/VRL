@@ -39,3 +39,36 @@ order in which the local layer will be built and tested.
 
 The legacy result stands: on the v2 manifest IPPO equals pure pursuit in success and PAC-NMPC is better
 on held-out anatomies (84 vs 80 of 100, less wall contact).
+
+## Registered protocol for D3-D5 and E (2026-11-29, before any training run)
+
+**Scenes and configurations.** Training uses the dev split only (120 base tasks, seeds 3100000000+,
+set hash `550f6ceb0fbdc82d`) with the Phase B planner's `proposed` configuration for each task, so
+N = 1..4 as the planner chose (N = 1 for 51 tasks, 2 for 28, 3 for 18, 4 for 4). The trainer refuses to
+start if any training task hash appears in the validation or test sets
+(`scripts/v3/train_local_rl.py --holdout-sets`). Per episode: image latency sampled from {1, 2, 3}
+control steps, patient-level variation from [0.5, 1.0]. Coordination layer = `proposed:swap_only`, the
+rule re-frozen on this same split (`EXPERIMENT_PLAN.md` Phase C addendum).
+
+**Algorithm.** PPO on candidate selection every 5 control steps: clip 0.2, 4 epochs per iteration,
+minibatch 256, lr 3e-4, entropy 0.01, value 0.5, grad-norm 0.5; duration-weighted GAE
+(`marl.measured_marl.temporal_gae`, gamma 0.995 and lambda 0.95 per control step). The chosen command
+passes the unchanged safety layer, and candidate 0 is the classical guarded pursuit command, so a
+policy that always picks it reproduces the pursuit arm exactly (`tests/test_v3_local_rl.py`).
+
+**Pilot budget (Phase E).** 40 iterations x 12 episodes = 480 episodes per run, 3 seeds per variant,
+eight variants: full, no_prediction, no_sigma, no_neighbours, no_interaction_reward, no_history,
+no_randomisation, fixed_size. Training curves and the pilot decision are reported on the dev split; no
+pilot number is a result.
+
+**What the pilot decides, and the rule, fixed now.** A variant is carried to Phase F only if, over its
+3 seeds in the last 5 iterations, it beats the pursuit arm on the same configurations in mean success
+by at least 2 percentage points without raising the mean spacing violation. If no variant clears that
+bar, Phase D-G report the negative result: candidate selection on top of the classical controller does
+not improve the local layer, and the rule-based controller stays.
+
+**D4 gate for the action-conditioned predictor.** The v2 predictor checkpoints are not reusable (their
+input is the v2 observation; V3 needs 15 map/motion features plus the candidate command), so the
+ensemble is trained on V3 dev rollouts. It is only wired into the policy if, on held-out dev rollouts,
+the displacement RMSE is below that of the online least-squares estimate and the 2-sigma interval
+covers 80-98% of outcomes; inference time per decision is reported either way.

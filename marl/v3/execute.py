@@ -140,17 +140,17 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
                 keeper.release(i)
         gate_mask = hold & ~station                 # zero-command holds only
         if wall_projection:
-            local, _ = project_local_commands(guarded, est, targets, gate_mask, frames, sdf, ep.ctl.body)
+            cmd, _ = project_local_commands(guarded, est, targets, gate_mask, frames, sdf, ep.ctl.body)
         else:
-            local = np.clip(guarded, -1., 1.)
-            local[gate_mask | (targets < 0) | ~est.active] = 0.
+            cmd = np.clip(guarded, -1., 1.)
+            cmd[gate_mask | (targets < 0) | ~est.active] = 0.
         # per-cluster wall rewrite flags (project_local_commands only returns a count)
         pre = np.clip(np.asarray(guarded, float), -1., 1.)
         wall_rw = np.array([bool(est.active[i] and not gate_mask[i] and targets[i] >= 0 and
-                                 np.linalg.norm(pre[i] - local[i]) > 1e-6) for i in range(n)])
-        pre_shield = local.copy(); pre_shield[gate_mask] = 0.
+                                 np.linalg.norm(pre[i] - cmd[i]) > 1e-6) for i in range(n)])
+        pre_shield = cmd.copy(); pre_shield[gate_mask] = 0.
         active_before = env.active[:n].copy()
-        done_env, out = ep.step(est, local, gate_mask)
+        done_env, out = ep.step(est, cmd, gate_mask)
         shield_changed = np.linalg.norm(ep.prev_local - pre_shield, axis=1) > 1e-9
         info = ep.info
         dt = float(info['step_duration_s']); t_now = float(env.elapsed_s)
@@ -201,7 +201,8 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
     sp = ep.spacing.summary()
     summary = rec.summary(substep_violation_pair_s=float(sp['spacing_violation_pair_s']))
     summary.update(seconds=float(time.monotonic() - started), elapsed_s=float(env.elapsed_s),
-                   tpg=bool(coord is not None), shield=bool(shield), local=local, coordination=coordination,
+                   tpg=bool(coord is not None), shield=bool(shield), coordination=coordination,
+                   local=str(local), controller=type(controller).__name__,
                    hold_mode=hold_mode, latency_steps=int(latency_steps), variation_strength=float(var_s),
                    wall_projection=bool(wall_projection),
                    tpg_zones=len(coord.zones) if coord is not None else 0,
