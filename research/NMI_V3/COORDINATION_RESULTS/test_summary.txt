@@ -1,0 +1,59 @@
+rows 2400 errors 0
+| source | arm | n | success % | safe % | T_last s | conflict % | viol pair·s | lost % | hold robot·s | deadlock % | hold drift mm | drift max p90 | acyclic | switches |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ordinary | abl_hw_instant | 120 | 80.8 | 62.5 | 140.8 | 0.0 | 0.0 | 7.5 | 1.0 | 0.0 | 0.087 | 0.3 | 1.00 | 0.0 |
+| ordinary | abl_hw_swap_only | 120 | 80.8 | 62.5 | 141.1 | 0.0 | 0.0 | 7.5 | 4.4 | 0.0 | 0.099 | 0.33 | 1.00 | 0.0 |
+| ordinary | abl_hw_unbounded | 120 | 80.8 | 62.5 | 141.1 | 0.0 | 0.0 | 7.5 | 4.4 | 0.8 | 0.107 | 0.31 | 1.00 | 0.0 |
+| ordinary | ccbs | 120 | 81.7 | 62.5 | 139.5 | 0.0 | 0.0 | 8.3 | 1.7 | 0.0 | 0.166 | 0.32 | 1.00 | 0.0 |
+| ordinary | none | 120 | 80.8 | 62.5 | 140.2 | 0.0 | 0.0 | 7.5 | 0.0 | 0.0 | — | — | 1.00 | 0.0 |
+| ordinary | proposed | 120 | 80.8 | 62.5 | 140.9 | 0.0 | 0.0 | 7.5 | 1.3 | 0.0 | 0.105 | 0.3 | 1.00 | 0.0 |
+| ordinary | proposed_no_headway | 120 | 80.8 | 62.5 | 140.3 | 0.0 | 0.0 | 7.5 | 0.9 | 0.0 | 0.161 | 0.32 | 1.00 | 0.0 |
+| ordinary | stpg | 120 | 81.7 | 62.5 | 139.5 | 0.0 | 0.0 | 8.3 | 1.4 | 0.0 | 0.16 | 0.32 | 1.00 | 0.0 |
+| ordinary | tpg | 120 | 81.7 | 62.5 | 139.5 | 0.0 | 0.0 | 8.3 | 1.4 | 0.0 | 0.16 | 0.32 | 1.00 | 0.0 |
+| ordinary | tpg_zero_hold | 120 | 81.7 | 62.5 | 139.1 | 0.0 | 0.0 | 7.5 | 0.6 | 0.0 | 0.486 | 1.21 | 1.00 | 0.0 |
+| shared | abl_hw_instant | 120 | 59.2 | 45.8 | 188.7 | 10.8 | 1.7 | 22.5 | 14.6 | 0.0 | 0.019 | 0.27 | 1.00 | 0.0 |
+| shared | abl_hw_swap_only | 120 | 59.2 | 45.8 | 189.5 | 9.2 | 0.8 | 16.7 | 28.0 | 0.0 | 0.041 | 0.43 | 1.00 | 0.0 |
+| shared | abl_hw_unbounded | 120 | 59.2 | 45.8 | 190.1 | 9.2 | 0.9 | 15.8 | 28.9 | 3.3 | 0.045 | 0.48 | 1.00 | 0.0 |
+| shared | ccbs | 120 | 58.3 | 42.5 | 193.8 | 20.8 | 1.7 | 20.8 | 2.3 | 0.8 | 0.517 | 1.13 | 1.00 | 0.0 |
+| shared | none | 120 | 58.3 | 42.5 | 193.8 | 20.8 | 1.7 | 20.8 | 0.0 | 0.0 | — | — | 1.00 | 0.0 |
+| shared | proposed | 120 | 59.2 | 45.8 | 190.1 | 12.5 | 1.1 | 18.3 | 10.9 | 0.0 | 0.041 | 0.41 | 1.00 | 0.0 |
+| shared | proposed_no_headway | 120 | 58.3 | 42.5 | 193.8 | 20.8 | 1.7 | 20.8 | 0.0 | 0.0 | — | — | 1.00 | 0.0 |
+| shared | stpg | 120 | 58.3 | 42.5 | 193.8 | 20.8 | 1.7 | 20.8 | 0.0 | 0.0 | — | — | 1.00 | 0.0 |
+| shared | tpg | 120 | 58.3 | 42.5 | 193.8 | 20.8 | 1.7 | 20.8 | 2.3 | 0.8 | 0.517 | 1.13 | 1.00 | 0.0 |
+| shared | tpg_zero_hold | 120 | 58.3 | 42.5 | 193.8 | 20.8 | 1.7 | 20.8 | 0.1 | 0.0 | 0.653 | 1.31 | 1.00 | 0.0 |
+ordinary|abl_hw_instant-tpg {'success': (-0.008, -0.033, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (1.313, 0.0, 4.296), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+ordinary|abl_hw_swap_only-tpg {'success': (-0.008, -0.033, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (1.668, 0.0, 4.681), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+ordinary|abl_hw_unbounded-tpg {'success': (-0.008, -0.033, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (1.666, 0.0, 4.681), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+ordinary|ccbs-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.077, 0.0, 0.387), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+ordinary|none-tpg {'success': (-0.008, -0.033, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.689, -0.673, 3.457), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+ordinary|proposed-tpg {'success': (-0.008, -0.033, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (1.413, 0.0, 4.459), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+ordinary|proposed_no_headway-tpg {'success': (-0.008, -0.033, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.864, 0.0, 3.457), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+ordinary|stpg-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.0, 0.0, 0.0), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+ordinary|tpg_zero_hold-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (-0.402, -1.62, 0.018), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (-0.008, -0.033, 0.0)}
+shared|abl_hw_instant-tpg {'success': (0.008, -0.042, 0.067), 'safe_success': (0.033, -0.033, 0.108), 'T_last_deadline_scored_s': (-5.045, -17.86, 4.989), 'conflict': (-0.1, -0.208, 0.008), 'spacing_violation_pair_s': (0.01, -3.484, 3.658), 'lost_any': (0.017, -0.075, 0.108)}
+shared|abl_hw_swap_only-tpg {'success': (0.008, -0.042, 0.067), 'safe_success': (0.033, -0.033, 0.108), 'T_last_deadline_scored_s': (-4.322, -15.77, 5.31), 'conflict': (-0.117, -0.225, -0.025), 'spacing_violation_pair_s': (-0.935, -3.555, 0.569), 'lost_any': (-0.042, -0.134, 0.033)}
+shared|abl_hw_unbounded-tpg {'success': (0.008, -0.042, 0.067), 'safe_success': (0.033, -0.033, 0.108), 'T_last_deadline_scored_s': (-3.739, -14.312, 5.319), 'conflict': (-0.117, -0.217, -0.025), 'spacing_violation_pair_s': (-0.837, -3.424, 0.681), 'lost_any': (-0.05, -0.142, 0.025)}
+shared|ccbs-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.0, 0.0, 0.0), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+shared|none-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.0, 0.0, 0.0), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+shared|proposed-tpg {'success': (0.008, -0.042, 0.067), 'safe_success': (0.033, -0.033, 0.108), 'T_last_deadline_scored_s': (-3.736, -14.994, 5.484), 'conflict': (-0.083, -0.192, 0.025), 'spacing_violation_pair_s': (-0.63, -3.358, 0.853), 'lost_any': (-0.025, -0.117, 0.058)}
+shared|proposed_no_headway-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.0, 0.0, 0.0), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+shared|stpg-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.0, 0.0, 0.0), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+shared|tpg_zero_hold-tpg {'success': (0.0, 0.0, 0.0), 'safe_success': (0.0, 0.0, 0.0), 'T_last_deadline_scored_s': (0.0, 0.0, 0.0), 'conflict': (0.0, 0.0, 0.0), 'spacing_violation_pair_s': (0.0, 0.0, 0.0), 'lost_any': (0.0, 0.0, 0.0)}
+
+registered hypotheses, ordinary (proposed - tpg)
+| id | metric | difference [95% CI] | minimal effect | n | verdict |
+|---|---|---|---|---:|---|
+| HC1 | tasks with an executed spacing violation | +0.000 [+0.000, +0.000] | 0.05 | 120 | INCONCLUSIVE |
+| HC2 | spacing violation (pair.s) | +0.000 [+0.000, +0.000] | 0.2 | 120 | INCONCLUSIVE |
+| HC3 | T_last, non-inferiority margin +10 s | +1.413 [+0.000, +4.484] | 10.0 | 120 | PASS |
+| HC4 | success, non-inferiority margin -5 pp | -0.008 [-0.033, +0.000] | -0.05 | 120 | PASS |
+| HC5 | hold drift vs the zero-command hold | +nan [+nan, +nan] | 0.1 | 6 | INCONCLUSIVE |
+
+registered hypotheses, shared (proposed - tpg)
+| id | metric | difference [95% CI] | minimal effect | n | verdict |
+|---|---|---|---|---:|---|
+| HC1 | tasks with an executed spacing violation | -0.083 [-0.192, +0.025] | 0.05 | 120 | INCONCLUSIVE |
+| HC2 | spacing violation (pair.s) | -0.630 [-3.308, +0.863] | 0.2 | 120 | INCONCLUSIVE |
+| HC3 | T_last, non-inferiority margin +10 s | -3.736 [-14.993, +5.314] | 10.0 | 120 | PASS |
+| HC4 | success, non-inferiority margin -5 pp | +0.008 [-0.042, +0.067] | -0.05 | 120 | PASS |
+| HC5 | hold drift vs the zero-command hold | +nan [+nan, +nan] | 0.1 | 1 | INCONCLUSIVE |

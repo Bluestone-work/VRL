@@ -62,3 +62,18 @@ fires and the escape flag makes no difference — v2 and v3 are the same run.) T
 reachable by flags: it predates the chain rule and the parked-blocker exclusion, which are
 unconditional in the current gate. Its rows stay in `validation_pilot.jsonl` as the record, and
 `proposed:unbounded` is the closest arm the current code can run (no cap, everything else on).
+
+## Phase C frozen test run (results: COORDINATION_RESULTS/TEST_REPORT.md)
+
+```bash
+ARMS='none,tpg,tpg_zero_hold,stpg,ccbs,proposed_no_headway,proposed,abl_hw_instant,abl_hw_swap_only,abl_hw_unbounded'
+python scripts/v3/run_coordination_experiments.py \
+  --tasks research/NMI_V3/CONFIGURATION_RESULTS/tasks_test.json \
+  --phase-b-runs research/NMI_V3/CONFIGURATION_RESULTS/test_runs.jsonl \
+  --plan "ordinary:$ARMS;shared:$ARMS" \
+  --out research/NMI_V3/COORDINATION_RESULTS/test_runs.jsonl --workers 16 --timeout 3600
+python scripts/v3/summarize_coordination.py --runs research/NMI_V3/COORDINATION_RESULTS/test_runs.jsonl \
+  --out research/NMI_V3/COORDINATION_RESULTS/test_summary.json --hyp
+```
+
+2,400 executions, 0 errors, commit 40363725, 16 workers, about 25 min wall time.
