@@ -121,6 +121,28 @@ for verdicts.
 two-level bootstrap intervals (territories, then tasks; 4,000 replicates), exact McNemar for binary
 outcomes. One execution per (task, source, arm).
 
+### Phase C addendum: re-freezing the headway escape rule (registered 2026-11-28, before the run)
+
+The escape rule was chosen on the pilot's `crossing` source alone, which the frozen test run showed to
+be more conservative than ordinary configurations need (`COORDINATION_RESULTS/TEST_REPORT.md`). The
+reported Phase C results keep the arm that was registered; the rule used by Phases D-G is re-frozen
+here on the **dev split** (seeds 3100000000+, 120 base tasks, disjoint from validation and test — the
+test set has already been seen and cannot decide this).
+
+**Run.** The four escape variants — `proposed` (cap → swap → give up after 20 s), `abl_hw_swap_only`,
+`abl_hw_unbounded`, `abl_hw_instant` — on both configuration sources of the dev split, with the dev
+configurations planned by the same Phase B planner (`ordinary` = proposed arm, `shared` = fixedN3_root).
+
+**Selection rule, fixed before the numbers are seen.** Among variants that satisfy both guards on
+**both** sources —
+
+* success not worse than `tpg` by more than 2 percentage points, and
+* tasks with a deadlock not worse than `tpg` by more than 2 percentage points,
+
+pick the one with the lowest mean spacing violation (pair·s) summed over the two sources. Ties beyond
+0.05 pair·s go to the variant with fewer hold robot-seconds. If no variant satisfies the guards, the
+gate is reported as not usable by default and Phases D-G run with `tpg` as the coordination layer.
+
 ## Known limits of Phase B
 
 * The local controller is the rule-based pursuit, so Phase B measures the global layer only.

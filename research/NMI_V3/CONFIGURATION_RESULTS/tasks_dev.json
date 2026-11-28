@@ -1,0 +1,2588 @@
+{
+ "split": "dev",
+ "n_tasks": 120,
+ "excluded": [],
+ "tasks": [
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000000,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "2fa2d95847d3a0e69c4c3b0569a316d6dd156a5c4fc1c3a1483232b9f9e3c22e",
+   "targets": [
+    107,
+    41
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000001,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "67f50e428fecb9de6e78ca6a552b8b060ec6c23499ea4c0223dd48f6257e44ab",
+   "targets": [
+    93,
+    84
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000002,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "0112d302ef6934ac187162f5769dfcecdde27d0a76dae1d1e6372711547e6837",
+   "targets": [
+    109,
+    37,
+    86
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000003,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "b568f6d6f9c289e4c1631c1a3106896062e4407e36581b62cba4d47631a4555e",
+   "targets": [
+    80,
+    77,
+    73
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000004,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "afa58dd84114f9cbe7ceae8f63a7c57659f62275ffaa0bb3a09328f3a9ef7dd0",
+   "targets": [
+    103,
+    60,
+    7,
+    88
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000005,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "354fa05f5a355e299e08455b388e7d2575a71da778f3b527bcabfe39a3e997b9",
+   "targets": [
+    59,
+    45,
+    63,
+    50
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000006,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "75fa3d393a5e0624726ee716b4656a0104c7e9ddb406fbbe4be26a468836b5d3",
+   "targets": [
+    46,
+    103,
+    11,
+    74,
+    30
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "mca_m1_lvo",
+    "seed": 3100000007,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "776cd225fd621191ece24d00590d5b5bb72f1fa02c57cb032d6b4a5e4edce707",
+   "targets": [
+    37,
+    112,
+    29,
+    40,
+    21
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000008,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "614b1cdf595f3bae106dd09bfd15bde19c5a5b584bb686794d32752d126afb3b",
+   "targets": [
+    109,
+    58
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000009,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "bf46b4c9937a9ce13816ff04334dc6ee8b791d4192861ad550abdd3e790b6b57",
+   "targets": [
+    172,
+    163
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000010,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "048e715c6352f19357a0138ce80eef7efd79ecc212573330b7ed0f1eed3155d1",
+   "targets": [
+    163,
+    179,
+    6
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000011,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "50f95a05d19a187e7281b478e1f23adbfcd6d99fa1352b0a3f8db68537abffad",
+   "targets": [
+    174,
+    163,
+    166
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000012,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "8792738885faf0f2f7e89246ee4aaed16ed42dd57a6ddcee564c8cc93e18349f",
+   "targets": [
+    6,
+    165,
+    106,
+    46
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000013,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "6387331d93b2726de9a9d3aa26154bb85905bf3ee0f93f48e80f20a27f13292e",
+   "targets": [
+    179,
+    194,
+    197,
+    202
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000014,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "228bb4af39ff37f32289920026b140e6086990a17cf1be72859b0778540cebe8",
+   "targets": [
+    50,
+    117,
+    199,
+    15,
+    161
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "pulmonary_saddle",
+    "seed": 3100000015,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "780cc1ef8ae0f5f7d8ee58a0ff12d5fce3980dc2b47373dd0cb8c05b42bc08f1",
+   "targets": [
+    160,
+    62,
+    94,
+    139,
+    136
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000016,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "c019b56f409d82bc6ca3da5d8590c088c8d0a092d17559c0da1758446cf62542",
+   "targets": [
+    5,
+    22
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000017,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "e028e30d055aa7f8d42e07e322cd55583ea1b96233518aa750392bcc8ccd4d4e",
+   "targets": [
+    116,
+    21
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000018,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "97fd179d881b5bab0e659f2b15f096860c5ceeff557984fe759adbe1ff35a2cb",
+   "targets": [
+    138,
+    25,
+    5
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000019,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "005d0ac514d280c5b43c16dadee3388c123195c0e808a6337333b7753891f347",
+   "targets": [
+    147,
+    144,
+    134
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000020,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "b591a5f5b22fc25082d4f20b79429249ff9255ed674dd3cac7a0f7c8c0ebb6b6",
+   "targets": [
+    91,
+    4,
+    141,
+    121
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000021,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "ec4d4abe207bf32bda75c45ae474572a80839911e39de9b31eb01aea4f4046ec",
+   "targets": [
+    138,
+    78,
+    89,
+    130
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000022,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "613761074eb0a1e8a7fdaf7b5d40415ee452baf5e825f334da08ce67fe4d2f34",
+   "targets": [
+    5,
+    96,
+    129,
+    43,
+    118
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_lm_bifurcation",
+    "seed": 3100000023,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "faccb024ba610a31c8f300a60051eb906af6521cfe598d112228a5747c4186e2",
+   "targets": [
+    124,
+    108,
+    119,
+    111,
+    116
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000024,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "50e27f05891bae3f35d569e68f75cce4f842f48b476fde58ffdd121adf439230",
+   "targets": [
+    103,
+    50
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000025,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "3aff97b5cbd9ca279ad328500e734c5ee7f396556d37be655a333e72419d49de",
+   "targets": [
+    131,
+    115
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000026,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "391970857a66ab1b2face4474594514b35cd42802808892844500aebaa62a4cd",
+   "targets": [
+    150,
+    263,
+    170
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000027,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "9ae16878255b80c03e40ee847396163aac06b1d1957deb79b3ebeb6f4888c939",
+   "targets": [
+    136,
+    144,
+    140
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000028,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "51675722151d9abeb6239cd304177cd259f09517c4fe284bb2468ebdd75c1700",
+   "targets": [
+    88,
+    148,
+    242,
+    185
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000029,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f4256773b0fd558c789d86124c4de36199c078547fcd227bd9e2c9adab1f253f",
+   "targets": [
+    208,
+    223,
+    237,
+    241
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000030,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "4f5470fd07cac0623abb30a61a12b99f04ba183478443c42c6815d5cc6dbdedf",
+   "targets": [
+    161,
+    148,
+    250,
+    27,
+    244
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "iliac_may_thurner",
+    "seed": 3100000031,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "64f20e7e6fffd8ca6a867b380fc8007198fcbf23a430f19b7bcc230c862c40ca",
+   "targets": [
+    277,
+    268,
+    250,
+    271,
+    255
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000032,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "7751128530660fe6cd510cab02ea5e58ba3a15fc85ac0e520ee9ddb0f2719d22",
+   "targets": [
+    210,
+    56
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000033,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "a626b42902f651b9a3c3b0b0a4c062066503c43672681cdc3a0f5b5730fd3045",
+   "targets": [
+    90,
+    69
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000034,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "49e1f3c74a8b795cc0ae315d68863eebebc18113b29d0a07bd2b3c9da0cbe203",
+   "targets": [
+    194,
+    243,
+    61
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000035,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "9b49368be8a863b2b2783dc1d0c5716c3f98cdc00465c280afc5654a6dacdb63",
+   "targets": [
+    232,
+    248,
+    238
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000036,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "62bd295250d6292c243039198ae1913b1383cab6ac1af5bd906c05cb64932ef1",
+   "targets": [
+    271,
+    191,
+    248,
+    42
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000037,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "e08d04f844a0f3ad2b5cc6e87ceca862ff0286a0d236a3666346b755f01f19bb",
+   "targets": [
+    70,
+    104,
+    84,
+    111
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000038,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "bc6c634f8be59ec47a39614eaef078cb8c11d8a869c8501594f28f51b7779702",
+   "targets": [
+    93,
+    236,
+    201,
+    264,
+    41
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "popliteal_calf_dvt",
+    "seed": 3100000039,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "d81255551a331d8037486ee3e63c7055ef9009e04b267f199352c174a85fdbef",
+   "targets": [
+    234,
+    241,
+    248,
+    257,
+    244
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000040,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "ffaa1291815b9401a03449f9f5f80f7bea9d67361b1bb6e818869d3359879897",
+   "targets": [
+    14,
+    74
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000041,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "21fb7c894c796660381e3baeae0535541ce8edcbc0b56c9a18404b42adfe5642",
+   "targets": [
+    99,
+    86
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000042,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "12dbbeca01c8959c043e3fe71cac250ab7efe8b14aed65d29baeb29f15459acc",
+   "targets": [
+    12,
+    59,
+    78
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000043,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "7cb4920e9e8a1554746c2ed6a69944fdc5f6fefeda97993cb3ac3d1f83763675",
+   "targets": [
+    104,
+    61,
+    123
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000044,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "5a14e3367d886bbfdc97a1ac379c6532401b79a794a30528eed18e97d31bf07d",
+   "targets": [
+    23,
+    100,
+    62,
+    94
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000045,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "49a9c0b99360fa3ef2a6bdc4b3cecb3eb731bc5ad609009026abd996da15b237",
+   "targets": [
+    116,
+    101,
+    124,
+    111
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000046,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "4a9b302cd863038d4973382d9f226325c5bcbe3bf5476e305a98b9c585b94902",
+   "targets": [
+    80,
+    105,
+    68,
+    6,
+    99
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_siphon",
+    "seed": 3100000047,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "c5eba5bba1d6abafcffc5fcc42f4f06a6b3705429515b83824ea3bc812d62abd",
+   "targets": [
+    111,
+    126,
+    88,
+    119,
+    97
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000048,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "408f1ef1463e498240ca6e9631368b1c9fbe238c07aad2431d22fea2cb7e6f8a",
+   "targets": [
+    25,
+    112
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000049,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "211315969b76cc125966337f17997fa10841ac860d2d95e37b25167ef7ec3c3a",
+   "targets": [
+    111,
+    97
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000050,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "1827eff1979998423fa03f425524b0284ef597fe4eeb11886479281c1abe68ba",
+   "targets": [
+    5,
+    77,
+    17
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000051,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "7181948af0b2d8a495f9713ab9b2d0416d6b74e35db6d04d45af2a62b2a2c595",
+   "targets": [
+    67,
+    79,
+    75
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000052,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "bacf51e09a24634637ffd9909dce8eb0685e0f1b5e3f1fa4f6e09b8b9f36ee6b",
+   "targets": [
+    84,
+    6,
+    27,
+    31
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000053,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "ca7e579afda860669e7065f936b2e70e0749e44824dd4435f33b8c44cce24664",
+   "targets": [
+    38,
+    108,
+    92,
+    102
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000054,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "326aa9ccab2038e1b3295bb8f933c5ba85d770713ecf12189cbef1e2f8d31138",
+   "targets": [
+    67,
+    47,
+    9,
+    31,
+    23
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "ica_terminus_t",
+    "seed": 3100000055,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "c75d5464924b4dd7e2223b41832bc722ac51c50e5ac7cadd4ce30c74fab41646",
+   "targets": [
+    91,
+    107,
+    99,
+    103,
+    111
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000056,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "fb1051e37b40fb6507754b6c81e0c4f7f7d893cc43f23d0ff5768c79cd80bc64",
+   "targets": [
+    147,
+    31
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000057,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "e3495cebb234bdb8862300b3301e5e83d91f4903fdd90ac857e8ac9b785cdb2e",
+   "targets": [
+    64,
+    55
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000058,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "781e288e36bcc671ef151c9ab94adc192959b9238525fa77343c332106f8f363",
+   "targets": [
+    191,
+    20,
+    57
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000059,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "26dd68522189ef868c8b337b015858f0a24bda83d339425220fe8ac3a4b4cab4",
+   "targets": [
+    179,
+    175,
+    167
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000060,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "375332e1219e2c41a31eed12942c1816502a041fb797f7aa8349a37b0ccd2ea2",
+   "targets": [
+    125,
+    39,
+    204,
+    60
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000061,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "b7d6252cb28e9fc2759549812e2234ffd87f43313da6489f4b9c80bad5305efb",
+   "targets": [
+    195,
+    185,
+    204,
+    189
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000062,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "cf237ce07451dd63ca6d97e60ce4ee5ccf60f641a4102358f10eeb01cef018e7",
+   "targets": [
+    52,
+    179,
+    207,
+    62,
+    120
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "carotid_bifurcation",
+    "seed": 3100000063,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "e9f85dc6c9a63f9109118ffa01a20173aad2043ed7a40527e7934b35b6db458a",
+   "targets": [
+    164,
+    176,
+    170,
+    167,
+    173
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000064,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "fb71ff1f352081517c29f55131232c2e29b61874294c697e7753984ee2ded2ea",
+   "targets": [
+    126,
+    40
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000065,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "5c80f21ae0721d1fbc52a1935e657cfe9fa062bc000dc651a486bd6d8598029f",
+   "targets": [
+    126,
+    59
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000066,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "dca227af2b6b64a57c95b3c371828398b56f3bb88bd963164f32d9d57e0d8217",
+   "targets": [
+    125,
+    150,
+    24
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000067,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "a4564b4f0ca0f4b256fc578442fff14199b6b66997359b77b26fa0b47b7f6f3a",
+   "targets": [
+    103,
+    97,
+    100
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000068,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "1bb1d0c21938ea14dcf6af6a56d552cf06aacedfd2c9a9abe652b284d03d3389",
+   "targets": [
+    17,
+    130,
+    104,
+    42
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000069,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "e35015ef4c84620ae13ae54fb372e88378b36450aaedcfac34edd53b1724720f",
+   "targets": [
+    118,
+    121,
+    125,
+    112
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000070,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "47676c2575ff6b6cce08d824f7bc3c07ffc8d234fed9023ce07ffdb237c78cc9",
+   "targets": [
+    82,
+    120,
+    30,
+    102,
+    135
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "renal_artery",
+    "seed": 3100000071,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "3665d8e2ff010c3b9653aba4165d3af5df7ef2896a612407027857a68c27f010",
+   "targets": [
+    150,
+    147,
+    81,
+    76,
+    142
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_train_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000072,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "95f3960ad03f53eca34d709943afa46c64a343c2773373023509778561153c7c",
+   "targets": [
+    153,
+    40
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000073,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "96c3c6cc9ea48adf97abe480273e8c37f202fd7caad35694a4be14d30fb3ed08",
+   "targets": [
+    112,
+    148
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000074,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "b9dec3550bdcf8aebee9f2612e9de7b863d93133c62d11992cb0d65f0feba0b3",
+   "targets": [
+    155,
+    101,
+    7
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000075,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "26a7660cddacdf8f392c739dd23eae0d9e646fd9a1637e2e796414ba80f8a8e4",
+   "targets": [
+    160,
+    168,
+    164
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000076,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "e265985440fc394e21902082159ed95a82239f64559b8fc6d24593f8f9c9ac08",
+   "targets": [
+    118,
+    92,
+    29,
+    153
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000077,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "daba365c1ad12f02f7bbba53169fe536581cd3cba34de8c518d6239eef871d59",
+   "targets": [
+    109,
+    104,
+    121,
+    116
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000078,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "364382246d572c5965e56094122796439bd1b261ac784fab24b967feae4dbe88",
+   "targets": [
+    154,
+    115,
+    44,
+    128,
+    70
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "coronary_rca",
+    "seed": 3100000079,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "d321d8ea6107f654756b794a3c273315c0a89e208a47f1a7276a72aabf99a19f",
+   "targets": [
+    72,
+    146,
+    98,
+    75,
+    121
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000080,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f25e5b7dac7eeb2f1d82ad86b98dda3feb98244f253cc6496eeaa823cd86245d",
+   "targets": [
+    38,
+    100
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000081,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "88599c4bec557aad5a33384a2440d5907dacdfd9490736d604fe5ddc7ca71ef5",
+   "targets": [
+    110,
+    115
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000082,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "82d8a8ea27fac2250e522dc978c9d09b813cadae96459515cdc7b166b0546151",
+   "targets": [
+    100,
+    114,
+    37
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000083,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "30645a7e263ee998897a71855194798e4344ac090b7e9d04897f20ca73796ae3",
+   "targets": [
+    123,
+    129,
+    134
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000084,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "a7ce35c1cff96ce06d355171b4f083e26af8d1108690b851d3a6a853df561014",
+   "targets": [
+    135,
+    15,
+    40,
+    113
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000085,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "5ba8f1beccfce15fb9b0d82e214efdde9a178bc1f4e1df600d783821c8294e9e",
+   "targets": [
+    134,
+    125,
+    128,
+    121
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000086,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "eb39a60c965d6d9fceffd72f900415969f5cf5a1d4936f118bc7c5f80c3a2259",
+   "targets": [
+    135,
+    40,
+    111,
+    25,
+    92
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "basilar_vertebral",
+    "seed": 3100000087,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "d597cff736d9b5049f8404e1b392a653e0c38727e48c5a2aca5f3af70e49328a",
+   "targets": [
+    129,
+    135,
+    119,
+    122,
+    126
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000088,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "a78988b1e24104c24401857897f79b455031a23e9049d362aaf482a356b50acc",
+   "targets": [
+    23,
+    211
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000089,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "1466ab5d000293d2d6facd071f765bcf559e871df7aea6994db3c9ea09ecc05b",
+   "targets": [
+    170,
+    175
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000090,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f60a3432c70447bd056aee2ba3b1552a7dd5f86a24d9ff1136627577294a2725",
+   "targets": [
+    198,
+    76,
+    144
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000091,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "befe3b5c710efef69ac38985d44ba452704b1063e0f96393f3cd6b3cee0e70ed",
+   "targets": [
+    181,
+    196,
+    204
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000092,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "d130686c9e75baf598ebe7a6427876b8cd5933a033e24487fdb9ac504e1ef5f3",
+   "targets": [
+    237,
+    131,
+    104,
+    46
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000093,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "85a50dca68c689ac203e9a87f6cfbaf93006e781ba4b9a678c9276b34ebcb148",
+   "targets": [
+    250,
+    221,
+    246,
+    237
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000094,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "b408229d964b06afecc93da182cc86c8a9603be9461b3e68a79bf94d123b3572",
+   "targets": [
+    237,
+    36,
+    101,
+    208,
+    45
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "cerebral_venous_sinus",
+    "seed": 3100000095,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f565e407d7a30868edeb39730e2f4ecd2ffaf4f8679685d9fb8cfcdf277f39b5",
+   "targets": [
+    95,
+    175,
+    193,
+    116,
+    148
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000096,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "28edb082b1b2aa1e28d1a75384423ac621e9b7164fb5bf70e15063a60dceb023",
+   "targets": [
+    120,
+    159
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000097,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "063684edbe26a0a90ae9dab50d99ee869c901547a10424821f38766180083eeb",
+   "targets": [
+    161,
+    177
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000098,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "eb9f44d1016dab03a864544d0321c94a25a91e85e6679c34551286c16154129f",
+   "targets": [
+    195,
+    9,
+    67
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000099,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "37b8090b8b3b943a8260363a9e01dfa4304ab75f44aa4a75d6e486a50a5e41d6",
+   "targets": [
+    90,
+    185,
+    86
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000100,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "df12cd841f5caec3160b1bba774cbc79c595dbd942e4428d4731aa2d3234574f",
+   "targets": [
+    96,
+    177,
+    208,
+    111
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000101,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "17101c68c443fc2a64e364a7d7652d5038927923699d30c3395681517076933a",
+   "targets": [
+    191,
+    213,
+    208,
+    205
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000102,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "7b4e5a0a53da827286a21c950b30b368443d468eccc54725c4d7472d87458813",
+   "targets": [
+    141,
+    178,
+    25,
+    81,
+    195
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "sma_embolism",
+    "seed": 3100000103,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "96e2f46c7390e69723fef78f1c08a759c1539c47f62ba98560277733907b555e",
+   "targets": [
+    147,
+    151,
+    166,
+    159,
+    177
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000104,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "466477efb3d166965d17ab7df03dc471725e6666ace31bb18a34ef73b26263c9",
+   "targets": [
+    237,
+    16
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000105,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "9f8e1044f04339f784bf19f7eff0823e8a3d01357b9b94f380ac8bad1521449a",
+   "targets": [
+    278,
+    244
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000106,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "dc35b7dee5c6e0c1685e4e26d125029bdc5d59c357e408f1693f724cbb384b09",
+   "targets": [
+    211,
+    62,
+    309
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000107,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "a394c66f36657d0b521ce77c70930eec2fb8be733ecad565280e9dcf1d20af65",
+   "targets": [
+    158,
+    127,
+    175
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000108,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "d0a2de9209bc419f212d4dd8bd74c498401e172f7f31e6b97a8968f951f63a6f",
+   "targets": [
+    23,
+    135,
+    229,
+    258
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000109,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f466cff44c0b9aedc50c7cb5043f6bfbf949d9f2053f79d9110b85c4da2183f2",
+   "targets": [
+    303,
+    321,
+    318,
+    325
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000110,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "03807e5da4bfe3fe11ad2c44401ed189e50bb01d0d16a76c5252f959533f27ea",
+   "targets": [
+    124,
+    221,
+    22,
+    92,
+    318
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "femoropopliteal_pad",
+    "seed": 3100000111,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "571419393e035734402696728e4ad6a57f7c18e2450d110352a6b9d6eb55d2d3",
+   "targets": [
+    124,
+    139,
+    174,
+    119,
+    161
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "rl_holdout_anatomy"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000112,
+    "n_targets": 2,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "74d4d79d4c9276639706fa01f33bdd6823a1749b15ec6d6eb0e089eef4f4bb26",
+   "targets": [
+    294,
+    339
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000113,
+    "n_targets": 2,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f190911c8d03afc8d537c648481d8dc803cecd503e4afc56ed7ed4874260261a",
+   "targets": [
+    246,
+    238
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000114,
+    "n_targets": 3,
+    "pattern": "dispersed",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "8b80548bc5848091c83d5930435e3f803c4d02559b39959fa8b3e324ce916aa3",
+   "targets": [
+    164,
+    275,
+    193
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000115,
+    "n_targets": 3,
+    "pattern": "clustered",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "3c8dcb02274d9bd102488461b1586ae541fb23593eec1563baf60a882e6ca542",
+   "targets": [
+    52,
+    111,
+    152
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000116,
+    "n_targets": 4,
+    "pattern": "dispersed",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "c3495d55a76ad48148f5e8ea9c300fc6e8b6976423879aae949436da2397846a",
+   "targets": [
+    113,
+    290,
+    341,
+    264
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000117,
+    "n_targets": 4,
+    "pattern": "clustered",
+    "flow_mode": "weak",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "f4cbe0841d0787b4d1803712af9b8a62319f3ba5707df960400761cb9fbdd4ab",
+   "targets": [
+    268,
+    149,
+    141,
+    274
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000118,
+    "n_targets": 5,
+    "pattern": "dispersed",
+    "flow_mode": "strong",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "7cd85cea055b539e27b9d5134fc4ca38ecd7c180a0f24aba6fa25f2476a82c09",
+   "targets": [
+    121,
+    235,
+    272,
+    335,
+    171
+   ],
+   "pattern_realised": "dispersed",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  },
+  {
+   "task": {
+    "anatomy": "hcc_portal_multifocal",
+    "seed": 3100000119,
+    "n_targets": 5,
+    "pattern": "clustered",
+    "flow_mode": "pulsatile",
+    "obstacles": 8,
+    "variation": 0.75,
+    "split": "dev"
+   },
+   "base_task_hash": "1ec35cd990ddb2dda16f0b0e92ac53015081ee7c659dae80707f0dacc235f130",
+   "targets": [
+    201,
+    324,
+    318,
+    329,
+    333
+   ],
+   "pattern_realised": "clustered",
+   "root_station": 1,
+   "anatomy_group": "hcc"
+  }
+ ],
+ "set_hash": "550f6ceb0fbdc82de7477342f364c08a21d5ec7bbdde9fb6b7023ada0606a44b"
+}
