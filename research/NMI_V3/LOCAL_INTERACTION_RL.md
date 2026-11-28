@@ -56,6 +56,12 @@ minibatch 256, lr 3e-4, entropy 0.01, value 0.5, grad-norm 0.5; duration-weighte
 passes the unchanged safety layer, and candidate 0 is the classical guarded pursuit command, so a
 policy that always picks it reproduces the pursuit arm exactly (`tests/test_v3_local_rl.py`).
 
+`no_randomisation` fixes the episode to the registered evaluation condition (latency 1 step,
+variation 0.75) instead of sampling, so it isolates domain randomisation rather than the architecture.
+The learning-rate sanity run `RL_RESULTS/sanity` predates the coordination flag in the trainer (it ran
+with the Phase B default passage order, not `proposed:swap_only`); it is kept only as evidence that PPO
+reduces the policy entropy and is not comparable with any arm.
+
 **Pilot budget (Phase E).** 40 iterations x 12 episodes = 480 episodes per run, 3 seeds per variant,
 eight variants: full, no_prediction, no_sigma, no_neighbours, no_interaction_reward, no_history,
 no_randomisation, fixed_size. Training curves and the pilot decision are reported on the dev split; no
