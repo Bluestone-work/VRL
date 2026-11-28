@@ -107,6 +107,27 @@ is. The next phase re-freezes the escape rule on both sources together, with the
 a secondary criterion rather than a veto, and states the trade-off (deadlock risk under adversarial
 configurations against conflict reduction under ordinary ones) before running.
 
+## The escape rule re-frozen on an independent split
+
+The addendum registered in `../EXPERIMENT_PLAN.md` re-decided the escape rule on the dev split (120
+base tasks, seeds 3100000000+, set hash `550f6ceb0fbdc82d`, disjoint from validation and test), both
+configuration sources, 1,200 executions, 0 errors.
+
+| arm | ordinary: success / deadlock / violation | shared: success / deadlock / violation | violation sum | guards |
+|---|---|---|---:|---|
+| tpg (reference) | 80.0% / 1.7% / 0.28 | 60.8% / 0.0% / 0.62 | 0.90 | — |
+| proposed (cap → swap → give up) | 80.8% / 1.7% / 0.00 | 62.5% / 0.0% / 0.39 | 0.394 | pass |
+| abl_hw_instant | 80.8% / 1.7% / 0.00 | 60.8% / 0.0% / 1.08 | 1.081 | pass |
+| **abl_hw_swap_only** | 80.8% / 1.7% / 0.00 | 61.7% / 0.0% / 0.33 | **0.333** | pass |
+| abl_hw_unbounded | 80.8% / **4.2%** / 0.02 | 61.7% / **2.5%** / 0.42 | 0.442 | **fails deadlock on both** |
+
+Two things follow. The hold cap is necessary: without it the deadlock rate rises by 2.5 percentage
+points on both sources of a split that never informed the design. And the give-up step costs spacing
+performance: `swap_only` keeps the same success and deadlock rate with less time in violation, which is
+also what the frozen test set showed. Phases D-G therefore run `coordination='proposed:swap_only'`.
+This does not change anything reported above: those arms were registered before the Phase C test run
+and stand as they are.
+
 ## Negative and null results kept on record
 
 * Switchable TPG (`stpg`), the adapted continuous-time precedence search (`ccbs`), measured-progress

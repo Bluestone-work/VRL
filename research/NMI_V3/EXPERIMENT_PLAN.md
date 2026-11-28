@@ -133,6 +133,15 @@ test set has already been seen and cannot decide this).
 `abl_hw_unbounded`, `abl_hw_instant` — on both configuration sources of the dev split, with the dev
 configurations planned by the same Phase B planner (`ordinary` = proposed arm, `shared` = fixedN3_root).
 
+**Outcome (run 2026-11-28, 1,200 executions, 0 errors; `COORDINATION_RESULTS/dev_escape_runs.jsonl`,
+`dev_escape_selection.json`, `scripts/v3/select_headway_escape.py`).** `abl_hw_unbounded` fails the
+deadlock guard on both sources (+2.5 pp each), which is the independent evidence that the 5 s cap is
+needed. Of the three that pass, the summed violation is 0.333 pair·s for `abl_hw_swap_only`, 0.394 for
+`proposed` and 1.081 for `abl_hw_instant`, so the rule selects **`proposed:swap_only`** — the cap hands
+the right of way over and never gives up. Phases D-G run the coordination layer as
+`coordination='proposed:swap_only'`; the Phase C results keep the arm that was registered for them, and
+the kind `proposed` keeps its Phase C meaning so those runs stay reproducible.
+
 **Selection rule, fixed before the numbers are seen.** Among variants that satisfy both guards on
 **both** sources —
 

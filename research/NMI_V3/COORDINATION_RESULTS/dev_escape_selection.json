@@ -1,0 +1,146 @@
+{
+ "rule": "EXPERIMENT_PLAN.md Phase C addendum",
+ "reference": "tpg",
+ "margins": {
+  "success": 0.02,
+  "deadlock": 0.02,
+  "tie": 0.05
+ },
+ "cells": {
+  "tpg": {
+   "arm": "tpg",
+   "ordinary": {
+    "n": 120,
+    "success": 0.8,
+    "deadlock": 0.016666666666666666,
+    "violation": 0.27666666666666834,
+    "hold": 3.1749999999999567,
+    "conflict": 0.008333333333333333,
+    "T_last": 144.38416666666507
+   },
+   "shared": {
+    "n": 120,
+    "success": 0.6083333333333333,
+    "deadlock": 0.0,
+    "violation": 0.616666666666666,
+    "hold": 0.0,
+    "conflict": 0.19166666666666668,
+    "T_last": 189.4541666666651
+   }
+  },
+  "proposed": {
+   "arm": "proposed",
+   "ordinary": {
+    "n": 120,
+    "success": 0.8083333333333333,
+    "deadlock": 0.016666666666666666,
+    "violation": 0.0,
+    "hold": 3.4391666666666234,
+    "conflict": 0.0,
+    "T_last": 142.91749999999837
+   },
+   "shared": {
+    "n": 120,
+    "success": 0.625,
+    "deadlock": 0.0,
+    "violation": 0.3941666666666664,
+    "hold": 10.514166666666693,
+    "conflict": 0.10833333333333334,
+    "T_last": 185.7191666666651
+   }
+  },
+  "abl_hw_instant": {
+   "arm": "abl_hw_instant",
+   "ordinary": {
+    "n": 120,
+    "success": 0.8083333333333333,
+    "deadlock": 0.016666666666666666,
+    "violation": 0.0,
+    "hold": 3.3133333333332904,
+    "conflict": 0.0,
+    "T_last": 142.90916666666507
+   },
+   "shared": {
+    "n": 120,
+    "success": 0.6083333333333333,
+    "deadlock": 0.0,
+    "violation": 1.0808333333333207,
+    "hold": 11.164166666666652,
+    "conflict": 0.08333333333333333,
+    "T_last": 188.14249999999853
+   }
+  },
+  "abl_hw_swap_only": {
+   "arm": "abl_hw_swap_only",
+   "ordinary": {
+    "n": 120,
+    "success": 0.8083333333333333,
+    "deadlock": 0.016666666666666666,
+    "violation": 0.0,
+    "hold": 5.392499999999952,
+    "conflict": 0.0,
+    "T_last": 143.3258333333317
+   },
+   "shared": {
+    "n": 120,
+    "success": 0.6166666666666667,
+    "deadlock": 0.0,
+    "violation": 0.33333333333333304,
+    "hold": 24.347499999999666,
+    "conflict": 0.09166666666666666,
+    "T_last": 187.86499999999845
+   }
+  },
+  "abl_hw_unbounded": {
+   "arm": "abl_hw_unbounded",
+   "ordinary": {
+    "n": 120,
+    "success": 0.8083333333333333,
+    "deadlock": 0.041666666666666664,
+    "violation": 0.020000000000000007,
+    "hold": 8.34749999999981,
+    "conflict": 0.008333333333333333,
+    "T_last": 143.6208333333317
+   },
+   "shared": {
+    "n": 120,
+    "success": 0.6166666666666667,
+    "deadlock": 0.025,
+    "violation": 0.4224999999999995,
+    "hold": 27.025833333332873,
+    "conflict": 0.09166666666666666,
+    "T_last": 187.98166666666515
+   }
+  }
+ },
+ "verdicts": {
+  "proposed": {
+   "passes": true,
+   "fails": [],
+   "violation_sum": 0.3941666666666664,
+   "hold_sum": 13.953333333333315
+  },
+  "abl_hw_instant": {
+   "passes": true,
+   "fails": [],
+   "violation_sum": 1.0808333333333207,
+   "hold_sum": 14.477499999999942
+  },
+  "abl_hw_swap_only": {
+   "passes": true,
+   "fails": [],
+   "violation_sum": 0.33333333333333304,
+   "hold_sum": 29.73999999999962
+  },
+  "abl_hw_unbounded": {
+   "passes": false,
+   "fails": [
+    "ordinary: deadlock +2.5 pp",
+    "shared: deadlock +2.5 pp"
+   ],
+   "violation_sum": 0.4424999999999995,
+   "hold_sum": 35.37333333333268
+  }
+ },
+ "selected": "abl_hw_swap_only"
+}
