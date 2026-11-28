@@ -99,3 +99,25 @@ they agree with the outcome. Both fits are kept (`predictor_report_mse.json`,
 `predictor_report.json`, `ensemble.pt`, `ensemble_nll.pt`); the pilots use
 `ensemble_nll.pt` as the registered gate allows. The first measured inference time (73 ms) was thread
 thrash from torch using every core inside one process; with one to four threads it is 0.07 ms.
+
+## The bar for Phase E, and a protocol defect in the registered rule (2026-11-29)
+
+`eval_local_rl.py` replays 120 episode draws (task, latency 1-3 steps, variation 0.5-1.0, seed) from
+seed 11 for every arm (`RL_RESULTS/eval_baseline.jsonl`):
+
+| arm | n | success | safe success | T_last (s) | violation (pair·s) | lost |
+|---|---:|---:|---:|---:|---:|---:|
+| pursuit | 120 | 82.5% | 62.5% | 135.7 | 0.000 | 6.7% |
+| fixed0 (policy architecture, classical candidate only) | 120 | 82.5% | 62.5% | 135.7 | 0.000 | 6.7% |
+
+Every paired difference is exactly zero, which confirms the D2 gate at scale: the classical controller
+is a member of the action set, so any later difference comes from the policy's choices and not from the
+wrapper. The registered bar is therefore success >= 84.5% with violation <= 0.000.
+
+**Defect to report with the Phase E result.** The registered rule reads the *training* curves, which
+come from an exploring policy (`mode='sample'`), and compares them with a deterministic controller. A
+policy whose entropy is still near log K picks a non-classical candidate in eight of nine decisions, so
+the rule is biased against the learned arm. The rule is applied as registered, and the greedy
+evaluation of every trained checkpoint on the same 120 draws is reported beside it as the secondary,
+architecture-level comparison. Which of the two a future phase should pre-register is itself a finding
+of this pilot.
