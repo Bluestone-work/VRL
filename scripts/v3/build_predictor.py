@@ -162,7 +162,7 @@ def fit(a):
     members = []
     for m in range(a.members):
         torch.manual_seed(m)
-        net = make_predictor_net(X.shape[1])
+        net = make_predictor_net(X.shape[1], 6 if a.heads == 'nll' else 3)
         opt = torch.optim.Adam(net.parameters(), lr=1e-3)
         xt = torch.as_tensor((X[tr] - xm) / xs, dtype=torch.float32)
         yt = torch.as_tensor(Y[tr] / ys, dtype=torch.float32)
@@ -172,7 +172,12 @@ def fit(a):
             tot = 0.
             for b in range(0, len(idx), 1024):
                 sl = torch.as_tensor(idx[b:b + 1024])
-                loss = (net(xt[sl]) - yt[sl]).pow(2).mean()
+                o = net(xt[sl])
+                if a.heads == 'nll':
+                    mu, logv = o[:, :3], o[:, 3:].clamp(-12., 6.)
+                    loss = (.5 * ((mu - yt[sl]) ** 2 / logv.exp() + logv)).mean()
+                else:
+                    loss = (o - yt[sl]).pow(2).mean()
                 opt.zero_grad(); loss.backward(); opt.step()
                 tot += float(loss) * len(sl)
             if ep % 5 == 0 or ep == a.epochs - 1:
@@ -180,8 +185,14 @@ def fit(a):
         net.eval(); members.append(net)
     with torch.no_grad():
         xe = torch.as_tensor((X[te] - xm) / xs, dtype=torch.float32)
-        P = np.stack([n_(xe).numpy() for n_ in members]) * ys
-    mu, sig = P.mean(0), np.linalg.norm(P.std(0), axis=1)
+        O = np.stack([n_(xe).numpy() for n_ in members])
+    if a.heads == 'nll':
+        mu_m = O[..., :3] * ys
+        var = np.exp(np.clip(O[..., 3:], -12., 6.)) * ys ** 2
+        mu = mu_m.mean(0); sig = np.sqrt(var.mean(0).sum(-1) + mu_m.var(0).sum(-1))
+    else:
+        P = O * ys
+        mu, sig = P.mean(0), np.linalg.norm(P.std(0), axis=1)
     err_ens = np.linalg.norm(mu - Y[te], axis=1)
     err_ls = np.linalg.norm(LS[te] - Y[te], axis=1)
     within = np.mean(err_ens <= 2 * np.maximum(sig, 1e-9))
@@ -196,13 +207,14 @@ def fit(a):
                mae_ensemble_mm=float(err_ens.mean()), mae_ls_mm=float(err_ls.mean()),
                coverage_2sigma_ensemble=float(within), coverage_2sigma_ls=float(within_ls),
                sigma_mean_mm=float(sig.mean()), displacement_mean_mm=float(np.linalg.norm(Y[te], axis=1).mean()),
-               inference_ms_per_decision=float(per_decision_ms), members=a.members, epochs=a.epochs)
+               inference_ms_per_decision=float(per_decision_ms), members=a.members, epochs=a.epochs,
+               heads=a.heads)
     gate = rep['rmse_ensemble_mm'] < rep['rmse_ls_mm'] and .80 <= within <= .98
     rep['gate_passed'] = bool(gate)
     a.out.mkdir(parents=True, exist_ok=True)
     (a.out / 'predictor_report.json').write_text(json.dumps(rep, indent=1))
-    torch.save(dict(members=[n_.state_dict() for n_ in members], d_in=int(X.shape[1]),
-                    x_mean=xm.tolist(), x_std=xs.tolist(), y_scale=ys), a.out / 'ensemble.pt')
+    torch.save(dict(members=[n_.state_dict() for n_ in members], d_in=int(X.shape[1]), heads=a.heads,
+                    x_mean=xm.tolist(), x_std=xs.tolist(), y_scale=ys), a.out / f'ensemble_{a.heads}.pt')
     for k, v in rep.items():
         print(f'  {k}: {v}')
     print('D4 gate:', 'PASS — wire the ensemble into the policy' if gate else 'FAIL — keep the online least squares')
@@ -222,6 +234,7 @@ def main():
     f.add_argument('--data', type=Path, required=True)
     f.add_argument('--members', type=int, default=3)
     f.add_argument('--epochs', type=int, default=30)
+    f.add_argument('--heads', default='mse', choices=('mse', 'nll'))
     f.add_argument('--out', type=Path, required=True)
     a = ap.parse_args()
     (collect if a.cmd == 'collect' else fit)(a)

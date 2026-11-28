@@ -92,9 +92,10 @@ class EnsemblePredictor:
     def __init__(self, path):
         import torch
         blob = torch.load(path, map_location='cpu', weights_only=False)
+        self.heads = blob.get('heads', 'mse')
         self.members = []
         for sd in blob['members']:
-            net = make_predictor_net(blob['d_in'])
+            net = make_predictor_net(blob['d_in'], 6 if self.heads == 'nll' else 3)
             net.load_state_dict(sd); net.eval(); self.members.append(net)
         self.x_mean, self.x_std = np.asarray(blob['x_mean']), np.asarray(blob['x_std'])
         self.y_scale = float(blob['y_scale'])
@@ -106,13 +107,20 @@ class EnsemblePredictor:
         X = (X - self.x_mean) / self.x_std
         with self.torch.no_grad():
             xt = self.torch.as_tensor(X, dtype=self.torch.float32)
-            Y = np.stack([m(xt).numpy() for m in self.members]) * self.y_scale
+            out = np.stack([m(xt).numpy() for m in self.members])
+        if self.heads == 'nll':                       # mean plus a learned per-axis variance
+            mu = out[..., :3] * self.y_scale
+            var = np.exp(np.clip(out[..., 3:], -12., 6.)) * self.y_scale ** 2
+            sig = np.sqrt(var.mean(0).sum(-1) + (mu.var(0).sum(-1)))
+            return mu.mean(0), sig
+        Y = out * self.y_scale
         return Y.mean(0), np.linalg.norm(Y.std(0), axis=1)
 
 
-def make_predictor_net(d_in):
+def make_predictor_net(d_in, out=3):
+    """out = 3 for a mean-only member, 6 for mean plus log-variance (Gaussian NLL head)."""
     import torch.nn as nn
-    return nn.Sequential(nn.Linear(d_in, 128), nn.GELU(), nn.Linear(128, 128), nn.GELU(), nn.Linear(128, 3))
+    return nn.Sequential(nn.Linear(d_in, 128), nn.GELU(), nn.Linear(128, 128), nn.GELU(), nn.Linear(128, out))
 
 
 def predictor_features(selfvec):

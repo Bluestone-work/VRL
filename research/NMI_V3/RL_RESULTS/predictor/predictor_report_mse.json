@@ -1,0 +1,17 @@
+{
+ "samples": 18060,
+ "held_out_samples": 3909,
+ "held_out_tasks": 6,
+ "rmse_ensemble_mm": 0.13975052535533905,
+ "rmse_ls_mm": 0.19977892935276031,
+ "mae_ensemble_mm": 0.11049728840589523,
+ "mae_ls_mm": 0.15227064490318298,
+ "coverage_2sigma_ensemble": 0.06728063443335891,
+ "coverage_2sigma_ls": 0.37989255564082886,
+ "sigma_mean_mm": 0.016188278794288635,
+ "displacement_mean_mm": 0.2463180124759674,
+ "inference_ms_per_decision": 72.74681916926056,
+ "members": 3,
+ "epochs": 30,
+ "gate_passed": false
+}

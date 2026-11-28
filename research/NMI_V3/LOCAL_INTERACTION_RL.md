@@ -78,3 +78,24 @@ input is the v2 observation; V3 needs 15 map/motion features plus the candidate 
 ensemble is trained on V3 dev rollouts. It is only wired into the policy if, on held-out dev rollouts,
 the displacement RMSE is below that of the online least-squares estimate and the 2-sigma interval
 covers 80-98% of outcomes; inference time per decision is reported either way.
+
+## D4 result (2026-11-29): the action-conditioned predictor passes its gate on the second fit
+
+18,060 samples from 40 dev rollouts (`RL_RESULTS/predictor/samples.npz`), collected with half the
+decisions taking the classical command and half a random candidate so the data covers the action set.
+Features come from the estimator only; the target is the realised displacement over the 0.5 s decision
+horizon in the local frame (simulator truth, used as supervision). The split holds out 6 of 30 visited
+tasks, so no held-out sample shares a task with training.
+
+| fit | RMSE (mm) | MAE (mm) | 2-sigma coverage | sigma mean (mm) | inference per decision | gate |
+|---|---:|---:|---:|---:|---:|---|
+| online least squares (baseline) | 0.200 | 0.152 | 0.380 | — | — | — |
+| ensemble, sigma from member spread | 0.140 | 0.110 | **0.067** | 0.016 | 0.07 ms | FAIL (coverage) |
+| ensemble, learned variance (Gaussian NLL) | **0.139** | **0.109** | **0.890** | 0.100 | 0.07 ms | **PASS** |
+
+Mean displacement over the horizon is 0.246 mm, so the learned uncertainty (0.100 mm) is the right order
+and the member spread (0.016 mm) was not: three members agree with each other far more closely than
+they agree with the outcome. Both fits are kept (`predictor_report_mse.json`,
+`predictor_report.json`, `ensemble.pt`, `ensemble_nll.pt`); the pilots use
+`ensemble_nll.pt` as the registered gate allows. The first measured inference time (73 ms) was thread
+thrash from torch using every core inside one process; with one to four threads it is 0.07 ms.
