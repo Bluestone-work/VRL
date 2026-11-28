@@ -121,3 +121,42 @@ the rule is biased against the learned arm. The rule is applied as registered, a
 evaluation of every trained checkpoint on the same 120 draws is reported beside it as the secondary,
 architecture-level comparison. Which of the two a future phase should pre-register is itself a finding
 of this pilot.
+
+## Phase E at the registered budget: the budget, not the architecture, is what it measures (2026-11-29)
+
+The `full` variant ran at the registered budget (40 iterations x 12 episodes, 3 seeds, ensemble
+predictor, coordination `proposed:swap_only`): `RL_RESULTS/pilots/train_full_s{0,1,2}.jsonl`. Greedy
+evaluation of the three checkpoints on the same 120 draws as the baseline
+(`RL_RESULTS/eval_full.jsonl`):
+
+| arm | success | safe success | T_last (s) | violation (pair·s) | lost |
+|---|---:|---:|---:|---:|---:|
+| pursuit | 82.5% | 62.5% | 135.7 | 0.000 | 6.7% |
+| full, seed 0 | 58.3% | 50.0% | 178.6 | 0.005 | 10.8% |
+| full, seed 1 | 52.5% | 47.5% | 188.7 | 0.000 | 11.7% |
+| full, seed 2 | 57.5% | 49.2% | 180.5 | 0.003 | 12.5% |
+
+The registered rule drops the variant (success 24-30 pp below the bar). The training logs say why, and
+it is not the architecture:
+
+* each iteration yields about 5,000 transitions, so the whole run is roughly 200,000 — small for a
+  nine-way choice repeated every 0.5 s;
+* policy entropy falls monotonically from log 9 = 2.197 to 1.47-1.62 and is **still falling** at the
+  last iteration;
+* the share of decisions taking the classical candidate rises from 0.11 (uniform) to 0.28-0.36 and is
+  also still rising, which is the same direction as the v2 result (IPPO took the classical candidate in
+  91.5% of steps);
+* value loss stays at 3-5, so the critic is undertrained as well.
+
+A policy that still takes a non-classical candidate in seven of ten decisions must lose success against
+a controller that always takes the classical one. **The registered budget therefore measures the budget,
+not the architecture**, and running the seven ablations at that budget would measure nothing about the
+components they remove.
+
+**Decision, recorded before the next run.** The ablation grid is suspended after `full` x 3 seeds and
+one `no_prediction` seed (kept in `RL_RESULTS/pilots/`). A budget-sensitivity run follows first: the
+`full` variant, 200 iterations x 12 episodes (2,400 episodes, about 1M transitions), seeds 0 and 1, in
+`RL_RESULTS/budget/`. The pilot budget for the ablation grid is re-registered from its curve: the grid
+runs at the smallest budget at which the greedy policy reaches the pursuit baseline, and if no budget
+within reach does so, Phase D-G report that candidate selection on top of the classical controller does
+not pay for itself at a feasible budget, with the entropy and candidate-share curves as the evidence.
