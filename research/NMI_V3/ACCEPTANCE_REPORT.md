@@ -56,7 +56,9 @@ Evidence: `CONFIGURATION_RESULTS/REPORT.md` (frozen test set, 120 base tasks, 9 
 Phase C closed the coordination layer: the passage-order mechanisms are null on these task sets, the
 headway gate is the only one with an effect, and the design frozen from an adversarial pilot condition
 is more conservative than the test configurations need (`COORDINATION_RESULTS/TEST_REPORT.md`). The
-escape rule has to be re-frozen on both sources together before any Phase C claim is made in the paper.
+escape rule was re-frozen on the independent dev split by the registered addendum rule
+(`COORDINATION_RESULTS/TEST_REPORT.md`): the hold cap is necessary (without it deadlocks rise 2.5 pp on
+both sources) and the give-up step is not, so Phases D-G run `proposed:swap_only`.
 
 The global layer's effect is now measured. The open scientific question is the local layer: whether a
 variable-size, interaction-aware learned policy reduces the remaining failures (lost clusters, wall
