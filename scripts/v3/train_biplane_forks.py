@@ -109,6 +109,9 @@ def run(direct=False, variant=None, workers=20, device='cpu', budget=BUDGET, gui
     frozen_sha=None if direct else hashlib.sha256(START.read_bytes()).hexdigest()
     details=dict(locked_hold=True,central_band_r_over_R=.5,bend_weight=.25,near_bend_mm=.75,
                  bend_deg=35,cnn=arm in exp.centered.CNN,flow=arm in exp.centered.FLOW,image_candidates=arm in exp.centered.IMAGE,device=device) if centered else {}
+    if centered:
+        details['policy_semantics'] = 'residual_pursuit_prior' if arm in exp.centered.PRIOR else 'direct_action_value'
+        details['pursuit_action_prior'] = arm in exp.centered.PRIOR
     exp.save_json(output/'protocol.json',dict(**details,budget=budget,training_seed=seed,nominal_speed_mm_s=1.5,
         initial_weights=init if direct else str(START),initial_sha256=frozen_sha,arm=arm,rule_score_bonus=0,
         rule_prior_kappa=exp.centered.PRIOR.get(arm),focus_routes=focus,focus_route_count=len(hard),focus_fraction=.5 if hard else 0.,rule_prior_floor=exp.centered.PRIOR_FLOOR if arm in exp.centered.PRIOR else None,
