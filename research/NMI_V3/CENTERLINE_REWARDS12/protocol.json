@@ -1,0 +1,75 @@
+{
+  "action_ids": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "actions": [
+    "advance",
+    "short_advance",
+    "retreat",
+    "+n",
+    "+n+b",
+    "+b",
+    "-n+b",
+    "-n",
+    "-n-b",
+    "-b",
+    "+n-b",
+    "hold"
+  ],
+  "seeds": [
+    41,
+    73
+  ],
+  "reward_weights_contact_warning": {
+    "contact": [
+      2.0,
+      0.0
+    ],
+    "clearance": [
+      0.0,
+      1.0
+    ],
+    "combined": [
+      2.0,
+      1.0
+    ]
+  },
+  "warning_mm": 0.2,
+  "epsilons": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+  ],
+  "episodes_per_round": 8,
+  "updates_per_round": 240,
+  "batch_size": 64,
+  "discount_per_control_step": 0.995,
+  "rank_validation_lexicographic": [
+    "safe_success",
+    "success",
+    "-conflict",
+    "-T_last_deadline_scored_s",
+    "-wall_contact_robot_s",
+    "-obstacle_contact_robot_s"
+  ],
+  "checkpoint": "last round only",
+  "test": "all arms, no reselection",
+  "selection_averaging": "equal weight across both seeds and both suites, paired cases",
+  "task_counts": {
+    "dev": 32,
+    "validation": 30,
+    "test": 30
+  }
+}

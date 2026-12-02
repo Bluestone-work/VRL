@@ -1,0 +1,12 @@
+{
+  "design": "combined",
+  "split": "validation",
+  "rank": [
+    "safe_success",
+    "success",
+    "-conflict",
+    "-T_last_deadline_scored_s",
+    "-wall_contact_robot_s",
+    "-obstacle_contact_robot_s"
+  ]
+}

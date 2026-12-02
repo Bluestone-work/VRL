@@ -1,0 +1,38 @@
+{
+  "arms": [
+    [
+      "pursuit",
+      0
+    ],
+    [
+      "adaptive_pursuit",
+      0
+    ],
+    [
+      "pac_nmpc",
+      0
+    ],
+    [
+      "ippo",
+      41
+    ],
+    [
+      "ippo",
+      42
+    ],
+    [
+      "ippo",
+      43
+    ]
+  ],
+  "split": "test",
+  "ippo_peer_encoding": "masked zero padding to three slots if N<3",
+  "ippo_checkpoints": {
+    "ippo_s42_final_model.zip": "2c480938c32212b040266431f1e5af2ebe3bef799f657133035d65cff8404ef7",
+    "ippo_s43_final_model.zip": "b2a912d8bdceb85cb780e317b52149294f810145fa6394f91bcb920cc04863d4",
+    "ippo_s41_final_model.zip": "6074687f6a7e9ca1a3ea1bb0e93e68fdc06aa3a96bedb9ab81da58d9f0c0c1f1"
+  },
+  "coordination": "proposed:swap_only",
+  "hold_mode": "station",
+  "latency_steps": 1
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "suite": "ordinary",
+    "task": "9f8e1044f04339f784bf19f7eff0823e8a3d01357b9b94f380ac8bad1521449a",
+    "control_steps": 1564,
+    "decisions": 131,
+    "trace_equal": true
+  },
+  {
+    "suite": "crossing",
+    "task": "49a9c0b99360fa3ef2a6bdc4b3cecb3eb731bc5ad609009026abd996da15b237",
+    "control_steps": 3000,
+    "decisions": 1266,
+    "trace_equal": true
+  }
+]

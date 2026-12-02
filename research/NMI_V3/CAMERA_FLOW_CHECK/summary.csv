@@ -1,0 +1,10 @@
+method,flow_multiplier,episodes,exposed,safe,reached,wall_contact_episodes,deadline_scored_s
+dqn,0.5,30,30,26,29,4,2.943
+dqn,1.0,30,30,26,29,4,2.89
+dqn,2.0,30,30,26,29,4,2.85
+ppo,0.5,30,30,26,30,4,2.857
+ppo,1.0,30,30,26,30,4,2.84
+ppo,2.0,30,30,25,30,5,2.89
+rule,0.5,15,15,15,15,0,2.167
+rule,1.0,15,15,15,15,0,2.093
+rule,2.0,15,15,15,15,0,2.027

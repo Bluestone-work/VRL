@@ -1,0 +1,59 @@
+{
+  "source": "research/NMI_V3/CENTERLINE_REWARDS12/scenarios.json",
+  "rounds": 8,
+  "action_sets": {
+    "12": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "8": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ]
+  },
+  "seeds": [
+    41,
+    73
+  ],
+  "layouts": [
+    "original",
+    "near"
+  ],
+  "deadline": 8.0,
+  "tolerance": 0.3,
+  "checkpoint": "fixed final round",
+  "fixed_observation_size": 56,
+  "heldout": [
+    "95d035abf8da7cd6e55a76aad34a2abe6b40e9b4ae6ffe239aa62f15f05594d9",
+    "1745ddd88af3fad891466366e1bf1471cfc80daf57fa8f61cf944332f28316e6",
+    "37286dc8a7f159976439dbff20e485ffe1037b0b7831bb3da04f3df101faa97e",
+    "e0321465f7f70248fcc901d576855dc682bc252d1754a9e30414394ec648f779",
+    "a023a9e29c54edacf4ab89c71ed98032ef59a2dc146f444f7831e63a2eba2548",
+    "af85dd642869dcc7fcbfc19faa8b7ef0c3015676f408f66baa50cd890582c777",
+    "91a2b22a9c5d08c4884341ed482992b79f48cbfb50ed31d7007f76936b4cff81",
+    "0682b95766a63ba04466dff824f92854f2f34f2999b3439fb11fbb43c4df82f1",
+    "449bfbeadbc799fc57708ec83461398e6a3c15a7b925b437776cd32ace850bff",
+    "a671c9ca205b9a8fed4d1665ded489e534bbf1ab92540dc09ab29327dfdd0cd2",
+    "d0dfd1bf966e5b89da14716b9bd0de9aba99457dff9cbf41caeca0e3f2669c37",
+    "e85cadfdfa3dd0722058f96f2d9802b5242aed74a3ecb0910a9cdf8db9e2f408",
+    "b9b043e9fce83392fa2534e0832ae735d29736499765ff512ebb9b5b7a47821e",
+    "1152ee352b86d96ae756ebaaed7705b286c565d4fd13275919a0d98908f218ad",
+    "e3dbdf287c3015ff37ca24c1a17c33e948b849558e76da050a304476e3fa26ea"
+  ]
+}
