@@ -1,0 +1,1 @@
+{"method": "ppo", "episodes": 2223, "env_steps": 1000000, "decisions": 205190, "trained_decisions": 205149, "updates": 6600, "aux_updates": 419, "batch": 83, "phase": "mixed", "example_coverage": {"windows": 627, "approaches": 3555}}

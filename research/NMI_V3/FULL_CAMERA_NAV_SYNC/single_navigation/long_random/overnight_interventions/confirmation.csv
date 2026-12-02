@@ -1,0 +1,4 @@
+arm,episodes,routes,safe,rule_safe,collision,timeout,lost,wall,particle,rescued,sacrificed,rescued_timeouts,rescued_collisions,mean_scored_s,paired_p
+rule,0,768,616,616,62,90,0,61,1,0,0,0,0,53.59606652327674,1.0
+optical,10000,768,625,616,43,99,1,32,11,29,20,0,29,54.32429973815923,0.2528697301676033
+risk_aware,1000,768,636,616,36,95,1,27,9,29,9,0,29,52.79797245083895,0.0016580525261815637

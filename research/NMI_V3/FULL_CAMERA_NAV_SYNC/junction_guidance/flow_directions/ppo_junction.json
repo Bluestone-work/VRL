@@ -1,0 +1,109 @@
+{
+  "method": "ppo",
+  "task": "45cbf82f28a48d755796",
+  "flow": "jump",
+  "seed": 41,
+  "by_cluster": {
+    "1": {
+      "decisions": 17,
+      "switches": 0,
+      "detected": 0,
+      "actions": {
+        "前进": 17
+      }
+    },
+    "2": {
+      "decisions": 91,
+      "switches": 0,
+      "detected": 18,
+      "actions": {
+        "前进": 91
+      }
+    }
+  },
+  "switch_reverted_by_previous_feature": {
+    "goal": 0,
+    "velocity": 0,
+    "command": 0,
+    "tracking": 0,
+    "wall": 0,
+    "particles": 0,
+    "peer": 0
+  },
+  "actual": {
+    "success": true,
+    "safe": false,
+    "time_s": 43.50000000000035,
+    "wall_s": 37.86617193932276,
+    "particle_s": 0.0,
+    "action_counts": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        91,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "masked": {
+    "success": true,
+    "safe": false,
+    "time_s": 43.50000000000035,
+    "wall_s": 37.86617193932276,
+    "particle_s": 0.0,
+    "action_counts": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        91,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "exposure_truth_nearest_mm": 0.36170830422057787,
+  "decisions_truth_within_1_5_mm": 19
+}

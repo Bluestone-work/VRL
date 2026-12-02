@@ -1,0 +1,5 @@
+arm,method,checkpoint,validation_safe,safe,collision,timeout,lost,wall,particle,timeout_hold,timeout_decisions,forks,entered,correct,wrong,unresolved,repeat_hold_near,repeat_hold_aligned,wall_unseen,wall_entered,wall_correct,wall_wrong,wall_no_fork
+direct,原始直接 DQN,3000,47,217,435,105,11,429,7,15640,18931,1054,557,499,31,27,945,458,189,27,151,13,49
+next_stage,仅下一阶段点,1000,47,242,505,21,0,498,7,0,3847,1054,568,458,86,24,0,0,242,23,137,41,55
+image_candidates,仅图像候选,9000,49,240,275,245,8,269,6,34362,44515,1054,620,537,49,34,4082,2672,114,16,78,21,40
+next_stage_candidates,两项同时启用,5000,42,188,531,48,1,525,6,1697,8954,1054,559,473,55,31,247,171,254,28,142,38,63

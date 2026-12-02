@@ -1,0 +1,14 @@
+{
+  "rescue": {
+    "index": 110064,
+    "replay_start_s": 29.70000000000031,
+    "replay_end_s": 53.900000000000496,
+    "frame_step_s": 0.5
+  },
+  "regression": {
+    "index": 110086,
+    "replay_start_s": 0.6999999999999744,
+    "replay_end_s": 17.05557606178422,
+    "frame_step_s": 0.5
+  }
+}

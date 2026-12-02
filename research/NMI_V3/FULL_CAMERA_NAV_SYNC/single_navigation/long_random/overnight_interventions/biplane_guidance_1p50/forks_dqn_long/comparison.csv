@@ -1,0 +1,3 @@
+reference,arm,episodes,routes,safe,rule_safe,collision,timeout,lost,wall,particle,rescued,sacrificed,rescued_timeouts,rescued_collisions,mean_scored_s,paired_p
+rule,optical,10000,768,275,319,469,24,0,465,4,24,68,0,24,68.94401327258156,4.935351419046992e-06
+optical,optical,10000,768,275,275,469,24,0,465,4,9,9,1,8,68.94401327258156,1.0

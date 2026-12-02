@@ -1,0 +1,14 @@
+[
+  {
+    "split": "train",
+    "task": "de498bb94ca323c29006",
+    "anatomy": "coronary_rca",
+    "reason": "no admissible pair of release stations"
+  },
+  {
+    "split": "train",
+    "task": "141d0a441f2ec2e4f78f",
+    "anatomy": "coronary_rca",
+    "reason": "no admissible pair of release stations"
+  }
+]

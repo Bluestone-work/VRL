@@ -1,0 +1,25 @@
+{
+  "version": "expanded_masks",
+  "margins": {
+    "small_masks": 0.85,
+    "expanded_rays": 0.25,
+    "expanded_masks": 0.25
+  },
+  "validation": {
+    "version": "expanded_masks",
+    "margin": 0.25,
+    "phase": "release",
+    "subset": "all",
+    "n": 384,
+    "previous_safe": 307,
+    "safe": 315,
+    "saved": 12,
+    "harmed": 4,
+    "net": 8,
+    "arrived": 358,
+    "wall_s": 0.23850061981728368,
+    "time_s": 26.334947848679928,
+    "particle_events": 26,
+    "changes": 295
+  }
+}

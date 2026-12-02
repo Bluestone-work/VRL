@@ -1,0 +1,7 @@
+kind,baseline_unsafe,single_action_rescuable,learned_rescued,overlap
+backslip,0,0,0,0
+clean,0,0,0,0
+other_failure,3,0,0,0
+particle_contact,17,16,4,4
+particle_near,0,0,0,0
+wall,24,17,0,0

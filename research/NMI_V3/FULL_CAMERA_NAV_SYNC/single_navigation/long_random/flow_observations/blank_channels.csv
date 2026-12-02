@@ -1,0 +1,5 @@
+arm,checkpoint,n,with_channels,blank_channels,gained_by_input,lost_by_input
+oracle_speed,10600,192,105,109,11,15
+oracle_vector,11800,192,85,76,24,15
+tracer,11800,192,79,83,2,6
+drift,11800,192,71,60,18,7

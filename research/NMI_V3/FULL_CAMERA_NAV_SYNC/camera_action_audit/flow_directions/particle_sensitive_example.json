@@ -1,0 +1,134 @@
+{
+  "method": "dqn",
+  "task": "b7537a2115e38c361501",
+  "flow": "weak",
+  "seed": 41,
+  "by_cluster": {
+    "1": {
+      "decisions": 116,
+      "switches": 16,
+      "detected": 7,
+      "actions": {
+        "前进": 37,
+        "前进 −n+b": 19,
+        "前进 +n−b": 2,
+        "前进 −n": 1,
+        "短前进": 55,
+        "前进 −b": 2
+      }
+    },
+    "2": {
+      "decisions": 247,
+      "switches": 37,
+      "detected": 25,
+      "actions": {
+        "短前进": 75,
+        "前进 +b": 116,
+        "前进 −n": 29,
+        "前进": 14,
+        "前进 −n+b": 11,
+        "前进 −b": 1,
+        "前进 +n−b": 1
+      }
+    }
+  },
+  "switch_reverted_by_previous_feature": {
+    "goal": 11,
+    "velocity": 12,
+    "command": 7,
+    "tracking": 0,
+    "wall": 3,
+    "particles": 9,
+    "peer": 0
+  },
+  "actual": {
+    "success": false,
+    "safe": false,
+    "time_s": 120.0,
+    "wall_s": 110.71088889844016,
+    "particle_s": 0.0,
+    "action_counts": [
+      [
+        37,
+        55,
+        0,
+        0,
+        0,
+        0,
+        19,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        14,
+        75,
+        0,
+        0,
+        0,
+        116,
+        11,
+        29,
+        0,
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "masked": {
+    "success": false,
+    "safe": false,
+    "time_s": 120.0,
+    "wall_s": 110.33518016658459,
+    "particle_s": 0.0,
+    "action_counts": [
+      [
+        34,
+        59,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      [
+        17,
+        85,
+        0,
+        0,
+        0,
+        110,
+        8,
+        26,
+        0,
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "exposure_truth_nearest_mm": 0.7014432549889088,
+  "decisions_truth_within_1_5_mm": 33,
+  "example_decision": {
+    "time_s": 6.9,
+    "cluster": 1,
+    "key_index": 2,
+    "action": 0,
+    "comparable": true,
+    "switch": true,
+    "new_key": false,
+    "n_particles": 1,
+    "history_particles": true,
+    "without_particles": 6,
+    "without_wall": 0,
+    "without_peer": 0
+  }
+}

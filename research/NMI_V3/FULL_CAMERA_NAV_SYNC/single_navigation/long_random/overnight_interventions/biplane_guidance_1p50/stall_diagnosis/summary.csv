@@ -1,0 +1,7 @@
+arm,checkpoint,mode,success,collision,timeout,lost,gains,losses,timeout_to_success,timeout_to_collision
+center_base,9000,nohold,216,522,30,0,16,3,14,241
+center_base,9000,breaker,222,515,31,0,20,1,20,233
+center_cnn,8000,nohold,213,474,64,17,48,4,47,298
+center_cnn,8000,breaker,211,440,104,13,42,0,41,267
+center_flow,6000,nohold,271,475,22,0,5,1,4,88
+center_flow,6000,breaker,270,475,23,0,5,2,5,86

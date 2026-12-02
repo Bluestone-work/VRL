@@ -1,0 +1,22 @@
+{
+ "budget": 10000,
+ "training_seed": 11301,
+ "nominal_speed_mm_s": 1.5,
+ "initial_weights": null,
+ "initial_sha256": null,
+ "arm": "direct",
+ "rule_score_bonus": 0,
+ "initial_epsilon": 0.65,
+ "guidance": "forks",
+ "episodes_per_batch": 40,
+ "gradient_steps_per_batch": 96,
+ "validation_routes": 192,
+ "test_routes": 768,
+ "additional_training_index_start": 400000,
+ "selection_order": [
+  "most safe",
+  "fewest collisions",
+  "least mean scored time",
+  "earliest epoch"
+ ]
+}

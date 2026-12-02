@@ -1,0 +1,3 @@
+{"seed": 41, "updates": 900, "distinct_train_tasks": 10, "windows": 253, "training_mae": 0.4848254323005676, "weight_delta_l2": 13.597365379333496}
+{"seed": 73, "updates": 900, "distinct_train_tasks": 10, "windows": 244, "training_mae": 0.5096305012702942, "weight_delta_l2": 13.559297561645508}
+{"seed": 101, "updates": 900, "distinct_train_tasks": 10, "windows": 232, "training_mae": 0.747321367263794, "weight_delta_l2": 12.988476753234863}

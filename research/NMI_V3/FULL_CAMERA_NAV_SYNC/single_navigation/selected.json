@@ -1,0 +1,10 @@
+{
+  "fork_reward_dqn_41": 15,
+  "fork_reward_dqn_73": 10,
+  "fork_reward_ppo_41": 10,
+  "fork_reward_ppo_73": 10,
+  "fork_current_dqn_41": 15,
+  "fork_current_dqn_73": 15,
+  "fork_current_ppo_41": 15,
+  "fork_current_ppo_73": 15
+}

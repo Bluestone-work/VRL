@@ -1,0 +1,6 @@
+{
+  "mode": "guarded",
+  "margin": 0.1,
+  "validation_net": 8,
+  "validation_harmed": 6
+}

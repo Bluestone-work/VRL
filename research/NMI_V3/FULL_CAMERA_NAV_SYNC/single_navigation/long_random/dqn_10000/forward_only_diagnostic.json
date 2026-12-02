@@ -1,0 +1,977 @@
+{
+ "summary": {
+  "n": 192,
+  "force_action": 0,
+  "endings": {
+   "success": 157,
+   "timeout": 23,
+   "collision": 12
+  },
+  "rule_saves": 1,
+  "rule_harms": 2,
+  "dqn_only_vs_rule": 4,
+  "rule_only_vs_dqn": 43
+ },
+ "rows": [
+  {
+   "index": 20000,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20001,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20002,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20003,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20004,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20005,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20006,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20007,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20008,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20009,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20010,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20011,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20012,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20013,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20014,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20015,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20016,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20017,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20018,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20019,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20020,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20021,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20022,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20023,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20024,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20025,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20026,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20027,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20028,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20029,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20030,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20031,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20032,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20033,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20034,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20035,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20036,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20037,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20038,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20039,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20040,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20041,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20042,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20043,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20044,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20045,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20046,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20047,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20048,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20049,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20050,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20051,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20052,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20053,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20054,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20055,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20056,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20057,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20058,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20059,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20060,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20061,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20062,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20063,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20064,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20065,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20066,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20067,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20068,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20069,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20070,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20071,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20072,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20073,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20074,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20075,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20076,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20077,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20078,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20079,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20080,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20081,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20082,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20083,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20084,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20085,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20086,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20087,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20088,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20089,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20090,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20091,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20092,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20093,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20094,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20095,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20096,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20097,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20098,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20099,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20100,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20101,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20102,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20103,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20104,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20105,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20106,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20107,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20108,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20109,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20110,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20111,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20112,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20113,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20114,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20115,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20116,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20117,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20118,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20119,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20121,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20122,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20123,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20124,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20125,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20126,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20127,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20128,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20129,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20130,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20131,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20132,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20133,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20134,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20135,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20136,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20137,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20138,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20139,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20140,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20141,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20142,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20143,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20144,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20145,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20146,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20147,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20148,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20149,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20150,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20151,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20152,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20153,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20154,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20155,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20156,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20157,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20158,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20159,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20160,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20161,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20163,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20164,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20165,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20166,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20167,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20168,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20169,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20170,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20171,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20172,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20173,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20174,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20175,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20176,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20177,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20178,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20179,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20180,
+   "ending": "timeout",
+   "safe": false
+  },
+  {
+   "index": 20181,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20182,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20183,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20184,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20185,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20186,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20187,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20188,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20189,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20190,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20191,
+   "ending": "success",
+   "safe": true
+  },
+  {
+   "index": 20192,
+   "ending": "collision",
+   "safe": false
+  },
+  {
+   "index": 20193,
+   "ending": "success",
+   "safe": true
+  }
+ ]
+}

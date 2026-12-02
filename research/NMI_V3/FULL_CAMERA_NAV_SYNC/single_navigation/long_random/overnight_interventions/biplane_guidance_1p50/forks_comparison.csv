@@ -1,0 +1,10 @@
+method,subset,routes,target,forks,full,additional_over_target,lost_vs_target,only_full_vs_forks,only_forks_vs_full,net_fraction_of_full_gain,wall,particle,collision,timeout,lost
+rule,all,768,122,319,634,198,1,325,10,0.384765625,425,1,426,23,0
+rule,with_junction,637,38,235,520,198,1,293,8,0.4087136929460581,380,1,381,21,0
+rule,without_junction,131,84,84,114,0,0,32,2,0.0,45,0,45,2,0
+optical,all,768,105,275,578,172,2,311,8,0.3594080338266385,466,4,470,23,0
+optical,with_junction,637,29,199,475,172,2,283,7,0.3811659192825112,415,2,417,21,0
+optical,without_junction,131,76,76,103,0,0,28,1,0.0,51,2,53,2,0
+risk_aware,all,768,112,290,616,178,0,333,7,0.3531746031746032,450,3,453,25,0
+risk_aware,with_junction,637,32,210,501,178,0,298,7,0.3795309168443497,401,3,404,23,0
+risk_aware,without_junction,131,80,80,115,0,0,35,0,0.0,49,0,49,2,0

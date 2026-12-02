@@ -1,0 +1,53 @@
+[
+  {
+    "method": "dqn",
+    "episodes": 2000,
+    "env_steps": 1001507,
+    "decisions": 205085,
+    "trained_decisions": 205085,
+    "updates": 34143,
+    "aux_updates": 305,
+    "batch": 84,
+    "phase": "mixed",
+    "example_coverage": {
+      "windows": 627,
+      "approaches": 3555
+    },
+    "random_only_episodes": 1600,
+    "random_only_steps": 852278,
+    "special_rollouts": 200,
+    "budget_cut": 0,
+    "endings": {
+      "collision": 930,
+      "timeout": 360,
+      "success": 701,
+      "lost": 9
+    }
+  },
+  {
+    "method": "ppo",
+    "episodes": 2223,
+    "env_steps": 1000000,
+    "decisions": 205190,
+    "trained_decisions": 205149,
+    "updates": 6600,
+    "aux_updates": 419,
+    "batch": 83,
+    "phase": "mixed",
+    "example_coverage": {
+      "windows": 627,
+      "approaches": 3555
+    },
+    "random_only_episodes": 1548,
+    "random_only_steps": 800803,
+    "special_rollouts": 337,
+    "budget_cut": 1,
+    "endings": {
+      "collision": 1146,
+      "timeout": 280,
+      "success": 789,
+      "lost": 7,
+      "budget_cut": 1
+    }
+  }
+]

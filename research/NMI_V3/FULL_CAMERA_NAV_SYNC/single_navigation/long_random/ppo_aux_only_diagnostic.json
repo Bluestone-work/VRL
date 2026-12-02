@@ -1,0 +1,26 @@
+{
+  "source": "ppo/before_special.pt",
+  "aux_updates": 419,
+  "ppo_updates": 0,
+  "optimizer": "fresh Adam lr 0.0003",
+  "seed": 193,
+  "outcomes": {
+    "collision": 160,
+    "timeout": 14,
+    "success": 18
+  },
+  "actions": [
+    0,
+    3,
+    93,
+    0,
+    2402,
+    1320,
+    0,
+    144,
+    5771,
+    0,
+    0,
+    0
+  ]
+}

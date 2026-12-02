@@ -1,0 +1,17 @@
+{
+  "eligible": 600,
+  "encounters": 81,
+  "fit": 60,
+  "validation": 21,
+  "threshold": 0.25,
+  "validation_rewards": {
+    "0.0": -1.7999999999999998,
+    "0.12": -0.6,
+    "0.25": 0.0
+  },
+  "references": [
+    "always enable",
+    "always disable"
+  ],
+  "test": "secondary safety ablation on fixed, untouched recovery cohort; no test-based retuning"
+}

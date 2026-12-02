@@ -1,0 +1,11 @@
+panel,episode,n,success,collision,timeout,lost
+original,192,192,85,86,19,2
+additional,192,192,93,80,19,0
+original,1600,192,96,58,36,2
+additional,1600,192,86,57,48,1
+original,2000,192,81,76,33,2
+additional,2000,192,89,73,30,0
+original,2192,192,57,104,27,4
+additional,2192,192,70,90,32,0
+original,2400,192,100,66,25,1
+additional,2400,192,99,65,28,0

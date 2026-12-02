@@ -1,0 +1,25 @@
+{
+  "trained": "at_128.pt",
+  "dev": {
+    "at_128.pt": [
+      100,
+      -7,
+      -54.56272160760459
+    ],
+    "at_256.pt": [
+      98,
+      -9,
+      -54.99437470710577
+    ],
+    "at_512.pt": [
+      98,
+      -9,
+      -54.220278847483826
+    ]
+  },
+  "primary": "paired safety versus original rule at original action rate and with original servo",
+  "controls": [
+    "discrete optical teacher",
+    "fitted Q before TD updates"
+  ]
+}

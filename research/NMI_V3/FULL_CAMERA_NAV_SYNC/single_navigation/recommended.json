@@ -1,0 +1,8 @@
+{
+  "arm": "fork_current",
+  "method": "bounded_dqn",
+  "rounds": {
+    "41": 5,
+    "73": 10
+  }
+}

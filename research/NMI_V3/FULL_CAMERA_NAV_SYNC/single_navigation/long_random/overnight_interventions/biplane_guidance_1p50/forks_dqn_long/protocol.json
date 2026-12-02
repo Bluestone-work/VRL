@@ -1,0 +1,21 @@
+{
+ "budget": 10000,
+ "training_seed": 11301,
+ "nominal_speed_mm_s": 1.5,
+ "initial_weights": "/home/wj/桌面/vascular_marl_local.tar./research/NMI_V3/FULL_CAMERA_NAV_SYNC/single_navigation/long_random/overnight_interventions/optical_10000.pt",
+ "initial_sha256": "ca9a6d972df2c282fb5a6846a1516f35dc4e14885111fa28fd8e631e79022aff",
+ "arm": "optical",
+ "rule_score_bonus": 0,
+ "guidance": "forks",
+ "episodes_per_batch": 40,
+ "gradient_steps_per_batch": 96,
+ "validation_routes": 192,
+ "test_routes": 768,
+ "additional_training_index_start": 400000,
+ "selection_order": [
+  "most safe",
+  "fewest collisions",
+  "least mean scored time",
+  "earliest epoch"
+ ]
+}

@@ -1,0 +1,1 @@
+{"method": "dqn", "episodes": 12400, "env_steps": 5184126, "decisions": 1064304, "trained_decisions": 1064304, "updates": 177162, "aux_updates": 8896, "batch": 518, "phase": "mixed", "example_coverage": {"windows": 627, "approaches": 3555}}

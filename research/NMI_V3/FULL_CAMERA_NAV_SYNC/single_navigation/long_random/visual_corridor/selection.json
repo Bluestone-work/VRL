@@ -1,0 +1,23 @@
+{
+  "name": "track_escape",
+  "trained": "track_escape_train256.pt",
+  "dev": {
+    "track_escape_train256.pt": [
+      100,
+      -10,
+      -53.79998251989288
+    ],
+    "track_escape_train512.pt": [
+      99,
+      -10,
+      -53.88045126989289
+    ],
+    "track_escape_train1024.pt": [
+      99,
+      -10,
+      -53.87967001989289
+    ]
+  },
+  "primary": "trained vs rule, safe arrival",
+  "secondary": "untrained prior vs rule"
+}

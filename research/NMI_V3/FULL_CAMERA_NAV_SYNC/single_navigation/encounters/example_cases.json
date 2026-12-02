@@ -1,0 +1,23 @@
+{
+  "rescued_case": [
+    "be3a1a694a3984247b68",
+    "single0",
+    "jump",
+    "seeded_particle"
+  ],
+  "harmed_case": [
+    "07136a7ccb9447f0870c",
+    "single1",
+    "strong",
+    "natural"
+  ],
+  "missed_rescue": [
+    [
+      "07136a7ccb9447f0870c",
+      "single0",
+      "jump",
+      "natural"
+    ],
+    4
+  ]
+}

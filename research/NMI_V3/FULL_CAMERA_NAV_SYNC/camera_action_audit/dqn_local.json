@@ -1,0 +1,121 @@
+{
+  "method": "dqn",
+  "task": "a711557a83f4674e2a3e",
+  "flow": "jump",
+  "seed": 41,
+  "by_cluster": {
+    "1": {
+      "decisions": 87,
+      "switches": 40,
+      "detected": 0,
+      "actions": {
+        "前进 +n": 1,
+        "前进 +b": 58,
+        "保持": 3,
+        "前进 +n+b": 12,
+        "短前进": 6,
+        "后退": 7
+      }
+    },
+    "2": {
+      "decisions": 83,
+      "switches": 29,
+      "detected": 0,
+      "actions": {
+        "前进 +n+b": 2,
+        "后退": 9,
+        "前进 −n−b": 1,
+        "前进 +b": 4,
+        "前进": 41,
+        "前进 +n−b": 12,
+        "前进 −b": 1,
+        "前进 −n+b": 13
+      }
+    }
+  },
+  "switch_reverted_by_previous_feature": {
+    "goal": 6,
+    "velocity": 9,
+    "command": 34,
+    "tracking": 0,
+    "wall": 0,
+    "particles": 0,
+    "peer": 0
+  },
+  "actual": {
+    "success": false,
+    "safe": false,
+    "time_s": 41.219475146457384,
+    "wall_s": 16.63287207395753,
+    "particle_s": 0.0,
+    "action_counts": [
+      [
+        0,
+        6,
+        7,
+        1,
+        12,
+        58,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        41,
+        0,
+        9,
+        0,
+        2,
+        4,
+        13,
+        0,
+        1,
+        1,
+        12,
+        0
+      ]
+    ]
+  },
+  "masked": {
+    "success": false,
+    "safe": false,
+    "time_s": 41.219475146457384,
+    "wall_s": 16.63287207395753,
+    "particle_s": 0.0,
+    "action_counts": [
+      [
+        0,
+        6,
+        7,
+        1,
+        12,
+        58,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        41,
+        0,
+        9,
+        0,
+        2,
+        4,
+        13,
+        0,
+        1,
+        1,
+        12,
+        0
+      ]
+    ]
+  },
+  "exposure_truth_nearest_mm": 1.873697558200787,
+  "decisions_truth_within_1_5_mm": 0
+}

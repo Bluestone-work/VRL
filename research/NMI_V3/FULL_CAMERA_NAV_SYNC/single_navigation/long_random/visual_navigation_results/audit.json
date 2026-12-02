@@ -1,0 +1,32 @@
+{
+ "escape": {
+  "confirmation_routes": 512,
+  "unique_scene_seeds": 512,
+  "anatomies": 9,
+  "training_episodes": 512
+ },
+ "corridor": {
+  "confirmation_routes": 640,
+  "unique_scene_seeds": 640,
+  "anatomies": 9,
+  "training_episodes": 1024
+ },
+ "servo": {
+  "confirmation_routes": 768,
+  "unique_scene_seeds": 768,
+  "anatomies": 9
+ },
+ "flow_recovery": {
+  "confirmation_routes": 768,
+  "unique_scene_seeds": 768,
+  "anatomies": 9,
+  "training_episodes": 1536
+ },
+ "direct": {
+  "confirmation_routes": 512,
+  "unique_scene_seeds": 512,
+  "anatomies": 9,
+  "training_episodes": 512,
+  "distillation_episodes": 128
+ }
+}

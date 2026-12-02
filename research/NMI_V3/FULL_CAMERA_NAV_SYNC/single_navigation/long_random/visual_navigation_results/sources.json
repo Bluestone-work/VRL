@@ -1,0 +1,40 @@
+{
+ "escape": {
+  "rule": "visual_escape/confirm_rule_.jsonl",
+  "dqn": "visual_escape/confirm_centre_centre_train256.jsonl",
+  "prior": "visual_escape/confirm_centre_.jsonl"
+ },
+ "corridor": {
+  "rule": "visual_corridor/confirm_rule_.jsonl",
+  "dqn": "visual_corridor/confirm_track_escape_track_escape_train256.jsonl",
+  "prior": "visual_corridor/confirm_track_escape_.jsonl"
+ },
+ "servo": {
+  "rule": "visual_servo/confirm_stock_rule.jsonl",
+  "dqn": "visual_servo/confirm_adaptive_dqn.jsonl",
+  "prior": "visual_servo/confirm_adaptive_prior.jsonl",
+  "same_tracker_rule": "visual_servo/confirm_adaptive_rule.jsonl",
+  "stock_dqn": "visual_servo/confirm_stock_dqn.jsonl"
+ },
+ "lumen": {
+  "rule": "visual_servo/confirm_stock_rule.jsonl",
+  "dqn": "visual_lumen/confirm_1.8_dqn.jsonl",
+  "prior": "visual_lumen/confirm_1.8_prior.jsonl",
+  "same_tracker_rule": "visual_lumen/confirm_1.8_rule.jsonl"
+ },
+ "flow_recovery": {
+  "dqn": "visual_flow_recovery/confirm_0.5_dqn_at_768.jsonl",
+  "prior": "visual_flow_recovery/confirm_0.5_prior_.jsonl",
+  "lumen_rule": "visual_flow_recovery/confirm_0.5_lumen_rule_.jsonl",
+  "matched_rule": "visual_flow_recovery/confirm_0.5_matched_rule_.jsonl",
+  "rule": "visual_flow_recovery/confirm_0.5_stock_rule_.jsonl",
+  "gate": "visual_recovery_gate/confirm_fit.jsonl",
+  "disabled": "visual_recovery_gate/confirm_off.jsonl"
+ },
+ "direct": {
+  "rule": "direct_optical_dqn/confirm_rule_.jsonl",
+  "dqn": "direct_optical_dqn/confirm_dqn_at_128.jsonl",
+  "prior": "direct_optical_dqn/confirm_dqn_at_0.jsonl",
+  "teacher": "direct_optical_dqn/confirm_teacher_.jsonl"
+ }
+}

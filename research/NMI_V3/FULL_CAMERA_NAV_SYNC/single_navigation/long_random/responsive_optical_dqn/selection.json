@@ -1,0 +1,25 @@
+{
+  "dev": {
+    "short": [
+      101,
+      -5,
+      -53.136892438821164
+    ],
+    "fine": [
+      101,
+      -5,
+      -53.45564243882116
+    ],
+    "short_fine": [
+      101,
+      -6,
+      -52.87751743882117
+    ]
+  },
+  "qualified": false,
+  "criterion": {
+    "minimum_safe": 103,
+    "maximum_collisions": 11
+  },
+  "confirmation_opened": false
+}

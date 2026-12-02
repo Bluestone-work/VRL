@@ -1,0 +1,4 @@
+reference,arm,episodes,routes,safe,rule_safe,collision,timeout,lost,wall,particle,rescued,sacrificed,rescued_timeouts,rescued_collisions,mean_scored_s,paired_p
+rule,center_both,9000,768,184,319,323,251,10,313,10,7,142,0,7,74.8955203684723,8.25930585661039e-34
+optical,center_both,9000,768,184,275,323,251,10,313,10,21,112,0,21,74.8955203684723,3.316620298377512e-16
+trained_residual,center_both,9000,768,184,275,323,251,10,313,10,18,109,0,18,74.8955203684723,4.569610902658239e-17

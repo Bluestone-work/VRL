@@ -1,0 +1,9 @@
+{"version": "small_masks", "seed": 41, "windows": 104, "approaches": 777, "updates": 1200, "weight_delta": 8.95607852935791, "fit_mae": 0.6602157354354858}
+{"version": "small_masks", "seed": 73, "windows": 104, "approaches": 777, "updates": 1200, "weight_delta": 8.921651840209961, "fit_mae": 0.6582276225090027}
+{"version": "small_masks", "seed": 101, "windows": 104, "approaches": 777, "updates": 1200, "weight_delta": 9.091179847717285, "fit_mae": 0.6581324934959412}
+{"version": "expanded_rays", "seed": 41, "windows": 627, "approaches": 3555, "updates": 1200, "weight_delta": 9.07266616821289, "fit_mae": 0.9223813414573669}
+{"version": "expanded_rays", "seed": 73, "windows": 627, "approaches": 3555, "updates": 1200, "weight_delta": 8.816516876220703, "fit_mae": 0.9372878074645996}
+{"version": "expanded_rays", "seed": 101, "windows": 627, "approaches": 3555, "updates": 1200, "weight_delta": 9.537018775939941, "fit_mae": 0.9307165145874023}
+{"version": "expanded_masks", "seed": 41, "windows": 627, "approaches": 3555, "updates": 1200, "weight_delta": 8.450919151306152, "fit_mae": 0.9089668989181519}
+{"version": "expanded_masks", "seed": 73, "windows": 627, "approaches": 3555, "updates": 1200, "weight_delta": 8.814565658569336, "fit_mae": 0.9066218137741089}
+{"version": "expanded_masks", "seed": 101, "windows": 627, "approaches": 3555, "updates": 1200, "weight_delta": 7.154666423797607, "fit_mae": 0.9254295825958252}

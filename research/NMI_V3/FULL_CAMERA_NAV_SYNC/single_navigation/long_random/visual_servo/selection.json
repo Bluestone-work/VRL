@@ -1,0 +1,1 @@
+{"servo": "adaptive", "name": "track_escape", "trained": "track_escape_train256.pt", "primary": "paired safe arrivals, adaptive tracker DQN vs stock rule", "controls": ["rule on identical tracker", "DQN on stock tracker"]}

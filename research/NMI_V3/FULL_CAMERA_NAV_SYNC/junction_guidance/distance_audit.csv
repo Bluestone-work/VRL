@@ -1,0 +1,5 @@
+method,task,metric,active_navigating_steps,euclidean_closer,closer_but_graph_farther
+dqn,a711557a83f4674e2a3e,next_key,826,464,57
+dqn,a711557a83f4674e2a3e,final_target,826,603,5
+ppo,45cbf82f28a48d755796,next_key,692,579,56
+ppo,45cbf82f28a48d755796,final_target,692,544,21

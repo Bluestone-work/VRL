@@ -1,0 +1,14 @@
+{
+  "original_dqn_41": 6,
+  "original_dqn_73": 6,
+  "original_ppo_41": 6,
+  "original_ppo_73": 6,
+  "fork_dqn_41": 6,
+  "fork_dqn_73": 6,
+  "fork_ppo_41": 3,
+  "fork_ppo_73": 6,
+  "fork_reward_dqn_41": 3,
+  "fork_reward_dqn_73": 3,
+  "fork_reward_ppo_41": 3,
+  "fork_reward_ppo_73": 6
+}

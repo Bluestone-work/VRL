@@ -1,0 +1,23 @@
+{
+  "name": "centre",
+  "trained": "centre_train256.pt",
+  "dev": {
+    "": [
+      98,
+      -13,
+      -54.01169228330387
+    ],
+    "centre_train256.pt": [
+      98,
+      -13,
+      -54.00622353330387
+    ],
+    "centre_train512.pt": [
+      98,
+      -13,
+      -54.00622353330387
+    ]
+  },
+  "primary": "trained vs rule, safe arrival",
+  "secondary": "untrained prior vs rule"
+}
