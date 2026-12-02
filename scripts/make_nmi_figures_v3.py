@@ -131,7 +131,7 @@ def scene_for(task_doc):
 def config_from(row):
     from marl.v3.configuration import Configuration
     c = dict(row['configuration'])
-    return Configuration(**{k: c[k] for k in ('method', 'n', 'tours', 'release_stations', 'release_order',
+    return Configuration(key_path_points=c.get('key_path_points', []), **{k: c[k] for k in ('method', 'n', 'tours', 'release_stations', 'release_order',
                                              'release_times', 'routes', 'predicted', 'certificate',
                                              'planning_time_s', 'search')})
 

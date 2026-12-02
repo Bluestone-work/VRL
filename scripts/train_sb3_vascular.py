@@ -145,6 +145,11 @@ class VascularSB3Env(gym.Env):
         targets = ep.plan_targets_now(est)
         rule = ep.ctl.act(targets, est)  # update route frames/carrot
         hold = ep.hold(est)
+        return self.observation_from_estimate(est, targets, rule, hold)
+
+    def observation_from_estimate(self, est, targets, rule, hold):
+        """Encode an existing camera estimate without advancing sensing or replanning."""
+        ep = self.ep
         frames = ep.ctl.frames(est)
         self.features.push(ep, est, hold)
         histories, masks, contexts = [], [], []

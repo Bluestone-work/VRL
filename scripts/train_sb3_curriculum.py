@@ -274,7 +274,10 @@ class CurriculumVascularEnv(VascularSB3Env):
                 self.ep.ctl.slow = self.navigation_slow
             self._initialize_encounters()
             self.scene_initialized = True
-        obs = super()._observe()
+        return super()._observe()
+
+    def observation_from_estimate(self, est, targets, rule, hold):
+        obs = super().observation_from_estimate(est, targets, rule, hold)
         est, targets, hold, frames = self.current
         if not self.prediction:
             obs["ctx"][:, 19:25] = 0.
