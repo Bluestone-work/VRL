@@ -165,11 +165,18 @@ class SceneBuilder:
         self.base_task_hash = digest(shared)
         self.probe = probe                       # preoperative model used by the planner (geometry + targets)
 
-    def env_factory(self, release_stations):
-        """Factory for LysisEpisode(env_factory=...): clusters start parked at their release stations."""
+    def env_factory(self, release_stations, *, particle_positions=None):
+        """Start parked clusters at the registered releases, optionally with a labelled particle layout."""
         from environments.mca_physical_env import MCAPhysicalEnv
         task, targets, particles = self.task, self.targets, self.particles
         geometry, base_hash = self.geometry, self.base_task_hash
+        scenario_hash = base_hash
+        if particle_positions is not None:
+            from scripts.multicluster_protocol import digest
+            particles = np.asarray(particle_positions, dtype=float)
+            if particles.shape != self.particles.shape:
+                raise ValueError("particle count must match the registered scene")
+            scenario_hash = digest(dict(base=base_hash, particles=particles.tolist()))
         release_stations = [int(s) for s in release_stations]
 
         def factory(base, n, seed):
@@ -184,7 +191,7 @@ class SceneBuilder:
                     and np.array_equal(env.positions_mm[n:], particles)):
                 raise AssertionError('base task is not reproduced for this configuration')
             env.park(np.arange(n))
-            manifest = dict(base_task_hash=base_hash, scenario_hash=base_hash, accepted_seed=int(task.seed),
+            manifest = dict(base_task_hash=base_hash, scenario_hash=scenario_hash, accepted_seed=int(task.seed),
                             release_stations=release_stations, deployment='catheter_release_v3',
                             selected_start_indices=list(range(n)))
             return env, manifest

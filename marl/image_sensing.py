@@ -11,7 +11,8 @@ Per control step and per view
      its window is missed (track lost -> re-detected next frame in a doubled window).
   2. Rendering. Every cluster and particle whose projection falls in the crop is drawn as a Gaussian spot
      (sigma = physical radius blurred by the optics PSF), with intensity proportional to its projected
-     area. The lumen is drawn as a faint background (contrast-filled phantom). Pixel noise: Gaussian read
+     area. The default particle images use a uniform background. Full-route policies obtain wall silhouettes
+     separately. Pixel noise: Gaussian read
      noise + shot noise. Motion blur over the exposure.
   3. Detection. Background subtraction, threshold at `k_sigma` x noise, connected components, intensity-
      weighted centroid and area. Blobs are classified cluster / particle by area. This stands in for the
@@ -33,7 +34,7 @@ from scipy import ndimage
 from marl.deployable_sensing import DeployableSensor, Estimate
 
 
-CROP_PX, CROP_HALF_MM = 32, .8       # learned-controller image input: 1.6 mm field, 50 um/px
+CROP_PX, CROP_HALF_MM = 32, .8       # optional image-policy crop; full-route DQN/IPPO use detector features
 
 
 @dataclass(frozen=True)
@@ -90,6 +91,7 @@ def ultrasound_camera(rng):
 
 
 class ImageSensor(DeployableSensor):
+    include_map_labels = True
     def _match(self, p, prev, banned=()):
         if not self.cam.centerline_match:
             return super()._match(p, prev, banned)
@@ -125,6 +127,9 @@ class ImageSensor(DeployableSensor):
         self.flux_thresh = float(np.sqrt(flux(rb, 1.)*flux(rp, (rp/rb)**2*4.)))
         self.err_log = []                                   # (true - est) for evaluation only, never fed back
 
+    def _background(self, origin, axes):
+        return self.cam.background
+
     # ---------- rendering (simulator side) ----------
     def _render(self, centre_uv, axes, prev_pos, pos):
         """One window of one view. axes: indices of the two world axes seen by this view."""
@@ -147,7 +152,7 @@ class ImageSensor(DeployableSensor):
                     continue
                 du = np.arange(a0, a1)-uv[k, 0]; dv = np.arange(b0, b1)-uv[k, 1]
                 img[a0:a1, b0:b1] += amp/c.exposure_steps*np.exp(-du[:, None]**2/(2*sig**2))*np.exp(-dv[None, :]**2/(2*sig**2))
-        img += c.background
+        img += self._background(origin, axes)
         field = getattr(self, 'obstacle_field', None)
         if field is not None:      # obstacles absorb light under brightfield: dark disks (v3 benchmark)
             OP, OR, _ = field.positions()
@@ -338,16 +343,18 @@ class ImageSensor(DeployableSensor):
         cl_est = np.where(seen, cl_est, self.track+self.track_vel*self.dt*g)
         self.track = cl_est.copy()
         # latency: the controller sees the previous frame's estimate
-        self.frames_buf.append((cl_est.copy(), parts_world, crops, float(env.elapsed_s)))
-        meas, parts_world, self.crops, frame_time = self.frames_buf[max(len(self.frames_buf)-1-self.cfg.latency_steps, 0)]
+        self.frames_buf.append((cl_est.copy(), parts_world, crops, float(env.elapsed_s), seen.copy()))
+        meas, parts_world, self.crops, frame_time, measured_axes = self.frames_buf[max(len(self.frames_buf)-1-self.cfg.latency_steps, 0)]
         if len(self.frames_buf) > self.cfg.latency_steps+2:
             self.frames_buf.pop(0)
         self.err_log.append(np.linalg.norm(meas-truth[:n], axis=1)[env.active[:n]])
         pos = meas.copy(); active = env.active[:n].copy()
         vel = np.zeros_like(pos) if self.prev_pos is None else (pos-self.prev_pos)/(self.dt*g)
-        edge = self._match_frame(pos)
-        station = np.array([int(self.ends[e][int(np.argmin(np.linalg.norm(self.points[self.ends[e]]-pos[i], axis=1)))])
-                            for i, e in enumerate(edge)])
+        edge = station = None
+        if self.include_map_labels:
+            edge = self._match_frame(pos)
+            station = np.array([int(self.ends[e][int(np.argmin(np.linalg.norm(self.points[self.ends[e]]-pos[i], axis=1)))])
+                                for i, e in enumerate(edge)])
         parts = []
         for i in range(n):
             P = np.array([p for p in parts_world[i] if np.linalg.norm(p-pos[i]) < self.cfg.particle_radius_mm]).reshape(-1, 3)
@@ -363,8 +370,11 @@ class ImageSensor(DeployableSensor):
         rel = pos[None, :, :]-pos[:, None, :]
         vis = (np.linalg.norm(rel, axis=2) <= self.cfg.peer_radius_mm) & active[:, None] & active[None, :]
         np.fill_diagonal(vis, False)
-        self.prev_pos, self.prev_edge = pos.copy(), edge.copy()
+        self.prev_pos = pos.copy()
+        if edge is not None:
+            self.prev_edge = edge.copy()
         estimate = Estimate(pos=pos, vel=vel, edge=edge, station=station, active=active, particles=parts,
                             peers_rel=np.where(vis[..., None], rel, 0.), peers_vis=vis, clot_alive=env.masses > 0)
+        estimate.measured_axes = measured_axes
         estimate.frame_time_s = frame_time  # camera acquisition clock; held frames retain this timestamp
         return estimate

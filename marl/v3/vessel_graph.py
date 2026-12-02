@@ -116,6 +116,37 @@ class VesselGraph:
         return float(self.dist[a, b]) / float(A.get('deployment', 'catheter_speed_mm_s'))
 
     # -------------------------------------------------------------- key graph
+    def key_path_points(self, config, targets, max_gap_mm=2.0):
+        """Compress the selected route per target leg; retain junctions, bends and endpoints."""
+        plans = []
+        for route, start, tour in zip(config.routes, config.release_stations, config.tours):
+            if not route or route[0] != start:
+                raise ValueError("route must begin at its release station")
+            legs = []
+            index = 0
+            for target in tour:
+                end = route.index(int(targets[target]), index)
+                leg = route[index:end + 1]
+                keep = [leg[0]]
+                gap = 0.
+                for j in range(1, len(leg) - 1):
+                    prev, cur, nxt = self.points[leg[j - 1:j + 2]]
+                    gap += np.linalg.norm(cur - prev)
+                    incoming = cur - self.points[keep[-1]]
+                    outgoing = nxt - cur
+                    sharp = incoming @ outgoing < .866 * np.linalg.norm(incoming) * np.linalg.norm(outgoing)
+                    if self.degree[leg[j]] >= 3 or sharp or gap >= max_gap_mm:
+                        keep.append(leg[j])
+                        gap = 0.
+                if keep[-1] != leg[-1]:
+                    keep.append(leg[-1])
+                legs.append(keep)
+                index = end
+            if index != len(route) - 1:
+                raise ValueError("unused stations after final target")
+            plans.append(legs)
+        return plans
+
     def key_graph(self, targets, release):
         """Coarse graph for reporting: nodes = root, bifurcations, leaves, targets, release candidates."""
         import networkx as nx

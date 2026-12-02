@@ -63,6 +63,9 @@ class Configuration:
     planning_time_s: float = 0.
     search: dict = field(default_factory=dict)
 
+    # One ordered list of centreline station IDs per assigned target leg, per cluster.
+    key_path_points: list = field(default_factory=list)
+
     def hash(self, base_task_hash):
         from scripts.multicluster_protocol import digest
         return digest(dict(base=base_task_hash, n=self.n, tours=self.tours, release_stations=self.release_stations,
@@ -537,6 +540,7 @@ class Planner:
                                         topology=self.topology, J_by_n={str(k): float(v) for k, v in Js.items()},
                                         logs={str(k): v for k, v in logs.items()}, sim_calls=self.sim_calls,
                                         epsilon=self.eps, n_candidates=ks))
+        cfg.key_path_points = self.g.key_path_points(cfg, self.targets)
         return cfg
 
 
@@ -589,5 +593,6 @@ def crossing_configuration(planner, k, min_violation_s=2., min_travel_mm=5., cap
                                 predicted=dict(pred, downstream_free_violation_s=viol), certificate='crossing_condition',
                                 planning_time_s=float(time.monotonic() - t0),
                                 search=dict(checked=checked, candidates=len(cands)))
+            cfg.key_path_points = planner.g.key_path_points(cfg, planner.targets)
             return cfg, dict(checked=checked, candidates=len(cands), found=True)
     return None, dict(checked=checked, candidates=len(cands), found=False)

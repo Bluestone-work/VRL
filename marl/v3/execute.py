@@ -36,7 +36,7 @@ def release_aware_tpg(env, tours, station_path, d_min, release_s):
 
 def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=False, local='pursuit',
                       coordination=None, hold_mode='zero', controller_factory=None, latency_steps=1,
-                      variation=None, wall_projection=True):
+                      variation=None, wall_projection=True, waypoint_policy=None):
     """coordination in {none, tpg, stpg, ccbs, proposed} (default: tpg if tpg else none);
     hold_mode 'zero' (legacy zero command) or 'station' (PI position hold);
     controller_factory(ep, ctx) -> callable(ep, est, targets, rule, hold) giving local commands
@@ -45,6 +45,8 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
     from marl.deployable_sensing import DeployableConfig
     from marl.vessel_sdf import VesselSDF, project_local_commands
     from marl.v3.scene import FLOW_MODES, attach_variation
+    if local in ('waypoint_dqn', 'centerline_dqn') and controller_factory is None and waypoint_policy is None:
+        raise ValueError(f"{local} requires a trained waypoint_policy")
     cfg = A.load()
     task = scene.task
     n = int(config.n)
@@ -82,7 +84,14 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
     hold_anchor = np.full((n, 3), np.nan); drift_int = np.zeros(n); drift_max = np.zeros(n); held_s = np.zeros(n)
     ctx = dict(tours=tours, release_stations=list(config.release_stations), release_times=rel, d_safe=d_safe,
                deadline=deadline, n_targets=len(scene.targets))
-    controller = controller_factory(ep, ctx) if controller_factory is not None else SettleGuard(ep)
+    if controller_factory is not None:
+        controller = controller_factory(ep, ctx)
+    elif local in ('waypoint', 'waypoint_endpoints', 'waypoint_dqn', 'centerline_rule', 'centerline_dqn'):
+        from marl.v3.waypoint_dqn import WaypointController
+        controller = WaypointController(ep, ctx, config, policy=waypoint_policy,
+                                        intermediate_keys=local != 'waypoint_endpoints', centerline=local.startswith('centerline_'))
+    else:
+        controller = SettleGuard(ep)
     from marl.v3.vessel_graph import VesselGraph
     _vg = VesselGraph(env) if (coordination == 'proposed' and n > 1) else None  # headway needs depths
 
@@ -184,7 +193,7 @@ def run_configuration(scene, config, *, tpg=True, shield=True, record_trace=Fals
                    wall_rewritten=wall_rw, cmd_world=ep.sent_world, actual_velocity=env.velocity_mm_s,
                    delivered_mask=delivered_mask)
         if hasattr(controller, 'after_step'):
-            ctx.update(current=current.copy())
+            ctx.update(current=current.copy(), wall_clearance_mm=clearance)
             controller.after_step(ep, out, info, ctx, newly)
         if trace is not None:
             trace.append(dict(t=t_now, pos=env.positions_mm[:n].round(4).tolist(), active=env.active[:n].tolist(),
