@@ -1,4 +1,4 @@
-# Acceptance report (status after Phases A, B and C, 2026-11-28)
+# Acceptance report (status after Phases A, B and C, 2026-11-28; Phase D/E rows updated 2026-11-29)
 
 Verdict scale: PASS / FAIL / INCONCLUSIVE / NOT RUN. Every verdict refers to simulation unless stated.
 Evidence: `CONFIGURATION_RESULTS/REPORT.md` (frozen test set, 120 base tasks, 9 arms, fixed local controller).
@@ -10,8 +10,10 @@ Evidence: `CONFIGURATION_RESULTS/REPORT.md` (frozen test set, 120 base tasks, 9 
 | A | literature (local evidence only; web blocked), code audit, protocol fixes, four-metric evaluator | DONE — `LITERATURE_AND_TRANSFER.md`, `CODE_AUDIT.md`, `FOUR_METRIC_DEFINITIONS.md`, `marl/v3/metrics.py` |
 | B | graph configuration (N, release, allocation, schedule), exact reference, configuration arms | DONE — validation (45) + frozen test (120) |
 | C | scheduling baselines (STPG, CCBS, uncertainty-aware switching), the in-corridor headway gate, station keeping during holds | DONE — pilot `COORDINATION_RESULTS/REPORT.md`, frozen test (120 tasks × 2 configuration sources × 10 arms) `COORDINATION_RESULTS/TEST_REPORT.md`. HC3, HC4 PASS (no time or success cost); HC1, HC2, HC5 INCONCLUSIVE |
-| D–G | variable-size interaction-aware RL, predictor, ablations, multi-seed comparison incl. PAC-NMPC | NOT RUN (design in `LOCAL_INTERACTION_RL.md`) |
-| H | Fig. 1–6 and Extended Data | Fig. 2 drafted from Phase B (`research/figures/NMI_v3/`); others NOT RUN |
+| D | variable-size interaction-aware policy, predictor, training protocol | PARTIAL (2026-11-29) — D2 and D4 gates PASS (`RL_RESULTS/eval_baseline.jsonl`, `RL_RESULTS/predictor/`); trainer, paired evaluator and predictor builder in `scripts/v3/` |
+| E | pilot training at the registered budget | FAIL as registered — `full` × 3 seeds reach 52.5-58.3% success vs the 84.5% bar (pursuit 82.5%). Budget sensitivity at 5× (200 iter × 12 ep, seeds 0/1) reaches 68.3% and 50.8%, entropy still falling: the budget, not the architecture, is what both runs measure (`RL_RESULTS/budget/`, `LOCAL_INTERACTION_RL.md`) |
+| F–G | ablation grid, multi-seed comparison incl. PAC-NMPC | NOT RUN — suspended; the grid needs a budget at which the greedy policy reaches the pursuit baseline, and no such budget has been found yet |
+| H | Fig. 1–6 and Extended Data | Fig. 1–6 drafted from the frozen Phase B and C results (`scripts/make_nmi_figures_v4.py` → `~/桌面/VRL_NMI_figures_v4`, 2026-11-28): every number from `CONFIGURATION_RESULTS` and `COORDINATION_RESULTS`, no placeholder panels, no in vitro figure. Extended Data NOT RUN; the figures predate the Phase D/E results below |
 | I | physical magnetic validation | NOT RUN — protocol only (`MAGNETIC_VALIDATION/PROTOCOL.md`) |
 
 ## The twelve questions

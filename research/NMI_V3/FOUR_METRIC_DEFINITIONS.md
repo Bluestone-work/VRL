@@ -10,7 +10,7 @@ Registered parameters: `configs/v3/assumptions.json`.
 |---|---|
 | Time origin | Catheter insertion, t = 0. Deployment, release, navigation and waiting are inside the mission. |
 | Deadline | 300 s (`mission.deadline_s`). |
-| Target delivered | The cluster **assigned** to the target first comes within 0.30 mm (centre to target station). Incidental passes by other clusters do not count. Arrival time is a delivery proxy: drug release and dose are not modelled. |
+| Target delivered | The cluster **assigned** to the target first reaches a simulator-computed along-centreline distance of at most 0.30 mm to the target station. The evaluator projects the true position onto its current edge and uses the remaining graph distance (MCAPhysicalEnv._target_distances). Radial offset is omitted. The 2026-11-29 replay audit found 8/48 pursuit and 14/18 DQN recorded arrivals with simultaneous 3-D centre-to-target distances above 0.30 mm on the 15 waypoint validation tasks (WAYPOINT_PILOT/validation_sensing_audit.jsonl). Incidental passes by other clusters do not count. Arrival time is a delivery proxy: drug release and dose are not modelled. |
 | Released / active cluster | Released from the catheter and not lost. Parked clusters (still in the catheter) are excluded from every safety and interaction quantity. |
 | Lost cluster | Left the simulated domain through a boundary node (`exit_node >= 0`). |
 | d_safe | 2.0 mm centre-to-centre (simulation assumption, not calibrated against magnetic measurements). Surface distance = d − 0.16 mm. |

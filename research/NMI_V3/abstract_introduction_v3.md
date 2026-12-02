@@ -1,5 +1,7 @@
 # Abstract and introduction, V3 draft (2026-11-28)
 
+Historical draft for the configuration experiments. The current navigation question and evidence boundaries are in [PAPER_STORY.md](PAPER_STORY.md).
+
 Numbers come from `CONFIGURATION_RESULTS/REPORT.md` (simulation, frozen test set of 120 tasks).
 **[Bracketed]** text depends on phases not yet run. References need the verification listed in
 `LITERATURE_AND_TRANSFER.md` before submission.

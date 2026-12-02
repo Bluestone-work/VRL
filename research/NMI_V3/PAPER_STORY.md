@@ -1,30 +1,21 @@
-# Paper story (V3)
+# 未知血流下多磁性颗粒团的三维血管协同导航
 
-**Working title.** Hierarchical swarm intelligence for cooperative navigation of magnetic microrobot clusters.
+**研究问题。** 术前已知多个递药靶点，各团从彼此分开的导管可达站点同时释放。局部血流及磁驱动响应在执行时存在不确定性。如何让各团凭局部观测到达各自获分配的靶点，并在共享管段安全通行？
 
-**One-sentence claim (current evidence).** A graph-based global layer that decides, from the vessel map
-alone, how many magnetic clusters to deploy, where the catheter releases them, which lesions each
-serves and in which order they pass shared vessels makes multi-cluster navigation faster, more
-successful and free of inter-cluster spacing violations, compared with a fixed configuration; most of
-the gain comes from where clusters are released, and the number of clusters can be minimised without
-losing performance.
+## 任务与控制
 
-**Second claim (to be tested, Phases D–G).** A local policy shared by all clusters handles what the map
-cannot predict (flow, patient-specific actuation, moving obstacles, residual neighbour interactions).
-Allowed only if it beats pure pursuit and PAC-NMPC on the same tasks and configurations.
+- 术前 CT 或 MR 可提供血管拓扑和递药靶点。仿真使用已给定的血管树与靶点。在两个起点三维中心距至少 10 mm 的仿真假设下，让到分配靶点的血管路径总长尽可能短，两团在 0 s 同时释放。每个导航对照共用团数、起点、释放条件、靶点归属和关键点，保留起点到靶点的真实剩余路程。
+- 高层沿用已有图规划能力，给每个团下发靶点、访问顺序和下一关键点。局部导航阶段接收已配准的关键点和局部相机观测。执行中用近几次驱动指令与实际位移估计漂移，决定前进、修正方向或让行。
+- 多团协同关注同一驱动作用下其他团如何响应，以及在分叉、汇流和狭窄管段由谁先过。团距是可测的冲突代理，2 mm 为当前仿真阈值，磁串扰和可执行驱动范围需要平台测量。
 
-**Story arc.**
-1. Multifocal targets need several clusters; several magnetic clusters interact and share vessels.
-2. Macro-scale swarms solve this with fleet sizing, depot choice, task allocation, MAPF and local
-   control (Fig. 1a, transfer of ideas, not weights).
-3. In vessels these become: N limited by actuation; release only where a catheter reaches; unique tree
-   routes with flow-dependent costs; no passing within d_safe (Fig. 1b–e).
-4. Global layer results (Fig. 2): configuration chosen per task; release optimisation dominates;
-   adaptive N saves clusters; conflicts vanish at the configuration level, so TPG rarely acts.
-5. What remains is local: lost clusters, wall contact, weak-flow stalls → local layer (Fig. 3–4).
-6. System-level comparison against strong baselines on all four metrics (Fig. 5).
-7. Physical validation (Fig. 6) — the platform must calibrate d_safe, n_max and catheter speed.
+## 决定性实验
 
-**Language rules.** Do not call the system medical-image-driven; CT/MR is only a possible source of the
-map. Do not call `low_contact_success` safe. Do not claim magnetic isolation, drug delivery, or that the
-learned policy is better than PAC-NMPC.
+在同一批血管、起点、分配和局部控制接口下，交叉改变血流工况以及单团或多团通行。包含训练未见流况和流速中途改变的配对任务。比较相同视觉输入和驱动条件下的局部视觉规则、冻结的学习策略，以及关闭指令历史或邻团观测的同权重策略。既覆盖自然出现共享通道的任务，也保留无需交互的就近投放任务，分别报告结果。
+
+主要指标为无接触且全团到达各自靶点的比例、全靶成功率、统一释放时间原点至末靶到达的截止计分时间，以及低于间距阈值的任务比例。流速改变后的恢复推进时间和最大回漂距离辅助解释控制机制。已有仿真测量到靶；实际药物释放、剂量及疗效需要单独证据。
+
+## 已有证据
+
+历史高层对照量化了优化投放、团数和分配相对原基线的收益，详见 [高层结果](CONFIGURATION_RESULTS/REPORT.md)。这些数值来自起点或团数可随方法变化的实验。局部视觉试验验证了单团短程到点接口与双团短程放行的可行性，也发现固定方向偏好及等待造成的未释放，详见 [局部导航报告](LOCAL_CAMERA_PILOT/REPORT.md)。旧版依次投放的 10 个全程测试任务已完成四种流况下的单团／双团配对。视觉 MPC 单团安全到靶 76/80，双团共享驱动安全到靶 4/40，理想独立驱动对照为 32/40。IPPO 在共享驱动下全靶到达 104/200，安全完成 13/200。[全程导航报告](FULL_CAMERA_NAV/REPORT.md)
+
+修订后的主场景采用分点、同步投放。相同靶点、障碍、流况和权重的配对结果见[同步投放报告](FULL_CAMERA_NAV_SYNC/REPORT.md)。

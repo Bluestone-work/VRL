@@ -160,3 +160,61 @@ one `no_prediction` seed (kept in `RL_RESULTS/pilots/`). A budget-sensitivity ru
 runs at the smallest budget at which the greedy policy reaches the pursuit baseline, and if no budget
 within reach does so, Phase D-G report that candidate selection on top of the classical controller does
 not pay for itself at a feasible budget, with the entropy and candidate-share curves as the evidence.
+
+## Budget sensitivity at 5x the pilot budget (2026-11-29): one seed gains 10 pp, both stay below pursuit
+
+The `full` variant ran at 200 iterations x 12 episodes, seeds 0 and 1, `ensemble_nll.pt` predictor,
+coordination `proposed:swap_only` (`RL_RESULTS/budget/train_full_s{0,1}.jsonl`, 200 iterations each,
+0 errors, 3.2-4.3k transitions per iteration, about 800k per seed). Greedy evaluation of the final
+checkpoints on the same 120 draws as the baseline (`RL_RESULTS/eval_budget_it200.jsonl`, 0 errors):
+
+| arm | n | success | safe success | T_last (s) | violation (pair·s) | conflict | lost | wall contact (s) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| pursuit | 120 | 82.5% | 62.5% | 135.7 | 0.000 | 0.0% | 6.7% | 7.1 |
+| full, seed 0, it200 | 120 | 68.3% | 53.3% | 156.2 | 0.004 | 0.8% | 8.3% | 16.9 |
+| full, seed 1, it200 | 120 | 50.8% | 47.5% | 193.4 | 0.000 | 0.0% | 6.7% | 3.9 |
+
+Paired against pursuit on the same draws: seed 0 success −14.2 pp, safe success −9.2 pp, T_last +20.4 s,
+wall contact +9.8 s; seed 1 success −31.7 pp, safe success −15.0 pp, T_last +57.6 s.
+
+Trajectory of the greedy policy against the budget (same 120 draws throughout):
+
+| budget | transitions (approx) | success | safe success | classical share in greedy eval |
+|---|---:|---:|---:|---:|
+| 40 iter x 12 ep, seeds 0/1/2 | 200k | 52.5-58.3% | 47.5-50.0% | 0.410-0.482 |
+| 100 iter (seed 0, mid-run) | 400k | 62.5% | 50.8% | 0.500 |
+| 200 iter, seed 0 | 800k | 68.3% | 53.3% | 0.539 |
+| 200 iter, seed 1 | 800k | 50.8% | 47.5% | 0.399 |
+
+**Both arms FAIL the registered bar** (success >= 84.5% with violation <= 0.000). The registered rule's
+first branch — run the ablation grid at the smallest budget at which the greedy policy reaches the
+pursuit baseline — is not satisfied at 5x the pilot budget.
+
+What the curves say about the two readings of that failure:
+
+* The 5x budget is not saturation. Seed 0 improves monotonically over the whole run (training-log
+  success 0.650 → 0.771 over the last 20 iterations, safe success 0.375 → 0.633, T_last 171.9 → 133.3 s)
+  and its entropy is still falling at the last iteration (log 9 = 2.197 → 0.679), as is seed 1's (0.708).
+  Value loss is still 3.5-4.8. Nothing has converged.
+* Seed variance now exceeds the budget effect. 5x bought seed 0 +10.0 pp (58.3 → 68.3%) and seed 1
+  −1.7 pp (52.5 → 50.8%); seed 1's training success actually regressed mid-run (0.725 at it40-60 →
+  0.454 at it140-160) while its classical share stalled at 0.399. Two seeds cannot separate a budget
+  trend from a seed draw, and the registered grid assumed 3.
+* The direction of learning is still "take the classical candidate more often" — 0.11 (uniform) → 0.40-0.54
+  — which is the v2 finding again (IPPO took the classical candidate in 91.5% of steps). The best seed
+  still overrides the classical command in 46% of decisions and pays for it in wall contact (16.9 s vs
+  7.1 s) and arrival time (+20.4 s).
+
+**Open decision, not taken here.** The alternative branch of the registered rule — report that candidate
+selection on top of the classical controller does not pay for itself at a feasible budget — requires
+"no budget within reach", and these two runs do not establish that: the curves are still moving in the
+right direction and one seed gained 10 pp. The choice between one more budget step (e.g. 600 iterations
+x 12 episodes, 3 seeds, about 2.4M transitions per seed, roughly 3.5 h per seed at the measured 21-27 s
+per iteration) and closing D-G with the negative result is a budget decision, so it is left to the next
+session rather than pre-empted here.
+
+**Reproducibility defect found while reading the logs.** `scripts/v3/train_local_rl.py:189` overwrites a
+single `policy_{variant}_s{seed}.pt` every iteration, so no intermediate checkpoint survives: the it100
+row above was evaluated from a checkpoint that the same run later overwrote, and it cannot be reproduced
+without retraining. Per-iteration (or every-k-iteration) archiving must be added before any further run,
+or the budget curve cannot be re-measured.
