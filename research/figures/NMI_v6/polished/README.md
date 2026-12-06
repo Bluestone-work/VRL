@@ -1,6 +1,6 @@
 # Aerial-to-vascular navigation figures
 
-[Opening figure](fig1.svg) · [Six-figure PDF](navigation-figures.pdf) · [English figure legends](captions.md)
+[Editable PowerPoint with grouped panels](NMI-navigation-modules.pptx) · [Opening figure](fig1.svg) · [Six-figure PDF](navigation-figures.pdf) · [English figure legends](captions.md)
 
 | Figure | Subject | Editable vector | Print PDF |
 | --- | --- | --- | --- |
