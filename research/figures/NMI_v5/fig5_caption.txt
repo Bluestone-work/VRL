@@ -1,0 +1,16 @@
+Fig. 5 | 集群规模与时空协同仿真 (frame: VRL_NMI_图片布置.pptx slide 5).
+a, One coronary-bifurcation scene with N pinned to 1, 2 and 3 and everything else held fixed (geometry,
+targets, obstacles, deadline, executor); the global layer plans each. Illustrative replay, not part of
+the frozen test statistics.
+b, Measured passage timeline of the Fig. 4b episode: grey = waiting (parked before release, or held at a
+passage gate), blue = moving, orange = a step whose command the safety layer rewrote (spacing shield or
+wall projection). The snapshot on the right is the rewrite step nearest the closest approach; arrows are
+the executed command. The trace stores only the executed command, so the pre-rewrite command u_t that
+the pptx frame asks for cannot be drawn.
+c, Executed coverage and last-arrival time of the proposed hierarchy grouped by the N the global layer
+chose (test set, n per group shown; 95% bootstrap intervals). This is observational: the planner picks
+larger N for harder tasks, so the groups differ in task as well as in N. A fixed-N sweep on paired
+tasks was not registered.
+d, Execution-time ablations on the same 120 test tasks and the same planned configurations. Removing the
+passage-order coordination (TPG) changes no metric measurably, because the global layer's
+configurations leave nothing to coordinate (Phase B, Phase C). The shield ablation was never run.

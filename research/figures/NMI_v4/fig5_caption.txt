@@ -1,0 +1,13 @@
+Fig. 5 | The local spacing rule: what it has to do and what breaks without each guard.
+a, The rule the global passage-order plan cannot express: a temporal plan graph can stop a cluster only before a
+conflict zone, so clusters that share a corridor from their release point on are never gated.
+b, Seven design iterations on the 45-task validation set (research/NMI_V3/COORDINATION_RESULTS/REPORT.md). The first
+design holds a cluster whenever its command points at a close neighbour; on configurations built to maximise shared
+route segments it holds for 135 robot-seconds per task and loses more than half the successes. Each later iteration
+adds one guard.
+c, The livelock signature on those configurations: under the first design the holding time grows until tasks sit at
+the 300 s deadline; the frozen design holds an order of magnitude less and no task is pinned.
+d, The frozen test set (120 tasks, conventional fixed root release): paired conflict reduction against passage-order
+coordination for the frozen gate and its three single-guard ablations, with exact McNemar p values. The two
+aggressive variants reach the registered effect; the frozen design, chosen on an adversarial validation condition,
+does not (research/NMI_V3/COORDINATION_RESULTS/TEST_REPORT.md).

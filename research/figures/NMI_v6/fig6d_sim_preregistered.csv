@@ -1,0 +1,5 @@
+regime,sim_n,sim_safe_pct,sim_ci_lo,sim_ci_hi,in_vitro_status
+Weak,40,55.00,40.00,70.00,pending
+Strong,40,65.00,50.00,80.00,pending
+Pulsatile,40,67.50,52.50,82.50,pending
+All,120,62.50,54.17,71.67,pending

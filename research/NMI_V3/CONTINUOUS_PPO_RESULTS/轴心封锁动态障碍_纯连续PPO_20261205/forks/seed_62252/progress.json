@@ -1,0 +1,22 @@
+{
+ "guidance": "forks",
+ "seed": 62252,
+ "update": 19,
+ "critic_warmup": false,
+ "decisions": 97348,
+ "new_decisions": 5088,
+ "episodes": 80,
+ "throughput": 60.25,
+ "endings": {
+  "success": 38,
+  "collision": 42
+ },
+ "loss": -0.0038024997629690915,
+ "epochs": 4,
+ "std": [
+  0.0369,
+  0.0369,
+  0.0369
+ ],
+ "mean_reward": 6.65173188149929
+}

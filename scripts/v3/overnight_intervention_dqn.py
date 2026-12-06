@@ -4,6 +4,7 @@ import copy
 import csv
 from functools import lru_cache
 import json
+import os
 from multiprocessing import get_context
 from pathlib import Path
 import sys
@@ -19,12 +20,18 @@ from marl.v3 import center_camera_dqn as centered
 from marl.v3.navigation_controls import visual_choice
 from marl.v3.direct_waypoint_q import (DirectWaypointInputs, DirectWaypointQ, NextStageInputs,
                                         DIRECT_ARMS, LOOKAHEAD_ARMS, IMAGE_ARMS, direct_model, image_guided_moves)
+from marl.v3.local_camera import RAYS, VIEW_AXES
 
 nav=optical.exp.nav
-OUT=nav.OUT/'overnight_interventions'
-ARMS=('optical','risk_aware')
+# The historical experiment keeps its original output and ideal silhouette
+# input.  The camera-only run is opt-in so its checkpoints cannot overwrite
+# those results.
+CAMERA_ONLY = os.environ.get('RISK_CAMERA_ONLY', '0') == '1'
+CAMERA_TAG = os.environ.get('RISK_CAMERA_TAG', 'camera_risk')
+OUT=nav.OUT/(f'overnight_interventions_{CAMERA_TAG}' if CAMERA_ONLY else 'overnight_interventions')
+ARMS=('optical','risk_camera') if CAMERA_ONLY else ('optical','risk_aware')
 BATCH=40
-BUDGET=10000
+BUDGET=int(os.environ.get('RISK_CAMERA_BUDGET', '10000')) if CAMERA_ONLY else 10000
 WIDTH=15
 
 
@@ -56,6 +63,8 @@ class Inputs(optical.Optics):
             self.recent.clear()
         x=super().__call__(obs,moves,masks,pos,now).reshape(12,optical.WIDTH)
         self.rule=visual_choice(obs,moves)
+        vectors=4.*moves-.15*obs[3:6]
+        vectors/=np.maximum(1.,np.linalg.norm(vectors,axis=1,keepdims=True))
         dist=np.linalg.norm(obs[:3])
         self.recent.append((now,dist))
         while len(self.recent)>1 and now-self.recent[1][0]>=2.:
@@ -63,12 +72,24 @@ class Inputs(optical.Optics):
         elapsed=now-self.recent[0][0]
         speed=(self.recent[0][1]-dist)/max(elapsed,.1) if elapsed>=1. else .8
         rays=obs[13:21]
-        edge=np.clip((.55-rays.min())/.45,0,1)
-        drift=np.clip(np.ptp(x[:,2])/.20,0,1)
-        stalled=np.clip((.32-speed)/.32,0,1)
-        risk=max(edge,drift,stalled,float(np.max(x[:,6])>.01))
+        # These quantities are all computed from the delayed biplane camera
+        # estimate.  In particular, rays come from thresholded noisy frames,
+        # and particles in x[:, 6] come from the image detector and tracker.
+        edge=np.zeros(12, dtype=np.float32)
+        for j,axes in enumerate(VIEW_AXES):
+            projection=vectors[:,axes] @ RAYS.T
+            over=np.maximum(projection+.10-rays[4*j:4*j+4],0.).max(axis=1)
+            edge=np.maximum(edge,np.clip(over/.35,0.,1.))
+        particle=np.clip(x[:,6]/.36,0.,1.)
+        frame_quality=float(obs[9:12].all())*np.exp(-float(obs[12])/.20)
+        uncertainty=np.full(12,1.-frame_quality,dtype=np.float32)
+        stalled=np.full(12,np.clip((.32-speed)/.32,0.,1.),dtype=np.float32)
+        # A per-action risk score lets the network trade progress against a
+        # measured wall/particle hazard instead of disabling the whole prior
+        # when one candidate is unsafe.
+        risk=np.clip(.50*edge+.35*particle+.10*uncertainty+.05*stalled,0.,1.)
         rule=np.zeros(12);rule[self.rule]=1
-        extra=np.column_stack([rule,*[np.full(12,v) for v in (risk,edge,drift,stalled,np.clip(speed,-1.,2.))]])
+        extra=np.column_stack((rule,risk,edge,particle,uncertainty,stalled))
         return np.column_stack((x,extra)).astype('float32').ravel()
 
     def decided(self,t,i,h,a,k):
@@ -79,11 +100,17 @@ class Inputs(optical.Optics):
 class Q(nn.Module):
     def __init__(self,arm):
         super().__init__()
-        self.risk_aware=arm=='risk_aware'
+        self.risk_aware=arm in ('risk_aware','risk_camera')
+        self.camera_risk=arm=='risk_camera'
         self.optical=nn.Linear(optical.WIDTH,1,bias=False)
-        original=torch.load(optical.OUT/'at_0.pt',weights_only=True)
-        self.optical.weight.data.copy_(original['base.weight'])
-        self.optical.requires_grad_(False)
+        if CAMERA_ONLY:
+            # Strict camera-only training starts without the ideal-silhouette
+            # teacher used by the historical optical arm.
+            nn.init.zeros_(self.optical.weight)
+        else:
+            original=torch.load(optical.OUT/'at_0.pt',weights_only=True)
+            self.optical.weight.data.copy_(original['base.weight'])
+            self.optical.requires_grad_(False)
         self.adv=nn.Sequential(nn.Linear(WIDTH*2,48),nn.SiLU(),nn.Linear(48,1))
         self.value=nn.Sequential(nn.Linear(WIDTH*2,48),nn.SiLU(),nn.Linear(48,1))
         nn.init.zeros_(self.adv[-1].weight);nn.init.zeros_(self.adv[-1].bias)
@@ -93,8 +120,14 @@ class Q(nn.Module):
         z=torch.cat((x,h[:,0].reshape(-1,12,WIDTH)),dim=-1)
         prior=self.optical(x[:,:,:optical.WIDTH]).squeeze(-1)
         correction=.5*torch.tanh(self.adv(z).squeeze(-1))
-        quiet=1-x[:,:,10] if self.risk_aware else 0.
-        advantage=prior+correction+.26*quiet*x[:,:,9]
+        if self.camera_risk:
+            # Camera-only risk is candidate-specific.  The learned correction
+            # can still choose a risky action when progress justifies it, but
+            # must pay an explicit value penalty for the measured hazard.
+            advantage=prior+correction-.65*x[:,:,10]
+        else:
+            quiet=1-x[:,:,10] if self.risk_aware else 0.
+            advantage=prior+correction+.26*quiet*x[:,:,9]
         q=self.value(z[:,0])+advantage-advantage.mean(1,keepdim=True)
         return q.masked_fill(~mask,-1e8)
 
@@ -127,6 +160,8 @@ def rollout(job, *, active_speed_mm_s=None, image_guidance=None):
     sensor=None if rule or camera is not None else Inputs() if arm not in DIRECT_ARMS else (
         NextStageInputs() if arm in LOOKAHEAD_ARMS else DirectWaypointInputs())
     training=split=='train' and not rule
+    if CAMERA_ONLY:
+        image_guidance='pursuit'
     r,tr,_=nav.episode(row,flow,team,'rule' if rule else 'dqn',12,None if rule else load_net(arm,path),
         nav.SEED+j+(serial*313 if training else 0),first_contact_ends=True,training=training,epsilon=epsilon,
         visual_features=sensor,on_decision=getattr(sensor,'decided',None),active_speed_mm_s=active_speed_mm_s,image_guidance=image_guidance,
@@ -215,6 +250,14 @@ def run():
     torch.set_num_threads(1)
     OUT.mkdir(exist_ok=True)
     (OUT/'batches').mkdir(exist_ok=True)
+    if CAMERA_ONLY:
+        save_json(OUT/'protocol.json',dict(
+            experiment='camera_only_risk_weighted_dqn',
+            arms=list(ARMS), budget=BUDGET, guidance='pursuit',
+            camera_observables=['stereo_wall_rays','tracked_particle_relative_motion',
+                                'frame_age_and_axis_validity','measured_goal_progress'],
+            excluded=['ideal_binary_lumen_masks','simulator_wall_clearance',
+                      'simulator_particle_positions','simulator_velocity']))
     status('加载训练状态与固定路线。')
     rng=np.random.default_rng(1130)
     nets={};targets={};opts={};buffers={}
@@ -285,7 +328,7 @@ def run():
             rows=evaluate(pool,a,str(OUT/f'{a}_{k}.pt'),panels['confirm'],'confirm')
             final.append(scores(a,k,rule,rows))
         table(OUT/'confirmation.csv',final)
-        lines=['# 单团长训练确认结果','','每组训练 10,000 个完整回合，在 192 条固定验证路线上选权重，再与原规则逐条比较 768 条预留路线。失败按路线时限计时。','',
+        lines=['# 单团长训练确认结果','','每组训练 %d 个完整回合，在 192 条固定验证路线上选权重，再与原规则逐条比较 768 条预留路线。失败按路线时限计时。' % BUDGET,'',
                '|方案|选中回合|安全到达|首次碰撞|超时|失团|救回 / 丢失|平均计分秒数|','|---|---:|---:|---:|---:|---:|---:|---:|']
         for r in final:lines.append(f"|{r['arm']}|{r['episodes']}|{r['safe']}/{r['routes']}|{r['collision']}|{r['timeout']}|{r['lost']}|{r['rescued']} / {r['sacrificed']}|{r['mean_scored_s']:.2f}|")
         save_text(OUT/'REPORT.md','\n'.join(lines)+'\n')

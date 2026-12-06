@@ -1,0 +1,13 @@
+Fig. 3 | Multi-vascular anatomical diversity, cross-anatomy safety and clearly differentiated navigation regimes.
+a, Five representative vascular territories from the 15-anatomy benchmark (catheter root as black square, delivery
+targets in vermilion, flow-borne obstacle particles in slate) together with the scenario generation factors for both
+the 120-task multi-cluster testbed and the 768 + 160 dense dynamic-obstacle benchmark.
+b, Per-anatomy performance of the proposed hierarchy across training anatomies (T1-T9, n = 72) and whole-class
+held-out unseen anatomies (U1-U5, n = 40; n = 8 tasks per anatomy), reporting safe success (%), target completion (%)
+and combined wall + debris contact (robot*s) with group mean columns (T1-T9 safe success 61.1% vs. U1-U5 75.0%;
+completion 91.2% vs. 91.4%).
+c, Three representative frozen-test episodes highlighting the exact spatial and temporal signatures separating
+regimes: Safe success (SMA, N = 3; 3/3 green filled targets reached at 86 s, minimum wall clearance always >= 0.33 mm,
+zero contact), Contact detour (HCC portal, N = 4; brief red-shaded wall-contact burst of 10.5 robot*s circled in
+amber, followed by recovery to 5/5 targets at 83 s) and Failure / timeout (ICA siphon, N = 2; repeated red-shaded
+zero-clearance wall stalls totaling 36.0 robot*s and one hollow crimson unreached target at the 300 s deadline).

@@ -1,0 +1,4127 @@
+{
+ "teacher": "/home/wj/\u684c\u9762/\u8840\u7ba1\u5bfc\u822a_RL\u8bad\u7ec3\u56fe\u4e0e\u65e5\u5fd7/\u8fde\u7eedPPO_\u89c2\u6d4b\u5956\u52b1\u6539\u8fdb/history_safety_04.pt",
+ "teacher_sha256": "5437fab0ce3a2fc25c944daf3ce0780b4d7018fb88cdb41daf6e69a8a47784b1",
+ "total_pairs": 1280,
+ "safe_episodes": 823,
+ "rule_fallback_episodes": 111,
+ "actions": 63335,
+ "max_mm": 0.8165748119354248,
+ "risk_fraction": 0.1002289429306984,
+ "safe_pairs": [
+  {
+   "index": 6314381,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314381,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315144,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314109,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314109,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314218,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314218,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315264,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314033,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314542,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314542,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314537,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314537,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314812,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314812,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315298,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315298,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315105,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315105,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314558,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314558,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314383,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314383,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314356,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314165,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314165,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314802,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314802,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314020,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314020,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314570,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314570,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315147,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314515,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314515,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314758,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314758,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315205,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315205,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314457,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314457,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314309,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314857,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314857,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314194,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314194,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314325,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314325,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314403,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314403,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314183,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314183,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314507,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314507,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314763,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314763,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314225,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314225,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314105,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314105,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314216,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314342,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314196,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314196,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315247,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315247,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314741,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314284,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314284,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314519,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315203,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315203,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315112,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315321,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315106,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314606,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314606,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314008,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314008,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314648,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314648,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314609,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314740,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314740,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314732,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314732,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314479,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314479,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314911,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314911,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314875,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314875,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314635,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314449,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315132,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315132,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314653,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314443,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314443,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315349,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315190,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315190,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315026,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315026,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315220,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314143,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314815,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314815,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314056,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314056,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314135,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314280,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315046,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315046,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315056,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315056,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315213,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315150,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315150,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314784,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314925,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315288,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314176,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314956,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314956,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314448,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314699,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314704,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314704,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314848,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314848,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315031,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315031,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315083,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315083,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314739,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314434,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314434,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314877,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314877,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314131,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314131,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314881,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314572,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314473,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314497,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314497,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315052,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314977,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314977,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314014,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314127,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314127,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314822,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314822,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314273,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314439,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314439,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315343,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315343,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314873,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314228,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314228,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315113,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315351,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314082,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314082,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315333,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314144,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315164,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315164,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315341,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315341,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314631,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314021,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314021,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314390,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314390,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314329,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314329,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314163,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314163,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314768,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314336,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314336,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314676,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314567,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314132,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314565,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314565,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314415,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315328,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314964,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314964,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314794,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314794,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314508,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314894,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314894,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314659,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314659,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314700,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314700,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314534,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314534,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314628,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314897,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314897,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314574,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315058,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315058,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314861,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314182,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314182,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314389,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314389,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315236,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315236,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314716,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314399,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314257,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314257,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315221,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315221,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314650,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314295,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314295,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314608,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314608,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315100,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315100,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314883,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314538,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314538,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315044,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315173,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315173,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314376,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314376,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314012,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314012,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314661,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314221,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314221,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315037,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315037,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314392,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314392,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314917,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314917,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314844,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314844,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315019,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315019,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315130,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314150,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314150,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314907,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314907,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314504,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314504,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314633,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314633,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315136,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315136,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314702,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314702,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314830,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314830,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314482,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314482,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314106,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315342,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314062,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314062,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314278,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315299,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314803,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314803,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315146,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314613,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314651,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314651,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314347,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314347,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315200,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315200,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314840,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314840,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314005,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314005,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315003,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314607,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314607,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314988,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315285,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315285,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314195,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314195,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314687,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314678,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314678,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315253,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315253,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314198,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314198,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314052,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314052,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314622,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314622,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315193,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315355,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315355,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314120,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314120,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314053,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314053,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315065,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314149,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314149,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314660,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315010,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315010,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314401,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314401,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314421,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314945,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314945,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314442,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314442,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314997,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314521,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314521,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314701,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314701,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314936,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314764,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314764,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314488,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314488,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315223,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315223,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315149,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315103,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315103,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314795,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314795,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314223,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314797,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314797,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314155,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314155,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314514,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314013,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314338,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314338,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314719,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314719,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314909,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314207,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314207,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314321,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314826,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314826,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315078,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315078,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314420,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314420,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314179,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314179,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315071,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314725,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314725,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315222,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314464,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314464,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315171,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315171,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315312,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315312,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314821,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314821,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314766,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314912,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314912,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314057,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314057,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314579,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314579,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314708,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314591,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315168,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315168,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314762,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314029,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314029,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314466,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314466,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314581,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315042,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315042,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314510,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314069,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314790,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314790,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314839,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314839,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314429,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314429,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315133,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315133,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314050,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314050,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315140,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314792,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315109,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315109,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314327,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314327,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314736,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314736,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314626,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314626,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315271,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315271,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314038,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314038,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314293,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315340,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315340,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314018,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314018,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314366,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315320,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315320,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314374,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314374,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315339,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315339,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314617,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314617,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314914,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314914,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314262,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314116,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314837,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314837,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314239,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314239,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314076,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314240,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314637,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314637,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314208,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314208,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314037,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314037,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314340,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314340,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314213,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314213,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314206,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314206,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314377,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314377,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314619,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314619,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314046,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314046,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314595,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314595,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314331,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314575,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314575,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314786,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314786,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315214,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314450,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314071,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314071,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314496,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314496,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314869,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314235,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314235,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315226,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315226,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314318,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314365,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314365,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314893,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314893,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314102,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314102,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315281,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315281,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314562,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314887,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314887,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315286,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315286,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314441,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314596,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314596,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314777,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314849,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314849,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314498,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314498,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314220,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314394,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314394,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314733,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314236,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314236,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314169,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314169,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315151,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315151,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315158,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315158,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314230,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314230,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314025,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314025,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314191,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314191,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315337,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315337,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314133,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314133,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315159,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314461,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314461,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315323,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315323,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314097,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314170,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314358,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314358,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314032,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314942,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314942,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314503,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314386,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314386,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314452,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314452,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314568,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314350,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314350,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314978,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314178,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314178,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314349,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314349,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314314,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314113,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314113,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314933,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315289,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315289,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314219,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314219,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314545,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314545,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314776,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314776,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315207,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314190,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314190,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314578,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314578,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315317,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314266,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314266,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314451,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314731,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314731,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315178,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314677,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314677,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314171,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314585,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314110,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314110,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314481,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314615,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314615,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314412,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315307,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315307,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314346,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314186,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314186,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314623,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314623,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314491,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314491,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315123,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315123,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314589,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314842,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314842,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314494,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314494,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314232,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314232,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314187,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314187,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314353,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314353,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314344,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314344,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314919,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314128,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314128,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314947,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314947,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315354,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315354,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314971,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314480,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314480,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314022,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314317,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314317,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314275,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314275,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314016,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314535,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314535,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315005,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315005,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314501,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314384,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314384,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314043,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314043,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314505,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314505,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314658,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314658,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314289,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314903,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314903,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314118,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314118,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314249,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314249,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314051,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314051,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314416,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314416,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315015,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315015,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315163,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315163,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314117,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314590,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314590,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314088,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314088,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314696,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314696,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314532,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314532,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314689,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315260,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315260,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314209,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314209,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314119,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314119,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314767,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314767,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314104,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314566,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314968,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314968,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314664,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314664,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314838,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314858,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314858,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314475,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314475,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314759,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314759,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314618,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314618,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314093,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314093,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314671,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314671,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314781,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314781,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314983,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314983,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315306,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315306,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314099,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314099,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315302,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315302,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315013,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315013,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315284,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315188,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315191,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315191,
+   "obstacles": 48,
+   "teacher": "refined"
+  },
+  {
+   "index": 6314816,
+   "obstacles": 28,
+   "teacher": "refined"
+  },
+  {
+   "index": 6315144,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314033,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315187,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314395,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314955,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314309,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314522,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314342,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315038,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315112,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315321,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314635,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314449,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314426,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314994,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314653,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315238,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315220,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314292,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315213,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314448,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314189,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314881,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314014,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315351,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314631,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314768,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314676,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314567,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314415,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314508,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314433,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314433,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314254,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314254,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314628,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314982,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314574,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314716,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314399,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314650,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314883,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314265,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314789,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314789,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314339,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315130,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315342,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314278,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315146,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315003,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314988,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314296,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315193,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314660,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314514,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314909,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314321,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315071,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315222,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314766,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315034,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315034,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314080,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314080,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314512,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315215,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314581,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314066,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314066,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314069,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314437,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314116,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314076,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315045,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315045,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314331,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315214,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314926,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314926,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315159,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314503,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315192,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315192,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315068,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314568,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314978,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315255,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314314,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314222,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315357,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315317,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315210,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314451,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314662,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314662,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314585,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314589,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314919,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314424,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314971,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315110,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315110,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314016,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315209,
+   "obstacles": 48,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314289,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315006,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6315126,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314689,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314104,
+   "obstacles": 28,
+   "teacher": "rule"
+  },
+  {
+   "index": 6314375,
+   "obstacles": 28,
+   "teacher": "rule"
+  }
+ ]
+}

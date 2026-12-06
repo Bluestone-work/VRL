@@ -1,0 +1,15 @@
+column,anatomy,n,safe_success,target_coverage,contact_robot_s
+T1,mca_m1_lvo,8,0.5000,0.9000,17.4503
+T2,pulmonary_saddle,8,0.5000,0.8021,0.2000
+T3,coronary_lm_bifurcation,8,0.2500,1.0000,6.0533
+T4,iliac_may_thurner,8,0.7500,0.8875,0.0000
+T5,popliteal_calf_dvt,8,0.7500,0.9000,0.0000
+T6,ica_siphon,8,0.1250,0.7458,38.1274
+T7,ica_terminus_t,8,1.0000,1.0000,0.0000
+T8,carotid_bifurcation,8,0.6250,0.9688,5.1260
+T9,renal_artery,8,1.0000,1.0000,0.0000
+U1,coronary_rca,8,0.8750,1.0000,0.1221
+U2,basilar_vertebral,8,0.3750,0.7500,1.2178
+U3,cerebral_venous_sinus,8,1.0000,1.0000,0.0000
+U4,sma_embolism,8,0.7500,0.8750,6.0217
+U5,femoropopliteal_pad,8,0.7500,0.9437,4.3000

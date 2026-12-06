@@ -1,1 +1,1 @@
-9400/20000 episodes, 22560 gradient updates
+Finished 20000 episodes, checkpoint 4000, confirmation 691/768

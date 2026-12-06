@@ -1,0 +1,21 @@
+method,obstacles,type,val1,val2,val3,weak,strong,pulse,jump
+Pure pursuit,28,safe_success,1.04,0.39,1.82,0.5,1.0,1.0,1.8
+Pure pursuit,48,safe_success,0.52,0.13,1.04,0.0,0.5,0.5,1.2
+Base (QR+PPO),28,safe_success,40.10,36.59,43.36,42.6,38.7,39.0,40.0
+Base (QR+PPO),48,safe_success,30.86,27.60,34.24,27.0,31.7,32.8,32.4
+Residual PPO,28,safe_success,46.61,43.10,50.13,49.0,48.2,44.6,44.1
+Residual PPO,48,safe_success,36.07,32.68,39.58,35.3,39.7,32.8,36.5
+Base + rule,28,safe_success,58.85,55.21,62.37,61.3,59.8,55.9,58.2
+Base + rule,48,safe_success,42.45,38.93,45.96,40.7,42.2,42.1,45.3
+Ours CNN-PPO,28,safe_success,62.93,59.81,65.80,66.0,64.8,64.4,55.3
+Ours CNN-PPO,48,safe_success,48.13,45.05,51.22,49.8,49.4,48.5,44.1
+Pure pursuit,28,failure_breakdown,98.70,0.13,0.13,,,,
+Base (QR+PPO),28,failure_breakdown,46.74,11.07,2.08,,,,
+Residual PPO,28,failure_breakdown,37.63,13.41,2.34,,,,
+Base + rule,28,failure_breakdown,17.97,19.40,3.78,,,,
+Ours CNN-PPO,28,failure_breakdown,9.64,24.00,3.43,,,,
+Pure pursuit,48,failure_breakdown,96.74,2.73,0.00,,,,
+Base (QR+PPO),48,failure_breakdown,52.34,14.71,2.08,,,,
+Residual PPO,48,failure_breakdown,42.06,20.44,1.43,,,,
+Base + rule,48,failure_breakdown,29.30,25.13,3.12,,,,
+Ours CNN-PPO,48,failure_breakdown,20.75,28.43,2.69,,,,

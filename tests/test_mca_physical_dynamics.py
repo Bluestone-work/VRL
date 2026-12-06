@@ -370,3 +370,16 @@ def test_bridge_bootstraps_time_limit_but_not_robot_loss():
     store_physical_transition(agent, obs, raw, lp, value, ctx, state, env, returned, info, term, trunc)
     data = agent.buffer.get()
     assert data['dones'][0, 0] == 1 and data['terminals'][0, 0] == 0
+
+
+def test_accumulated_clock_error_ends_on_last_genuine_control():
+    env = MCAPhysicalEnv(env_config(control_dt_s=.1, episode_duration_s=120.),
+                         tree=pipe(), clot_stations=[10])
+    env.reset(seed=1)
+    # Reproduce the real clock just before the 1200th control of a 120 s route.
+    env.steps = 1199
+    env.elapsed_s = sum([.1] * env.steps)
+    _, _, term, trunc, info = env.step(np.zeros((1, 3)))
+    assert trunc and not term
+    assert info['elapsed_s'] == 120.
+    assert info['step_duration_s'] == pytest.approx(.1, abs=1e-11)

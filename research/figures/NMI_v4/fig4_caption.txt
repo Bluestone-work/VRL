@@ -1,0 +1,11 @@
+Fig. 4 | Interaction conflicts are removed by the global layer, not by execution-time coordination.
+a, Per-task time spent closer than d_safe = 2 mm on the frozen test set (120 tasks, log-like symmetric scale): the
+conventional fixed configuration with root release violates the threshold in 25 tasks, the graph-planned
+configuration in 0 (research/NMI_V3/CONFIGURATION_RESULTS/test_runs.jsonl).
+b, Phase C, the same 120 tasks executed on the planner's own configurations under six coordination layers: not one
+task has a violation under any layer, including no coordination at all; the layers differ only in mission time.
+c,d, Phase C on the conventional fixed root-release configuration. No coordination, passage order (TPG), switchable
+TPG, continuous-time precedence search and progress-aware switching are identical on every metric of all 120 tasks;
+only the proposed spacing gate changes the outcome. The reduction is significant task by task but the registered
+territory-level interval includes zero, so the pre-registered hypothesis stays inconclusive
+(research/NMI_V3/COORDINATION_RESULTS/TEST_REPORT.md). Bars are means with 95% two-level bootstrap intervals.

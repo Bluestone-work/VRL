@@ -1,0 +1,7 @@
+model,safe_48_pct,seed_values
+Scratch PPO,32.81,
+24-ray PPO,44.36,42.32;46.88;43.88
+1-frame CNN,45.44,
+MS-CNN BC,56.90,
+MS-CNN DAgger,57.42,
+MS-CNN PPO,59.24,60.42;58.98;58.33

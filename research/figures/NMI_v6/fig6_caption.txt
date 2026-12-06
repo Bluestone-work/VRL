@@ -1,0 +1,17 @@
+Fig. 6 | In vitro magnetic actuation platform schematic, microscopy layout and pre-registered sim-to-real benchmark.
+a, Left: technical vector schematic of the closed-loop in vitro magnetic actuation rig comprising a programmable
+pulsatile perfusion pump (0.025-0.10 mm/s), flow sensor, 3-axis Helmholtz / gradient coil array housing the
+transparent PDMS bifurcation phantom, overhead optical microscope (>= 10 fps), real-time CNN-PPO + TPG control
+workstation (0.5 s / 0.1 s loop) and three-channel current amplifiers. Right: close-up schematic of the transparent
+PDMS channel (lumen 1.0-2.5 mm) illustrating Poiseuille laminar flow, cluster scale (r_r = 80 um), flowing debris
+(r_p = 50 um) and optical imaging field of view.
+b, Microscopy acquisition slots for single-run continuous navigation and bifurcation avoidance in real flow
+(t0 start, t1 bifurcation avoidance, t2 target arrival; scale bars 1 mm).
+c, Microscopy acquisition slots for multi-cluster in vitro coordination across N = 1, 2 and 3 clusters (scale
+bars 2 mm).
+d, Pre-registered sim-to-real quantitative benchmark pairing frozen simulation safe-success predictions across
+weak (55.0%), strong (65.0%), pulsatile (67.5%) and overall (62.5%, n = 120; 95% bootstrap CIs) regimes with open
+dashed slots reserved for physical in vitro repeats (n >= 10 trials per regime; no in vitro data fabricated),
+together with the four-step Phase I measurement protocol (M1-M4).
+e, Microscopy acquisition slots for single-cluster navigation under weak steady, strong steady and pulsatile flow
+regimes (relabeled from the duplicate panel 'c' in the layout slide; scale bars 1 mm).

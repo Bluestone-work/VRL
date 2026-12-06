@@ -1,0 +1,17 @@
+Fig. 2 | Unified perception-prediction-policy architecture, multi-seed learning dynamics and ablations.
+a, End-to-end computation graph of the pure-continuous local controller. Multi-scale biplane lumen masks (3-frame
+coarse + high-resolution fovea), 26-direction stereo corridor rays, command-aligned drift estimates and peak-unmixed
+5-slot debris tracks enter decoupled multi-scale CNN and 4-head ego-relational PointNet encoders. A frozen
+action-conditioned NLL dynamics ensemble (RMSE 0.139 mm, 2-sigma coverage 89.0%, 0.07 ms per decision) and camera
+kinematic clearance evaluator inform an 8-mode continuous proposal head and neural mode scorer, directly outputting
+a bounded 3D displacement Delta p_t (<= 1.10 mm) without external candidate menus, guides or rules. Dashed grey
+arrows indicate training-only anchored trust-region PPO / GAE updates after safe BC and DAgger initialization.
+b, Independent 96-route validation curves (192 episodes per checkpoint) across three training seeds for both the
+standard dynamic-obstacle benchmark (blue; mean rising from 52.1% to 57.1%, peak seed 59.4%) and the repaired
+axial-core micro-thrombus benchmark (teal; peak seed 60.9%), outperforming single-frame CNN (50.5%) and scratch
+dense-reward PPO (28.1%).
+c, Left: representation and training-stage ablation on 768 held-out test routes at 48 obstacles (mean +/- s.d.
+over 3 seeds with individual seed markers), where pure-continuous multi-scale CNN-PPO reaches 59.2% +/- 1.1%,
+surpassing the hybrid discrete QR-DQN + PPO baseline (58.2%). Right: Phase D4 uncertainty calibration gate showing
+2-sigma empirical coverage (top) and normalized predictive residual densities (bottom), contrasting under-dispersed
+ensemble spread (sigma = 0.016 mm, 6.7% coverage) against calibrated NLL variance (sigma = 0.100 mm, 89.0% coverage).

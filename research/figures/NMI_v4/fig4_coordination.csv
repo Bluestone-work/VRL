@@ -1,0 +1,13 @@
+source,arm,conflict_pct,violation_pair_s,T_last_s
+ordinary,none,0.0,0.0,140.2
+ordinary,tpg,0.0,0.0,139.5
+ordinary,stpg,0.0,0.0,139.5
+ordinary,ccbs,0.0,0.0,139.5
+ordinary,proposed_no_headway,0.0,0.0,140.3
+ordinary,proposed,0.0,0.0,140.9
+shared,none,20.83,1.687,193.8
+shared,tpg,20.83,1.687,193.8
+shared,stpg,20.83,1.687,193.8
+shared,ccbs,20.83,1.687,193.8
+shared,proposed_no_headway,20.83,1.687,193.8
+shared,proposed,12.5,1.058,190.1

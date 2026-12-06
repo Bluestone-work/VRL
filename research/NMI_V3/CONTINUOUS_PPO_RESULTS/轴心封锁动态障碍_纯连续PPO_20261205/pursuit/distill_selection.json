@@ -1,0 +1,34 @@
+{
+ "guidance": "pursuit",
+ "chosen_actor": "student_dagger.pt",
+ "bc_val96": [
+  110,
+  -72,
+  -11973.845521155634
+ ],
+ "bc_val48": [
+  57,
+  -32,
+  -5930.642512631041
+ ],
+ "dagger_val96": [
+  121,
+  -62,
+  -11471.290898920863
+ ],
+ "dagger_val48": [
+  62,
+  -29,
+  -5623.243456745427
+ ],
+ "critic_pretrain": {
+  "episodes": 320,
+  "steps": 18308,
+  "endings": {
+   "success": 114,
+   "collision": 198,
+   "timeout": 8
+  }
+ },
+ "student_init_sha256": "c7d1657bed05c2d5357952ce7115163cc72a32178fc3b68cd43a814528153cf7"
+}

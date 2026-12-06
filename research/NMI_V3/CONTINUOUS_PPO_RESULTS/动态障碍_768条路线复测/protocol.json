@@ -1,0 +1,19 @@
+{
+ "panel_sha256": "6cbb6a47be287e44877b2fcabbb26e6e709e0e1d596229566427064d0fed9938",
+ "baseline_sha256": "3a820bf076ec38adc16e9b5e21fbaf119cf03de2bd6b1c5c40081a7deced1c03",
+ "script_sha256": "26e44e731fb9a50748a9d4823e0432b88f41c8fec7515b6f7dae3fcdb5d02664",
+ "n_routes": 768,
+ "model_sha256": {
+  "epoch_18.pt": "5baf909524be9dde789d5fdbd5976066ebe8fcfb9ad96dadef346bccf528630d",
+  "model_3.pt": "d1e14be3b24344ed8b4bd18edee61b20ed1a89766c0625d883bbbdddd9b55a90",
+  "online_6.pt": "328614eac548805f300e88f331a09b0ac9177855b3953c947d72e800caf14973",
+  "actor.pt": "2bd9e7634ba54222a90ae23c336865a6488783c3057ac3fbc2d09fcf6e26f8b2"
+ },
+ "obstacle_counts": [
+  8,
+  28,
+  48
+ ],
+ "placement": "Keep eight original moving tracers. Add two or four tracers in each of ten groups along route arclength. Scale endpoint margins and group span by min(1, route length / 10 mm). Keep layout nested and check new tracers fit the lumen and have no initial overlap with a tracer or release point.",
+ "evaluation": "Frozen equal QR-DQN/PPO blend, original panel seed, flow, deadline, camera and contact termination. The eight-tracer rerun must match the archived outcome and actual/scored time for every route."
+}

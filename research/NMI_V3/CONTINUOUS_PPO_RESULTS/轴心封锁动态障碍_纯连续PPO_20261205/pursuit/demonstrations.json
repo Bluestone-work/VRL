@@ -1,0 +1,3634 @@
+{
+ "guidance": "pursuit",
+ "debris_radius_mm": 0.05,
+ "collision_dist_mm": 0.13,
+ "prior_cnn": null,
+ "prior_cnn_sha256": null,
+ "total_pairs": 960,
+ "safe_episodes": 723,
+ "profile_counts": {
+  "profile_0": 552,
+  "profile_1": 109,
+  "profile_2": 62
+ },
+ "actions": 61065,
+ "max_mm": 0.8168843984603882,
+ "risk_fraction": 0.40227627754211426,
+ "safe_pairs": [
+  {
+   "index": 6315142,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315142,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315354,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315354,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315265,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314266,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314266,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314128,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314950,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314697,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315211,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314207,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314207,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314463,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314463,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314656,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314656,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315234,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314035,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314035,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314522,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315023,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315023,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314190,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314190,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314378,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314378,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314551,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314551,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314528,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314361,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314361,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314753,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314788,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315115,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315045,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314136,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314136,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315168,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315168,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315046,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315046,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314010,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314010,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314898,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314605,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314605,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314065,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315215,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315215,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315297,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315297,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314853,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314853,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314222,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314222,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314845,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314845,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315060,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315060,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315162,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315162,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315013,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315013,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315315,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314455,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314455,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315120,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314417,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314417,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314789,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314789,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315326,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315326,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315274,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315098,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314570,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314570,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314706,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314857,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314857,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314783,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314783,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314130,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314130,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314709,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314709,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314924,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314924,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314217,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314156,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314156,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314680,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314258,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314645,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314781,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314781,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315077,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315077,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314671,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315105,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315105,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314606,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314067,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314067,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314878,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314526,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314922,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315193,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315193,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314542,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314542,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314563,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314978,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314861,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314941,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314250,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314250,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314460,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314191,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314191,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315079,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315079,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314096,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314386,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314386,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315240,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314836,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314513,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314104,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314104,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314979,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315309,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314879,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315034,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314721,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314721,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314082,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314082,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315189,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315189,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314211,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314211,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314389,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314389,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314964,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314964,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314304,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314254,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314254,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315050,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315070,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315109,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314956,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314930,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314930,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314209,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314209,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314772,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314846,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314543,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314428,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314813,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315090,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314284,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314284,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315139,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314882,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314560,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314560,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315319,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315340,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315340,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314832,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314832,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314399,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315089,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315089,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314862,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314862,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314376,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314376,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314034,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314068,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314134,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314134,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314131,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314131,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315212,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315212,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314619,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314619,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315165,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314531,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314049,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314999,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314999,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314929,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314704,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314704,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314632,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315171,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315171,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314375,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314466,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314466,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315199,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315199,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314331,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314331,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315285,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315285,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314044,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315064,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315064,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314692,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314692,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315328,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315328,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314714,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314714,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314493,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314493,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315016,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315210,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315103,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314784,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314208,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314815,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315205,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315205,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314984,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314736,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314736,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314707,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314707,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315160,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314497,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314497,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314178,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314178,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314839,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314839,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315043,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314232,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314232,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315161,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314582,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314582,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314731,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314731,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314831,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314848,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314848,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314031,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315314,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314379,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314379,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315263,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314446,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314657,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314515,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314558,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314558,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315184,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314173,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314173,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314270,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315172,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315069,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314181,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314451,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314392,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314392,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314662,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314458,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314458,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314192,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314192,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314529,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314529,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315275,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314236,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314236,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314405,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314405,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314356,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314935,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314935,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315111,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315111,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315248,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314058,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314808,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314069,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314086,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314953,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314953,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314691,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314651,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314651,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314743,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314687,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314489,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314489,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314661,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314532,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314532,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314762,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314521,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314521,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314793,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314793,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314148,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314148,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314003,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314003,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314472,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314472,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314790,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314790,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314429,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314429,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314462,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314462,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314243,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314243,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314176,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314025,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314025,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314973,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314973,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315202,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315202,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314863,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314101,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314101,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314509,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314509,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314175,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314175,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315307,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315307,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314702,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315026,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314403,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314403,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314961,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314961,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314970,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314970,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314821,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314821,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314124,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314124,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314900,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314900,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315333,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315333,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315339,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314498,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315318,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314261,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314554,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315355,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314910,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314910,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314274,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315266,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315266,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314638,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314319,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314080,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314080,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314433,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314756,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314097,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314062,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315329,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314914,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314431,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314431,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314962,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314439,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314439,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314268,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314268,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314759,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314759,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314773,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314773,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314057,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314482,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314317,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315287,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315287,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314118,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314118,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314415,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314415,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315055,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315055,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315126,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314826,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314934,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314934,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314866,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315140,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314294,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314860,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314225,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314225,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315005,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315005,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314226,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314708,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314677,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314677,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314578,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314578,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314301,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315316,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315316,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315348,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315348,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314369,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314369,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314580,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314299,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315218,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315218,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314087,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314087,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315334,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314536,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314536,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314745,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314502,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315080,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314220,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315032,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314854,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314585,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314623,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314623,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314595,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314595,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314400,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315136,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315076,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314886,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314992,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314992,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314838,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314838,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315208,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315208,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314380,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314966,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314523,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314747,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314370,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314388,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314527,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315159,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314725,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314725,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315301,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315301,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315015,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315015,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314374,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314195,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314195,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315310,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315310,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315214,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315214,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314915,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314865,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314865,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315044,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315125,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315125,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314199,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315002,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315002,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314419,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314419,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314393,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314393,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314630,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315356,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315356,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314921,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314426,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314074,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314074,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314958,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314103,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314103,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315158,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314313,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314313,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314510,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314307,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315304,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315304,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315269,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315269,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314669,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314669,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314757,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314550,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314550,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314766,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314076,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315130,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315130,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314514,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314514,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314674,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314674,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315100,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315100,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314654,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314654,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314610,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314610,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314259,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314259,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314045,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314045,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315237,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314145,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314145,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314046,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314046,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314533,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314533,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314437,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314660,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314077,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315065,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315065,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314129,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6315022,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314349,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314349,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6314151,
+   "obstacles": 28,
+   "profile": 0
+  },
+  {
+   "index": 6314151,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315117,
+   "obstacles": 48,
+   "profile": 0
+  },
+  {
+   "index": 6315211,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315234,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314522,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314327,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314753,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314788,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314395,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315045,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314159,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315120,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315274,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314217,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314878,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314922,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314978,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314174,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315299,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314957,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314836,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314513,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315309,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315001,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315070,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314212,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314212,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314813,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314384,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314260,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314589,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314589,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314572,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314342,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314779,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314448,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314448,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315042,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314012,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314929,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314632,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314852,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314375,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314044,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315016,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315210,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315103,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314815,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315344,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314453,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315043,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314031,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314446,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315184,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315172,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315069,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315110,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315275,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314356,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314264,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314808,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314691,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314176,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314863,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315238,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314149,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314287,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315339,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315318,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315355,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314319,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314615,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314062,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315329,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314962,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315166,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315166,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314317,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314622,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314826,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314329,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314116,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314116,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314005,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314365,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315140,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314860,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314226,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314299,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315334,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314502,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315136,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314380,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314747,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314468,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315159,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314199,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314213,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314213,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314977,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315132,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6315052,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314757,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314127,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314559,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314766,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315020,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314267,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314077,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6314282,
+   "obstacles": 28,
+   "profile": 1
+  },
+  {
+   "index": 6314282,
+   "obstacles": 48,
+   "profile": 1
+  },
+  {
+   "index": 6315265,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315251,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314128,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315178,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6315178,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314898,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315154,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314738,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314645,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314563,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314957,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314096,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314979,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315034,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314304,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315050,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314342,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314034,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314531,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314049,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314183,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6315160,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314453,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6315161,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314831,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315263,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314515,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314270,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314181,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314058,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314086,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314743,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314687,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314895,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314702,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314261,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314274,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314618,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314618,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314622,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315126,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314005,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314740,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314916,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314708,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314301,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314976,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314745,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314854,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314537,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6315076,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314388,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314915,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315044,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315230,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314987,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314796,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314510,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314307,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6314576,
+   "obstacles": 28,
+   "profile": 2
+  },
+  {
+   "index": 6314129,
+   "obstacles": 48,
+   "profile": 2
+  },
+  {
+   "index": 6315117,
+   "obstacles": 28,
+   "profile": 2
+  }
+ ]
+}

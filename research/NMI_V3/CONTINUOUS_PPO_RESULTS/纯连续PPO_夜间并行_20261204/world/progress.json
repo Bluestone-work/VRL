@@ -1,0 +1,15 @@
+{
+ "update": 123,
+ "decisions": 1005296,
+ "new_decisions": 10375,
+ "episodes": 112,
+ "throughput": 97.5,
+ "endings": {
+  "collision": 77,
+  "success": 7,
+  "timeout": 28
+ },
+ "loss": 0.14601915267606577,
+ "epochs": 4,
+ "mean_reward": -5.227025081094025
+}

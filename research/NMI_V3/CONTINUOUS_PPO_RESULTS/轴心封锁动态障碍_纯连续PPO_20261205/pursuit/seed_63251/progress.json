@@ -1,0 +1,23 @@
+{
+ "guidance": "pursuit",
+ "seed": 63251,
+ "update": 18,
+ "critic_warmup": false,
+ "decisions": 101415,
+ "new_decisions": 5861,
+ "episodes": 80,
+ "throughput": 60.9,
+ "endings": {
+  "success": 42,
+  "collision": 34,
+  "timeout": 4
+ },
+ "loss": -0.008431037508368414,
+ "epochs": 4,
+ "std": [
+  0.0369,
+  0.0369,
+  0.0369
+ ],
+ "mean_reward": 7.91880350112915
+}

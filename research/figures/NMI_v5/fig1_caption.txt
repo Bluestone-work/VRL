@@ -1,0 +1,14 @@
+Fig. 1 | 算法框架与控制闭环 (frame: VRL_NMI_图片布置.pptx slide 1).
+a, The task and what the local estimator sees. The render is one frozen-test scene
+(coronary_lm_bifurcation, base_task_hash e0321465f7f7), drawn with the configuration the graph
+planner chose for it: N = 3 clusters, release stations (triangles), per-cluster routes (colours) and
+delivery targets. The spacing constraint d_safe = 2 mm and the flow direction are the quantities the
+estimator supplies each 0.5 s decision step.
+b-d, The three stages of one decision cycle, as registered: the global layer plans configuration and
+passage order before deployment (b); the local layer scores candidate commands with a frozen
+action-conditioned motion predictor (c); the executed command passes the passage gate, the wall and
+spacing guards and the actuator limit, and the new image estimate closes the loop (d).
+Status: b and d are the configuration used for every result in this figure set. The PPO policy in c is
+implemented and its predictor passes the registered D4 gate, but at the budgets run so far the learned
+policy does not reach the rule-based pursuit controller it replaces (Fig. 2b); all navigation results
+in Figs. 3-5 use the rule-based local controller.

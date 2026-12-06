@@ -1,0 +1,9 @@
+Fig. 1 | Hierarchical navigation of multiple magnetic clusters in a vascular tree.
+a, The planning graph of one anatomy (carotid_bifurcation, seed 3800000059): stations, lumen-weighted
+segments, the catheter root, the delivery targets and every feasible release station.
+b, The global layer's decision for this task, read from research/NMI_V3/CONFIGURATION_RESULTS/test_runs.jsonl
+(arm 'proposed'): the number of clusters, the target allocation, the release stations and the release order.
+c, Measured minimum pairwise separation during one execution of the same task with all three clusters released at
+the root (passage-order coordination, pure-pursuit local controller): flow and the shared trunk hold the clusters
+inside the interference threshold for 11 s.
+d, The four metrics optimised and reported throughout (definitions: research/NMI_V3/FOUR_METRIC_DEFINITIONS.md).

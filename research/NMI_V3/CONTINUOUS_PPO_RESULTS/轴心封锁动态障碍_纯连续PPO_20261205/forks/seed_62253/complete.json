@@ -1,0 +1,25 @@
+{
+ "guidance": "forks",
+ "decisions": 98289,
+ "tested": {
+  "decisions": 76642,
+  "file": "checkpoint_0076642.pt",
+  "sha256": "904ec8f5413f994708781a1fa263f7da186594d384892c3ead07d5ad30b945cc"
+ },
+ "best_validation": {
+  "decisions": 76642,
+  "score": [
+   117,
+   -69,
+   -11850.524143509107
+  ],
+  "score_48": [
+   53,
+   -38,
+   -6308.762436258957
+  ],
+  "file": "checkpoint_0076642.pt"
+ },
+ "test_routes": 768,
+ "fresh_routes": 160
+}

@@ -1,0 +1,19 @@
+{
+ "decisions": 1005296,
+ "tested": {
+  "decisions": 1005296,
+  "file": "checkpoint_1005296.pt",
+  "sha256": "d3cf249446dc8dea655956164f83dfc2b0749dc62d3e1594ec516b588424cda5"
+ },
+ "best_validation": {
+  "decisions": 309300,
+  "score": [
+   14,
+   -58,
+   -8729.790408647417
+  ],
+  "file": "checkpoint_0309300.pt"
+ },
+ "test_routes": 768,
+ "fresh_routes": 160
+}

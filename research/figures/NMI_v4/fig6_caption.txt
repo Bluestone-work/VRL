@@ -1,0 +1,8 @@
+Fig. 6 | Evidence status of the hierarchy.
+a, What each layer establishes on the four metrics. PASS, the pre-registered hypothesis passed on the frozen test
+set; NO COST, non-inferiority passed (the layer does not degrade the metric) without a demonstrated gain;
+INCONCLUSIVE, the registered interval includes zero; NOT RUN, no experiment exists.
+b, Every pre-registered hypothesis with its effect size and verdict (research/NMI_V3/EXPERIMENT_PLAN.md,
+CONFIGURATION_RESULTS/REPORT.md, COORDINATION_RESULTS/TEST_REPORT.md).
+c, The quantities that are assumed rather than measured, with their registered values.
+d, What the figure set does not support.

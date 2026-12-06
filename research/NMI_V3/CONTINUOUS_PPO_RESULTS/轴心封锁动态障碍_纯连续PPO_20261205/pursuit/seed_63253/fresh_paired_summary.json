@@ -1,0 +1,362 @@
+{
+ "28": {
+  "vs_pure_pursuit": {
+   "safe": 104,
+   "rescues": 103,
+   "losses": 2,
+   "score": 100.0,
+   "collision": 51,
+   "timeout": 4,
+   "lost": 1,
+   "mean_scored_s": 54.166845784651954,
+   "before": 3,
+   "n": 160,
+   "pp": 63.125,
+   "ci95_pp": [
+    55.0,
+    70.625
+   ],
+   "retained": 1,
+   "retention_pct": 33.333333333333336,
+   "mcnemar_p": 2.744249874037595e-28,
+   "common_time_change_s": 0.20000000000000018,
+   "rescued_endings": {
+    "collision": 103
+   },
+   "success_pct": 65.0,
+   "collision_types": {
+    "particle_only": 33,
+    "wall_only": 18,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_pursuit_old_rule": {
+   "safe": 104,
+   "rescues": 49,
+   "losses": 12,
+   "score": 31.0,
+   "collision": 51,
+   "timeout": 4,
+   "lost": 1,
+   "mean_scored_s": 54.166845784651954,
+   "before": 67,
+   "n": 160,
+   "pp": 23.125,
+   "ci95_pp": [
+    14.375,
+    31.875
+   ],
+   "retained": 55,
+   "retention_pct": 82.08955223880596,
+   "mcnemar_p": 1.969878418086636e-06,
+   "common_time_change_s": -1.003636363636357,
+   "rescued_endings": {
+    "collision": 49
+   },
+   "success_pct": 65.0,
+   "collision_types": {
+    "particle_only": 33,
+    "wall_only": 18,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_pursuit_cal_rule": {
+   "safe": 104,
+   "rescues": 17,
+   "losses": 14,
+   "score": -4.0,
+   "collision": 51,
+   "timeout": 4,
+   "lost": 1,
+   "mean_scored_s": 54.166845784651954,
+   "before": 101,
+   "n": 160,
+   "pp": 1.875,
+   "ci95_pp": [
+    -5.0,
+    8.75
+   ],
+   "retained": 87,
+   "retention_pct": 86.13861386138613,
+   "mcnemar_p": 0.720100131817162,
+   "common_time_change_s": 0.013793103448274507,
+   "rescued_endings": {
+    "collision": 17
+   },
+   "success_pct": 65.0,
+   "collision_types": {
+    "particle_only": 33,
+    "wall_only": 18,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_ours_hollow_zeroshot_pursuit": {
+   "safe": 104,
+   "rescues": 103,
+   "losses": 1,
+   "score": 101.5,
+   "collision": 51,
+   "timeout": 4,
+   "lost": 1,
+   "mean_scored_s": 54.166845784651954,
+   "before": 2,
+   "n": 160,
+   "pp": 63.75,
+   "ci95_pp": [
+    56.25,
+    71.25
+   ],
+   "retained": 1,
+   "retention_pct": 50.0,
+   "mcnemar_p": 1.035379938102578e-29,
+   "common_time_change_s": -0.9000000000000006,
+   "rescued_endings": {
+    "collision": 103
+   },
+   "success_pct": 65.0,
+   "collision_types": {
+    "particle_only": 33,
+    "wall_only": 18,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_axial_bc": {
+   "safe": 104,
+   "rescues": 19,
+   "losses": 15,
+   "score": -3.5,
+   "collision": 51,
+   "timeout": 4,
+   "lost": 1,
+   "mean_scored_s": 54.166845784651954,
+   "before": 100,
+   "n": 160,
+   "pp": 2.5,
+   "ci95_pp": [
+    -4.375,
+    9.375
+   ],
+   "retained": 85,
+   "retention_pct": 85.0,
+   "mcnemar_p": 0.6075913612730801,
+   "common_time_change_s": -0.07294117647059052,
+   "rescued_endings": {
+    "collision": 19
+   },
+   "success_pct": 65.0,
+   "collision_types": {
+    "particle_only": 33,
+    "wall_only": 18,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_axial_dagger": {
+   "safe": 104,
+   "rescues": 0,
+   "losses": 0,
+   "score": 0.0,
+   "collision": 51,
+   "timeout": 4,
+   "lost": 1,
+   "mean_scored_s": 54.166845784651954,
+   "before": 104,
+   "n": 160,
+   "pp": 0.0,
+   "ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "retained": 104,
+   "retention_pct": 100.0,
+   "mcnemar_p": 1.0,
+   "common_time_change_s": 0.0,
+   "rescued_endings": {},
+   "success_pct": 65.0,
+   "collision_types": {
+    "particle_only": 33,
+    "wall_only": 18,
+    "wall_and_particle": 0
+   }
+  }
+ },
+ "48": {
+  "vs_pure_pursuit": {
+   "safe": 58,
+   "rescues": 58,
+   "losses": 2,
+   "score": 55.0,
+   "collision": 98,
+   "timeout": 4,
+   "lost": 0,
+   "mean_scored_s": 68.79119788630511,
+   "before": 2,
+   "n": 160,
+   "pp": 35.0,
+   "ci95_pp": [
+    27.5,
+    43.125
+   ],
+   "retained": 0,
+   "retention_pct": 0.0,
+   "mcnemar_p": 3.1762786845135338e-15,
+   "common_time_change_s": null,
+   "rescued_endings": {
+    "collision": 58
+   },
+   "success_pct": 36.25,
+   "collision_types": {
+    "particle_only": 72,
+    "wall_only": 26,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_pursuit_old_rule": {
+   "safe": 58,
+   "rescues": 45,
+   "losses": 14,
+   "score": 24.0,
+   "collision": 98,
+   "timeout": 4,
+   "lost": 0,
+   "mean_scored_s": 68.79119788630511,
+   "before": 27,
+   "n": 160,
+   "pp": 19.375,
+   "ci95_pp": [
+    10.625,
+    28.125
+   ],
+   "retained": 13,
+   "retention_pct": 48.148148148148145,
+   "mcnemar_p": 6.530630444913366e-05,
+   "common_time_change_s": -3.62307692307687,
+   "rescued_endings": {
+    "collision": 45
+   },
+   "success_pct": 36.25,
+   "collision_types": {
+    "particle_only": 72,
+    "wall_only": 26,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_pursuit_cal_rule": {
+   "safe": 58,
+   "rescues": 20,
+   "losses": 35,
+   "score": -32.5,
+   "collision": 98,
+   "timeout": 4,
+   "lost": 0,
+   "mean_scored_s": 68.79119788630511,
+   "before": 73,
+   "n": 160,
+   "pp": -9.375,
+   "ci95_pp": [
+    -18.125,
+    -0.625
+   ],
+   "retained": 38,
+   "retention_pct": 52.054794520547944,
+   "mcnemar_p": 0.05806414679240905,
+   "common_time_change_s": 0.2552631578947315,
+   "rescued_endings": {
+    "collision": 20
+   },
+   "success_pct": 36.25,
+   "collision_types": {
+    "particle_only": 72,
+    "wall_only": 26,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_ours_hollow_zeroshot_pursuit": {
+   "safe": 58,
+   "rescues": 58,
+   "losses": 2,
+   "score": 55.0,
+   "collision": 98,
+   "timeout": 4,
+   "lost": 0,
+   "mean_scored_s": 68.79119788630511,
+   "before": 2,
+   "n": 160,
+   "pp": 35.0,
+   "ci95_pp": [
+    27.5,
+    43.125
+   ],
+   "retained": 0,
+   "retention_pct": 0.0,
+   "mcnemar_p": 3.1762786845135338e-15,
+   "common_time_change_s": null,
+   "rescued_endings": {
+    "collision": 58
+   },
+   "success_pct": 36.25,
+   "collision_types": {
+    "particle_only": 72,
+    "wall_only": 26,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_axial_bc": {
+   "safe": 58,
+   "rescues": 20,
+   "losses": 30,
+   "score": -25.0,
+   "collision": 98,
+   "timeout": 4,
+   "lost": 0,
+   "mean_scored_s": 68.79119788630511,
+   "before": 68,
+   "n": 160,
+   "pp": -6.25,
+   "ci95_pp": [
+    -15.0,
+    2.5
+   ],
+   "retained": 38,
+   "retention_pct": 55.88235294117647,
+   "mcnemar_p": 0.20263875106454066,
+   "common_time_change_s": 0.03157894736841813,
+   "rescued_endings": {
+    "collision": 20
+   },
+   "success_pct": 36.25,
+   "collision_types": {
+    "particle_only": 72,
+    "wall_only": 26,
+    "wall_and_particle": 0
+   }
+  },
+  "vs_axial_dagger": {
+   "safe": 58,
+   "rescues": 0,
+   "losses": 0,
+   "score": 0.0,
+   "collision": 98,
+   "timeout": 4,
+   "lost": 0,
+   "mean_scored_s": 68.79119788630511,
+   "before": 58,
+   "n": 160,
+   "pp": 0.0,
+   "ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "retained": 58,
+   "retention_pct": 100.0,
+   "mcnemar_p": 1.0,
+   "common_time_change_s": 0.0,
+   "rescued_endings": {},
+   "success_pct": 36.25,
+   "collision_types": {
+    "particle_only": 72,
+    "wall_only": 26,
+    "wall_and_particle": 0
+   }
+  }
+ }
+}

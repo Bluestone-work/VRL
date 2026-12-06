@@ -1007,6 +1007,15 @@ class MCAPhysicalEnv(gym.Env):
                                    (bump >= np.exp(-4.5)) & (masses[selected] > 0))
         return contact
 
+    def _control_duration(self):
+        # Summing many control periods can leave a residual of a few picoseconds.
+        # Integrate that rounding residual with the final genuine control period.
+        period = self.config.control_dt_s
+        deadline = self.config.episode_duration_s
+        remaining = deadline - self.elapsed_s
+        tolerance = min(1e-8 * period, (self.steps + 1) * np.spacing(float(deadline)))
+        return remaining if remaining <= period + tolerance else period
+
     def step(self, action):
         if self._done or not self._reset_called:
             raise RuntimeError('Call reset before stepping a new or completed episode')
@@ -1016,7 +1025,7 @@ class MCAPhysicalEnv(gym.Env):
         action = bound_command(self._apply_action_prior(action), self.config.command_speed)
         commands = np.zeros_like(self.positions_mm)
         commands[:self.num_robots] = action*self.config.robot_speed_mm_s
-        duration = min(self.config.control_dt_s, self.config.episode_duration_s-self.elapsed_s)
+        duration = self._control_duration()
         potential_before = self._reward_potential()
         assignment_before = self._shaping_assignment()
         # Transactional: callbacks change only local copies. A numerical budget

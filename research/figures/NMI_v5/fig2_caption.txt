@@ -1,0 +1,19 @@
+Fig. 2 | 预测与策略的统一网络 (frame: VRL_NMI_图片布置.pptx slide 2).
+a, The registered computation graph. Observations, the K = 9 candidate commands and the geometric
+validity mask enter a shared encoder; a frozen action-conditioned ensemble predicts each candidate's
+displacement with a learned variance; the actor scores [s_t, f_k] into masked logits (sampling during
+training, argmax at deployment); the chosen command is passed to the safety layer. The predictor is
+frozen in both training and deployment, so the gradient path (grey dashed) touches actor and critic only.
+b, Learning effectiveness, Phase E. Training success against cumulative transitions (9-iteration moving
+mean): dotted = the registered pilot budget (40 iterations x 12 episodes, 3 seeds, about 200k
+transitions); solid = the 5x budget-sensitivity run (200 iterations, 2 seeds, about 800k). Diamonds are
+the greedy evaluation of each checkpoint on the same 120 fixed episode draws as the baseline. The dashed
+line is the rule-based pursuit controller on those draws (82.5% success). No run reaches it: 52.5-58.3%
+at the registered budget, 50.8% and 68.3% at 5x. Policy entropy is still falling at the last iteration
+of every run, so these curves measure the budget, not the architecture.
+c, Predictor contribution and uncertainty. Left: greedy success of the rule-based controller and of the
+learned policy at both budgets (range over seeds annotated). The w/o-predictor ablation has one training
+seed and no greedy evaluation, so its slot is left empty rather than filled -- Phase F is suspended
+until a budget that reaches the baseline is found. Right: the registered D4 calibration gate. The
+member-spread uncertainty covers 6.7% of outcomes at 2 sigma and fails; the learned variance covers
+89.0% and passes, at RMSE 0.139 mm against a mean displacement of 0.246 mm over the 0.5 s horizon.

@@ -1,0 +1,1282 @@
+[
+ {
+  "index": 9304000,
+  "scene_seed": 18304000,
+  "anatomy": "iliac_may_thurner",
+  "start": 78,
+  "target": 212,
+  "flow": "weak"
+ },
+ {
+  "index": 9304001,
+  "scene_seed": 18304001,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 7,
+  "target": 272,
+  "flow": "jump"
+ },
+ {
+  "index": 9304002,
+  "scene_seed": 18304002,
+  "anatomy": "mca_m1_lvo",
+  "start": 11,
+  "target": 110,
+  "flow": "strong"
+ },
+ {
+  "index": 9304003,
+  "scene_seed": 18304003,
+  "anatomy": "carotid_bifurcation",
+  "start": 118,
+  "target": 195,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304004,
+  "scene_seed": 18304004,
+  "anatomy": "ica_terminus_t",
+  "start": 107,
+  "target": 70,
+  "flow": "weak"
+ },
+ {
+  "index": 9304005,
+  "scene_seed": 18304005,
+  "anatomy": "renal_artery",
+  "start": 43,
+  "target": 9,
+  "flow": "jump"
+ },
+ {
+  "index": 9304006,
+  "scene_seed": 18304006,
+  "anatomy": "coronary_rca",
+  "start": 128,
+  "target": 162,
+  "flow": "strong"
+ },
+ {
+  "index": 9304007,
+  "scene_seed": 18304007,
+  "anatomy": "basilar_vertebral",
+  "start": 98,
+  "target": 132,
+  "flow": "jump"
+ },
+ {
+  "index": 9304008,
+  "scene_seed": 18304008,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 23,
+  "target": 107,
+  "flow": "strong"
+ },
+ {
+  "index": 9304009,
+  "scene_seed": 18304009,
+  "anatomy": "iliac_may_thurner",
+  "start": 102,
+  "target": 122,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304010,
+  "scene_seed": 18304010,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 21,
+  "target": 200,
+  "flow": "jump"
+ },
+ {
+  "index": 9304011,
+  "scene_seed": 18304011,
+  "anatomy": "mca_m1_lvo",
+  "start": 106,
+  "target": 109,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304012,
+  "scene_seed": 18304012,
+  "anatomy": "carotid_bifurcation",
+  "start": 185,
+  "target": 81,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304013,
+  "scene_seed": 18304013,
+  "anatomy": "ica_terminus_t",
+  "start": 103,
+  "target": 72,
+  "flow": "weak"
+ },
+ {
+  "index": 9304014,
+  "scene_seed": 18304014,
+  "anatomy": "renal_artery",
+  "start": 11,
+  "target": 150,
+  "flow": "strong"
+ },
+ {
+  "index": 9304015,
+  "scene_seed": 18304015,
+  "anatomy": "coronary_rca",
+  "start": 105,
+  "target": 115,
+  "flow": "strong"
+ },
+ {
+  "index": 9304016,
+  "scene_seed": 18304016,
+  "anatomy": "basilar_vertebral",
+  "start": 77,
+  "target": 128,
+  "flow": "jump"
+ },
+ {
+  "index": 9304018,
+  "scene_seed": 18304018,
+  "anatomy": "iliac_may_thurner",
+  "start": 106,
+  "target": 138,
+  "flow": "jump"
+ },
+ {
+  "index": 9304019,
+  "scene_seed": 18304019,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 278,
+  "target": 85,
+  "flow": "weak"
+ },
+ {
+  "index": 9304020,
+  "scene_seed": 18304020,
+  "anatomy": "mca_m1_lvo",
+  "start": 33,
+  "target": 62,
+  "flow": "weak"
+ },
+ {
+  "index": 9304021,
+  "scene_seed": 18304021,
+  "anatomy": "carotid_bifurcation",
+  "start": 74,
+  "target": 174,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304022,
+  "scene_seed": 18304022,
+  "anatomy": "ica_terminus_t",
+  "start": 55,
+  "target": 112,
+  "flow": "weak"
+ },
+ {
+  "index": 9304023,
+  "scene_seed": 18304023,
+  "anatomy": "renal_artery",
+  "start": 61,
+  "target": 75,
+  "flow": "strong"
+ },
+ {
+  "index": 9304024,
+  "scene_seed": 18304024,
+  "anatomy": "coronary_rca",
+  "start": 26,
+  "target": 59,
+  "flow": "jump"
+ },
+ {
+  "index": 9304025,
+  "scene_seed": 18304025,
+  "anatomy": "basilar_vertebral",
+  "start": 52,
+  "target": 98,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304026,
+  "scene_seed": 18304026,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 74,
+  "target": 147,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304027,
+  "scene_seed": 18304027,
+  "anatomy": "iliac_may_thurner",
+  "start": 54,
+  "target": 40,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304028,
+  "scene_seed": 18304028,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 162,
+  "target": 265,
+  "flow": "weak"
+ },
+ {
+  "index": 9304029,
+  "scene_seed": 18304029,
+  "anatomy": "mca_m1_lvo",
+  "start": 90,
+  "target": 79,
+  "flow": "weak"
+ },
+ {
+  "index": 9304030,
+  "scene_seed": 18304030,
+  "anatomy": "carotid_bifurcation",
+  "start": 136,
+  "target": 114,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304031,
+  "scene_seed": 18304031,
+  "anatomy": "ica_terminus_t",
+  "start": 86,
+  "target": 38,
+  "flow": "weak"
+ },
+ {
+  "index": 9304032,
+  "scene_seed": 18304032,
+  "anatomy": "renal_artery",
+  "start": 113,
+  "target": 41,
+  "flow": "jump"
+ },
+ {
+  "index": 9304033,
+  "scene_seed": 18304033,
+  "anatomy": "coronary_rca",
+  "start": 103,
+  "target": 106,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304034,
+  "scene_seed": 18304034,
+  "anatomy": "basilar_vertebral",
+  "start": 68,
+  "target": 98,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304035,
+  "scene_seed": 18304035,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 147,
+  "target": 7,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304036,
+  "scene_seed": 18304036,
+  "anatomy": "iliac_may_thurner",
+  "start": 200,
+  "target": 265,
+  "flow": "strong"
+ },
+ {
+  "index": 9304037,
+  "scene_seed": 18304037,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 192,
+  "target": 251,
+  "flow": "weak"
+ },
+ {
+  "index": 9304038,
+  "scene_seed": 18304038,
+  "anatomy": "mca_m1_lvo",
+  "start": 24,
+  "target": 73,
+  "flow": "strong"
+ },
+ {
+  "index": 9304039,
+  "scene_seed": 18304039,
+  "anatomy": "carotid_bifurcation",
+  "start": 174,
+  "target": 65,
+  "flow": "weak"
+ },
+ {
+  "index": 9304040,
+  "scene_seed": 18304040,
+  "anatomy": "ica_terminus_t",
+  "start": 23,
+  "target": 38,
+  "flow": "jump"
+ },
+ {
+  "index": 9304041,
+  "scene_seed": 18304041,
+  "anatomy": "renal_artery",
+  "start": 95,
+  "target": 122,
+  "flow": "weak"
+ },
+ {
+  "index": 9304042,
+  "scene_seed": 18304042,
+  "anatomy": "coronary_rca",
+  "start": 148,
+  "target": 111,
+  "flow": "jump"
+ },
+ {
+  "index": 9304043,
+  "scene_seed": 18304043,
+  "anatomy": "basilar_vertebral",
+  "start": 61,
+  "target": 49,
+  "flow": "strong"
+ },
+ {
+  "index": 9304044,
+  "scene_seed": 18304044,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 117,
+  "target": 138,
+  "flow": "jump"
+ },
+ {
+  "index": 9304045,
+  "scene_seed": 18304045,
+  "anatomy": "iliac_may_thurner",
+  "start": 45,
+  "target": 211,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304046,
+  "scene_seed": 18304046,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 163,
+  "target": 198,
+  "flow": "weak"
+ },
+ {
+  "index": 9304047,
+  "scene_seed": 18304047,
+  "anatomy": "mca_m1_lvo",
+  "start": 17,
+  "target": 75,
+  "flow": "jump"
+ },
+ {
+  "index": 9304048,
+  "scene_seed": 18304048,
+  "anatomy": "carotid_bifurcation",
+  "start": 154,
+  "target": 187,
+  "flow": "strong"
+ },
+ {
+  "index": 9304049,
+  "scene_seed": 18304049,
+  "anatomy": "ica_terminus_t",
+  "start": 106,
+  "target": 59,
+  "flow": "strong"
+ },
+ {
+  "index": 9304050,
+  "scene_seed": 18304050,
+  "anatomy": "renal_artery",
+  "start": 142,
+  "target": 121,
+  "flow": "weak"
+ },
+ {
+  "index": 9304051,
+  "scene_seed": 18304051,
+  "anatomy": "coronary_rca",
+  "start": 7,
+  "target": 21,
+  "flow": "jump"
+ },
+ {
+  "index": 9304052,
+  "scene_seed": 18304052,
+  "anatomy": "basilar_vertebral",
+  "start": 49,
+  "target": 80,
+  "flow": "jump"
+ },
+ {
+  "index": 9304053,
+  "scene_seed": 18304053,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 108,
+  "target": 43,
+  "flow": "jump"
+ },
+ {
+  "index": 9304054,
+  "scene_seed": 18304054,
+  "anatomy": "iliac_may_thurner",
+  "start": 241,
+  "target": 273,
+  "flow": "jump"
+ },
+ {
+  "index": 9304055,
+  "scene_seed": 18304055,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 165,
+  "target": 44,
+  "flow": "strong"
+ },
+ {
+  "index": 9304056,
+  "scene_seed": 18304056,
+  "anatomy": "mca_m1_lvo",
+  "start": 40,
+  "target": 87,
+  "flow": "strong"
+ },
+ {
+  "index": 9304057,
+  "scene_seed": 18304057,
+  "anatomy": "carotid_bifurcation",
+  "start": 35,
+  "target": 92,
+  "flow": "jump"
+ },
+ {
+  "index": 9304058,
+  "scene_seed": 18304058,
+  "anatomy": "ica_terminus_t",
+  "start": 21,
+  "target": 85,
+  "flow": "jump"
+ },
+ {
+  "index": 9304059,
+  "scene_seed": 18304059,
+  "anatomy": "renal_artery",
+  "start": 123,
+  "target": 97,
+  "flow": "strong"
+ },
+ {
+  "index": 9304060,
+  "scene_seed": 18304060,
+  "anatomy": "coronary_rca",
+  "start": 51,
+  "target": 166,
+  "flow": "jump"
+ },
+ {
+  "index": 9304061,
+  "scene_seed": 18304061,
+  "anatomy": "basilar_vertebral",
+  "start": 13,
+  "target": 52,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304062,
+  "scene_seed": 18304062,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 86,
+  "target": 114,
+  "flow": "weak"
+ },
+ {
+  "index": 9304063,
+  "scene_seed": 18304063,
+  "anatomy": "iliac_may_thurner",
+  "start": 32,
+  "target": 196,
+  "flow": "jump"
+ },
+ {
+  "index": 9304064,
+  "scene_seed": 18304064,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 111,
+  "target": 78,
+  "flow": "weak"
+ },
+ {
+  "index": 9304065,
+  "scene_seed": 18304065,
+  "anatomy": "mca_m1_lvo",
+  "start": 96,
+  "target": 98,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304066,
+  "scene_seed": 18304066,
+  "anatomy": "carotid_bifurcation",
+  "start": 204,
+  "target": 105,
+  "flow": "strong"
+ },
+ {
+  "index": 9304067,
+  "scene_seed": 18304067,
+  "anatomy": "ica_terminus_t",
+  "start": 5,
+  "target": 111,
+  "flow": "weak"
+ },
+ {
+  "index": 9304068,
+  "scene_seed": 18304068,
+  "anatomy": "renal_artery",
+  "start": 70,
+  "target": 103,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304069,
+  "scene_seed": 18304069,
+  "anatomy": "coronary_rca",
+  "start": 48,
+  "target": 111,
+  "flow": "jump"
+ },
+ {
+  "index": 9304070,
+  "scene_seed": 18304070,
+  "anatomy": "basilar_vertebral",
+  "start": 5,
+  "target": 104,
+  "flow": "weak"
+ },
+ {
+  "index": 9304071,
+  "scene_seed": 18304071,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 94,
+  "target": 58,
+  "flow": "weak"
+ },
+ {
+  "index": 9304072,
+  "scene_seed": 18304072,
+  "anatomy": "iliac_may_thurner",
+  "start": 272,
+  "target": 154,
+  "flow": "strong"
+ },
+ {
+  "index": 9304073,
+  "scene_seed": 18304073,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 26,
+  "target": 269,
+  "flow": "strong"
+ },
+ {
+  "index": 9304074,
+  "scene_seed": 18304074,
+  "anatomy": "mca_m1_lvo",
+  "start": 9,
+  "target": 86,
+  "flow": "jump"
+ },
+ {
+  "index": 9304075,
+  "scene_seed": 18304075,
+  "anatomy": "carotid_bifurcation",
+  "start": 97,
+  "target": 59,
+  "flow": "weak"
+ },
+ {
+  "index": 9304076,
+  "scene_seed": 18304076,
+  "anatomy": "ica_terminus_t",
+  "start": 62,
+  "target": 35,
+  "flow": "jump"
+ },
+ {
+  "index": 9304077,
+  "scene_seed": 18304077,
+  "anatomy": "renal_artery",
+  "start": 127,
+  "target": 122,
+  "flow": "jump"
+ },
+ {
+  "index": 9304078,
+  "scene_seed": 18304078,
+  "anatomy": "coronary_rca",
+  "start": 125,
+  "target": 155,
+  "flow": "weak"
+ },
+ {
+  "index": 9304079,
+  "scene_seed": 18304079,
+  "anatomy": "basilar_vertebral",
+  "start": 132,
+  "target": 128,
+  "flow": "strong"
+ },
+ {
+  "index": 9304080,
+  "scene_seed": 18304080,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 120,
+  "target": 145,
+  "flow": "strong"
+ },
+ {
+  "index": 9304081,
+  "scene_seed": 18304081,
+  "anatomy": "iliac_may_thurner",
+  "start": 133,
+  "target": 237,
+  "flow": "strong"
+ },
+ {
+  "index": 9304082,
+  "scene_seed": 18304082,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 20,
+  "target": 84,
+  "flow": "strong"
+ },
+ {
+  "index": 9304083,
+  "scene_seed": 18304083,
+  "anatomy": "mca_m1_lvo",
+  "start": 35,
+  "target": 65,
+  "flow": "weak"
+ },
+ {
+  "index": 9304084,
+  "scene_seed": 18304084,
+  "anatomy": "carotid_bifurcation",
+  "start": 111,
+  "target": 132,
+  "flow": "strong"
+ },
+ {
+  "index": 9304085,
+  "scene_seed": 18304085,
+  "anatomy": "ica_terminus_t",
+  "start": 39,
+  "target": 12,
+  "flow": "weak"
+ },
+ {
+  "index": 9304086,
+  "scene_seed": 18304086,
+  "anatomy": "renal_artery",
+  "start": 72,
+  "target": 142,
+  "flow": "weak"
+ },
+ {
+  "index": 9304087,
+  "scene_seed": 18304087,
+  "anatomy": "coronary_rca",
+  "start": 169,
+  "target": 71,
+  "flow": "jump"
+ },
+ {
+  "index": 9304088,
+  "scene_seed": 18304088,
+  "anatomy": "basilar_vertebral",
+  "start": 73,
+  "target": 102,
+  "flow": "jump"
+ },
+ {
+  "index": 9304089,
+  "scene_seed": 18304089,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 79,
+  "target": 6,
+  "flow": "strong"
+ },
+ {
+  "index": 9304090,
+  "scene_seed": 18304090,
+  "anatomy": "iliac_may_thurner",
+  "start": 149,
+  "target": 174,
+  "flow": "jump"
+ },
+ {
+  "index": 9304091,
+  "scene_seed": 18304091,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 148,
+  "target": 241,
+  "flow": "strong"
+ },
+ {
+  "index": 9304092,
+  "scene_seed": 18304092,
+  "anatomy": "mca_m1_lvo",
+  "start": 81,
+  "target": 78,
+  "flow": "jump"
+ },
+ {
+  "index": 9304093,
+  "scene_seed": 18304093,
+  "anatomy": "carotid_bifurcation",
+  "start": 144,
+  "target": 178,
+  "flow": "strong"
+ },
+ {
+  "index": 9304094,
+  "scene_seed": 18304094,
+  "anatomy": "ica_terminus_t",
+  "start": 102,
+  "target": 98,
+  "flow": "strong"
+ },
+ {
+  "index": 9304095,
+  "scene_seed": 18304095,
+  "anatomy": "renal_artery",
+  "start": 139,
+  "target": 17,
+  "flow": "strong"
+ },
+ {
+  "index": 9304097,
+  "scene_seed": 18304097,
+  "anatomy": "basilar_vertebral",
+  "start": 17,
+  "target": 80,
+  "flow": "weak"
+ },
+ {
+  "index": 9304098,
+  "scene_seed": 18304098,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 40,
+  "target": 108,
+  "flow": "jump"
+ },
+ {
+  "index": 9304099,
+  "scene_seed": 18304099,
+  "anatomy": "iliac_may_thurner",
+  "start": 57,
+  "target": 61,
+  "flow": "jump"
+ },
+ {
+  "index": 9304100,
+  "scene_seed": 18304100,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 5,
+  "target": 126,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304101,
+  "scene_seed": 18304101,
+  "anatomy": "mca_m1_lvo",
+  "start": 55,
+  "target": 37,
+  "flow": "weak"
+ },
+ {
+  "index": 9304102,
+  "scene_seed": 18304102,
+  "anatomy": "carotid_bifurcation",
+  "start": 74,
+  "target": 127,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304103,
+  "scene_seed": 18304103,
+  "anatomy": "ica_terminus_t",
+  "start": 107,
+  "target": 7,
+  "flow": "weak"
+ },
+ {
+  "index": 9304104,
+  "scene_seed": 18304104,
+  "anatomy": "renal_artery",
+  "start": 141,
+  "target": 78,
+  "flow": "strong"
+ },
+ {
+  "index": 9304105,
+  "scene_seed": 18304105,
+  "anatomy": "coronary_rca",
+  "start": 30,
+  "target": 160,
+  "flow": "jump"
+ },
+ {
+  "index": 9304106,
+  "scene_seed": 18304106,
+  "anatomy": "basilar_vertebral",
+  "start": 93,
+  "target": 104,
+  "flow": "jump"
+ },
+ {
+  "index": 9304108,
+  "scene_seed": 18304108,
+  "anatomy": "iliac_may_thurner",
+  "start": 131,
+  "target": 231,
+  "flow": "strong"
+ },
+ {
+  "index": 9304109,
+  "scene_seed": 18304109,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 211,
+  "target": 240,
+  "flow": "jump"
+ },
+ {
+  "index": 9304110,
+  "scene_seed": 18304110,
+  "anatomy": "mca_m1_lvo",
+  "start": 89,
+  "target": 93,
+  "flow": "jump"
+ },
+ {
+  "index": 9304111,
+  "scene_seed": 18304111,
+  "anatomy": "carotid_bifurcation",
+  "start": 61,
+  "target": 7,
+  "flow": "strong"
+ },
+ {
+  "index": 9304112,
+  "scene_seed": 18304112,
+  "anatomy": "ica_terminus_t",
+  "start": 55,
+  "target": 110,
+  "flow": "jump"
+ },
+ {
+  "index": 9304114,
+  "scene_seed": 18304114,
+  "anatomy": "coronary_rca",
+  "start": 72,
+  "target": 118,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304116,
+  "scene_seed": 18304116,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 141,
+  "target": 57,
+  "flow": "strong"
+ },
+ {
+  "index": 9304117,
+  "scene_seed": 18304117,
+  "anatomy": "iliac_may_thurner",
+  "start": 222,
+  "target": 5,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304118,
+  "scene_seed": 18304118,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 285,
+  "target": 243,
+  "flow": "weak"
+ },
+ {
+  "index": 9304119,
+  "scene_seed": 18304119,
+  "anatomy": "mca_m1_lvo",
+  "start": 7,
+  "target": 75,
+  "flow": "strong"
+ },
+ {
+  "index": 9304120,
+  "scene_seed": 18304120,
+  "anatomy": "carotid_bifurcation",
+  "start": 112,
+  "target": 114,
+  "flow": "strong"
+ },
+ {
+  "index": 9304121,
+  "scene_seed": 18304121,
+  "anatomy": "ica_terminus_t",
+  "start": 56,
+  "target": 73,
+  "flow": "jump"
+ },
+ {
+  "index": 9304122,
+  "scene_seed": 18304122,
+  "anatomy": "renal_artery",
+  "start": 140,
+  "target": 128,
+  "flow": "weak"
+ },
+ {
+  "index": 9304123,
+  "scene_seed": 18304123,
+  "anatomy": "coronary_rca",
+  "start": 154,
+  "target": 21,
+  "flow": "jump"
+ },
+ {
+  "index": 9304124,
+  "scene_seed": 18304124,
+  "anatomy": "basilar_vertebral",
+  "start": 108,
+  "target": 74,
+  "flow": "weak"
+ },
+ {
+  "index": 9304125,
+  "scene_seed": 18304125,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 141,
+  "target": 7,
+  "flow": "weak"
+ },
+ {
+  "index": 9304126,
+  "scene_seed": 18304126,
+  "anatomy": "iliac_may_thurner",
+  "start": 162,
+  "target": 240,
+  "flow": "weak"
+ },
+ {
+  "index": 9304127,
+  "scene_seed": 18304127,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 37,
+  "target": 219,
+  "flow": "weak"
+ },
+ {
+  "index": 9304128,
+  "scene_seed": 18304128,
+  "anatomy": "mca_m1_lvo",
+  "start": 36,
+  "target": 93,
+  "flow": "strong"
+ },
+ {
+  "index": 9304129,
+  "scene_seed": 18304129,
+  "anatomy": "carotid_bifurcation",
+  "start": 131,
+  "target": 142,
+  "flow": "jump"
+ },
+ {
+  "index": 9304130,
+  "scene_seed": 18304130,
+  "anatomy": "ica_terminus_t",
+  "start": 38,
+  "target": 74,
+  "flow": "strong"
+ },
+ {
+  "index": 9304131,
+  "scene_seed": 18304131,
+  "anatomy": "renal_artery",
+  "start": 89,
+  "target": 5,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304132,
+  "scene_seed": 18304132,
+  "anatomy": "coronary_rca",
+  "start": 114,
+  "target": 99,
+  "flow": "weak"
+ },
+ {
+  "index": 9304133,
+  "scene_seed": 18304133,
+  "anatomy": "basilar_vertebral",
+  "start": 64,
+  "target": 82,
+  "flow": "weak"
+ },
+ {
+  "index": 9304134,
+  "scene_seed": 18304134,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 94,
+  "target": 46,
+  "flow": "weak"
+ },
+ {
+  "index": 9304135,
+  "scene_seed": 18304135,
+  "anatomy": "iliac_may_thurner",
+  "start": 199,
+  "target": 94,
+  "flow": "strong"
+ },
+ {
+  "index": 9304136,
+  "scene_seed": 18304136,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 247,
+  "target": 249,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304137,
+  "scene_seed": 18304137,
+  "anatomy": "mca_m1_lvo",
+  "start": 101,
+  "target": 89,
+  "flow": "weak"
+ },
+ {
+  "index": 9304138,
+  "scene_seed": 18304138,
+  "anatomy": "carotid_bifurcation",
+  "start": 10,
+  "target": 59,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304139,
+  "scene_seed": 18304139,
+  "anatomy": "ica_terminus_t",
+  "start": 18,
+  "target": 6,
+  "flow": "jump"
+ },
+ {
+  "index": 9304140,
+  "scene_seed": 18304140,
+  "anatomy": "renal_artery",
+  "start": 127,
+  "target": 140,
+  "flow": "weak"
+ },
+ {
+  "index": 9304141,
+  "scene_seed": 18304141,
+  "anatomy": "coronary_rca",
+  "start": 18,
+  "target": 136,
+  "flow": "strong"
+ },
+ {
+  "index": 9304142,
+  "scene_seed": 18304142,
+  "anatomy": "basilar_vertebral",
+  "start": 56,
+  "target": 101,
+  "flow": "jump"
+ },
+ {
+  "index": 9304143,
+  "scene_seed": 18304143,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 84,
+  "target": 106,
+  "flow": "strong"
+ },
+ {
+  "index": 9304144,
+  "scene_seed": 18304144,
+  "anatomy": "iliac_may_thurner",
+  "start": 115,
+  "target": 194,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304145,
+  "scene_seed": 18304145,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 141,
+  "target": 19,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304146,
+  "scene_seed": 18304146,
+  "anatomy": "mca_m1_lvo",
+  "start": 60,
+  "target": 108,
+  "flow": "jump"
+ },
+ {
+  "index": 9304147,
+  "scene_seed": 18304147,
+  "anatomy": "carotid_bifurcation",
+  "start": 27,
+  "target": 165,
+  "flow": "strong"
+ },
+ {
+  "index": 9304148,
+  "scene_seed": 18304148,
+  "anatomy": "ica_terminus_t",
+  "start": 82,
+  "target": 60,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304149,
+  "scene_seed": 18304149,
+  "anatomy": "renal_artery",
+  "start": 14,
+  "target": 44,
+  "flow": "strong"
+ },
+ {
+  "index": 9304150,
+  "scene_seed": 18304150,
+  "anatomy": "coronary_rca",
+  "start": 44,
+  "target": 103,
+  "flow": "jump"
+ },
+ {
+  "index": 9304151,
+  "scene_seed": 18304151,
+  "anatomy": "basilar_vertebral",
+  "start": 59,
+  "target": 104,
+  "flow": "weak"
+ },
+ {
+  "index": 9304152,
+  "scene_seed": 18304152,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 149,
+  "target": 96,
+  "flow": "weak"
+ },
+ {
+  "index": 9304153,
+  "scene_seed": 18304153,
+  "anatomy": "iliac_may_thurner",
+  "start": 155,
+  "target": 68,
+  "flow": "weak"
+ },
+ {
+  "index": 9304154,
+  "scene_seed": 18304154,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 166,
+  "target": 239,
+  "flow": "weak"
+ },
+ {
+  "index": 9304155,
+  "scene_seed": 18304155,
+  "anatomy": "mca_m1_lvo",
+  "start": 105,
+  "target": 14,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304156,
+  "scene_seed": 18304156,
+  "anatomy": "carotid_bifurcation",
+  "start": 91,
+  "target": 125,
+  "flow": "jump"
+ },
+ {
+  "index": 9304157,
+  "scene_seed": 18304157,
+  "anatomy": "ica_terminus_t",
+  "start": 55,
+  "target": 71,
+  "flow": "strong"
+ },
+ {
+  "index": 9304158,
+  "scene_seed": 18304158,
+  "anatomy": "renal_artery",
+  "start": 77,
+  "target": 98,
+  "flow": "jump"
+ },
+ {
+  "index": 9304159,
+  "scene_seed": 18304159,
+  "anatomy": "coronary_rca",
+  "start": 164,
+  "target": 112,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304160,
+  "scene_seed": 18304160,
+  "anatomy": "basilar_vertebral",
+  "start": 104,
+  "target": 96,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304161,
+  "scene_seed": 18304161,
+  "anatomy": "coronary_lm_bifurcation",
+  "start": 24,
+  "target": 29,
+  "flow": "strong"
+ },
+ {
+  "index": 9304162,
+  "scene_seed": 18304162,
+  "anatomy": "iliac_may_thurner",
+  "start": 157,
+  "target": 114,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304163,
+  "scene_seed": 18304163,
+  "anatomy": "popliteal_calf_dvt",
+  "start": 250,
+  "target": 186,
+  "flow": "pulse"
+ },
+ {
+  "index": 9304164,
+  "scene_seed": 18304164,
+  "anatomy": "mca_m1_lvo",
+  "start": 75,
+  "target": 104,
+  "flow": "strong"
+ }
+]

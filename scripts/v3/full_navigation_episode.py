@@ -75,7 +75,7 @@ class Carrot:
 WALL_CONTACT_ENDS=True
 
 
-def episode(row,flow,team,method,size,net,seed,*,ablation='none',training=False,max_steps=None,epsilon=0.,trace=False,diagnostics=False,on_step=None,on_decision=None,on_command=None,on_candidates=None,on_physics=None,on_wall_view=None,first_contact_ends=False,flow_mode=None,visual_features=None,visual_servo=None,action_ticks=5,lateral_scale=1.,active_speed_mm_s=None,image_guidance=None,candidate_transform=None,center_camera=None):
+def episode(row,flow,team,method,size,net,seed,*,ablation='none',training=False,max_steps=None,epsilon=0.,trace=False,diagnostics=False,on_step=None,on_decision=None,on_command=None,on_candidates=None,on_physics=None,on_wall_view=None,first_contact_ends=False,flow_mode=None,visual_features=None,visual_servo=None,action_ticks=5,lateral_scale=1.,active_speed_mm_s=None,image_guidance=None,candidate_transform=None,center_camera=None,reference_policy=None):
     if image_guidance is not None and (image_guidance not in ('target','forks','waypoints','pursuit') or team=='pair' or not first_contact_ends):
         raise ValueError('image guidance requires single-swarm first-contact routes')
     if training and image_guidance=='target':
@@ -85,6 +85,9 @@ def episode(row,flow,team,method,size,net,seed,*,ablation='none',training=False,
             raise ValueError('modified reference timing and width require a single-cluster twelve-action comparison')
     if (visual_features is not None or visual_servo is not None) and team=='pair':
         raise ValueError('visual policy state is specific to a single cluster')
+    if reference_policy is not None and (team == 'pair' or method != 'rule' or training
+            or candidate_transform is not None):
+        raise ValueError('A direct reference policy supplies the single-cluster reference externally')
     scene,g=scene_graph(json.dumps(row['task'],sort_keys=True))
     assert row['base']==scene.base_task_hash and np.array_equal(scene.targets,row['targets'])
     starts=scene.geometry[row['starts']]
@@ -253,14 +256,19 @@ def episode(row,flow,team,method,size,net,seed,*,ablation='none',training=False,
                         peer[:]=np.r_[1.,est.pos[j]-pos,est.vel[j]-est.vel[i]]
                     obs=np.r_[base,peer]
                     transfer=method.startswith('old_')
-                    moves,normals[i]=references(goal-pos,normals[i],size)
-                    if lateral_scale!=1.:
-                        slots=obs[21:FEATURE_COUNT].reshape(-1,7)
-                        close_particle=np.any((slots[:,0]>0) & (np.linalg.norm(slots[:,1:4],axis=1)<.9))
-                        if not close_particle:
-                            moves[3:11]=moves[0]+lateral_scale*(moves[3:11]-moves[0])
-                    if candidate_transform is not None:
-                        moves = candidate_transform(obs, moves, view.local_masks(pos), pos, goal)
+                    if reference_policy is not None:
+                        moves = np.asarray(reference_policy(obs, view.local_masks(pos), pos, goal))[None]
+                        if moves.shape != (1, 3) or not np.isfinite(moves).all():
+                            raise ValueError('A direct reference must be a finite three-dimensional offset')
+                    else:
+                        moves,normals[i]=references(goal-pos,normals[i],size)
+                        if lateral_scale!=1.:
+                            slots=obs[21:FEATURE_COUNT].reshape(-1,7)
+                            close_particle=np.any((slots[:,0]>0) & (np.linalg.norm(slots[:,1:4],axis=1)<.9))
+                            if not close_particle:
+                                moves[3:11]=moves[0]+lateral_scale*(moves[3:11]-moves[0])
+                        if candidate_transform is not None:
+                            moves = candidate_transform(obs, moves, view.local_masks(pos), pos, goal)
                     features = base if transfer else obs
                     if visual_features is not None:
                         if hasattr(visual_features, 'set_context'):
@@ -288,7 +296,9 @@ def episode(row,flow,team,method,size,net,seed,*,ablation='none',training=False,
                     h=np.stack([histories[i][0]]*(4-len(histories[i]))+list(histories[i]))
                     if on_wall_view is not None:
                         on_wall_view(view, pos)
-                    if method=='rule':
+                    if reference_policy is not None:
+                        action = 0
+                    elif method=='rule':
                         action=visual_choice(obs,moves)
                     elif method=='mpc':
                         action=mpcs[i].choose(obs,moves,stamp)

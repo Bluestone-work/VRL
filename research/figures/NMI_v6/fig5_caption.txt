@@ -1,0 +1,16 @@
+Fig. 5 | Swarm scaling, spatiotemporal TPG coordination and safety-layer ablations.
+a, Illustrative replay of one multifocal coronary left-main bifurcation task (4 targets, 300 s deadline) with
+cluster count fixed to N = 1, 2 or 3 under identical geometry and executor: N = 1 times out at 3/4 targets (300 s),
+whereas N = 2 and the planner-selected N* = 3 deliver all 4/4 targets in 168 s and 160 s with zero spacing
+violations.
+b, Left: measured execution timeline of the Fig. 4b episode showing waiting/TPG hold (grey), authorized passage
+(blue), spacing-shield rewrites (vermilion) and wall projections (charcoal underline), aligned to closest approach
+(t = 52.2 s). Right: local bifurcation conflict snapshot at the shield-rewrite step nearest closest approach
+showing 1 mm dashed safety radii and executed command vectors u_exec (orange denotes shield-rewritten cluster).
+c, Target coverage (left axis, blue circles) and deadline-scored last arrival time T_last (right axis, vermilion
+squares; 95% bootstrap CIs) grouped by planner-chosen N across 120 frozen test tasks, with 0.00 pair*s spacing
+violation across all groups.
+d, Matched ablations on the 120 frozen test tasks showing safe success (bars, 95% bootstrap CIs) and conflict-task
+rate (crimson diamonds). Under shared-root release stress, TPG + headway coordination cuts conflict tasks from 20.8%
+to 12.5% and spacing violation from 1.69 to 1.06 pair*s; full joint release-and-route planning raises safe success
+to 62.5% with 0.0% conflict. The w/o shield slot remains open pending execution.

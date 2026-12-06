@@ -1,0 +1,62 @@
+{
+ "world": {
+  "decisions": 1005296,
+  "tested": {
+   "decisions": 1005296,
+   "file": "checkpoint_1005296.pt",
+   "sha256": "d3cf249446dc8dea655956164f83dfc2b0749dc62d3e1594ec516b588424cda5"
+  },
+  "best_validation": {
+   "decisions": 309300,
+   "score": [
+    14,
+    -58,
+    -8729.790408647417
+   ],
+   "file": "checkpoint_0309300.pt"
+  },
+  "test_routes": 768,
+  "fresh_routes": 160,
+  "status": "complete"
+ },
+ "goal_frame": {
+  "decisions": 1001816,
+  "tested": {
+   "decisions": 1001816,
+   "file": "checkpoint_1001816.pt",
+   "sha256": "a573297b33c7184328ef26caf33a51c8d91e25515712cb85243049197178ac83"
+  },
+  "best_validation": {
+   "decisions": 152117,
+   "score": [
+    28,
+    -64,
+    -7918.4969909145375
+   ],
+   "file": "checkpoint_0152117.pt"
+  },
+  "test_routes": 768,
+  "fresh_routes": 160,
+  "status": "complete"
+ },
+ "dense_safety": {
+  "decisions": 1001614,
+  "tested": {
+   "decisions": 1001614,
+   "file": "checkpoint_1001614.pt",
+   "sha256": "27fdb37b00f7e61868245b60a0ef3b94632140975d83807be30f8b3a69859b4d"
+  },
+  "best_validation": {
+   "decisions": 913689,
+   "score": [
+    27,
+    -65,
+    -7615.99486931965
+   ],
+   "file": "checkpoint_0913689.pt"
+  },
+  "test_routes": 768,
+  "fresh_routes": 160,
+  "status": "complete"
+ }
+}

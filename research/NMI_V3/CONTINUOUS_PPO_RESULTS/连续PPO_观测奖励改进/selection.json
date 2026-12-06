@@ -1,0 +1,37 @@
+{
+ "winner": "history_safety",
+ "round": 4,
+ "scores": {
+  "validation_single_frame_00": [
+   119,
+   -62,
+   -11767.120695586278
+  ],
+  "validation_single_frame_04": [
+   115,
+   -68,
+   -12008.478821262444
+  ],
+  "validation_history_00": [
+   113,
+   -70,
+   -12044.057803897671
+  ],
+  "validation_history_04": [
+   114,
+   -68,
+   -12021.979172463838
+  ],
+  "validation_history_safety_00": [
+   113,
+   -70,
+   -12044.057803897671
+  ],
+  "validation_history_safety_04": [
+   122,
+   -63,
+   -11678.512585154804
+  ]
+ },
+ "sha256": "5437fab0ce3a2fc25c944daf3ce0780b4d7018fb88cdb41daf6e69a8a47784b1"
+}

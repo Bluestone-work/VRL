@@ -1,0 +1,16 @@
+Fig. 4 | 血流扰动与动态避碰仿真 (frame: VRL_NMI_图片布置.pptx slide 4).
+a, One carotid-bifurcation scene executed under the three registered flow regimes (inlet 0.025 mm/s
+steady, 0.10 mm/s steady, 0.05 mm/s pulsatile). Geometry, targets and obstacle particles are identical
+across the three (the scene generator draws them before the flow), and the global layer re-plans for
+each. The frozen test set has no such paired triplets -- each base task carries one flow regime -- so
+this panel is an illustrative replay and is not pooled with c or d.
+b, Keyframes of a close approach in one frozen-test episode (proposed configuration, rule-based local
+controller), chosen as the successful N >= 2 episode with passage holds and the smallest inter-cluster
+distance. t1 is the closest approach; t0 and t2 are 8 s before and after. Dashed circles have radius
+1 mm, so two touching circles mean d = d_safe = 2 mm; a black outline marks a cluster that is holding
+at a passage gate. Below, the measured minimum pairwise distance and per-cluster speed on the same time
+axis, with hold intervals as ticks.
+c, d, Contact-free success and wall + obstacle contact by flow regime for four global-layer arms on the
+frozen test set (40 tasks per regime per arm; bars are means, whiskers 95% task-level bootstrap
+intervals). Obstacle load was fixed at 8 particles per scene, so the pptx "obstacle conditions" axis
+has a single level. All arms share the same rule-based local controller.

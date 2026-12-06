@@ -1,0 +1,10 @@
+{
+ "attempted_episodes": 640,
+ "safe_episodes": 493,
+ "actions": 36707,
+ "endings": {
+  "collision": 143,
+  "success": 493,
+  "timeout": 4
+ }
+}

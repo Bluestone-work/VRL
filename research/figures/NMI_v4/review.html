@@ -1,0 +1,184 @@
+<title>多磁团导航图集 v4</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#f6f8fa; --panel:#ffffff; --panel-2:#eef2f6; --ink:#16202c; --ink-2:#4b5869; --ink-3:#7c8899;
+  --line:#dce3ea; --accent:#2a78d6; --accent-soft:#e7f0fb; --pass:#13865e; --warn:#9a7414; --idle:#8b929c;
+  --shadow:0 1px 2px rgba(22,32,44,.06), 0 8px 24px -16px rgba(22,32,44,.25);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#10151b; --panel:#171e26; --panel-2:#1e2733; --ink:#e7edf4; --ink-2:#aab6c4; --ink-3:#7d8a99;
+    --line:#2a3542; --accent:#6aa8f0; --accent-soft:#1b2a3d; --pass:#4cc296; --warn:#d8ab4e; --idle:#6f7987;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#10151b; --panel:#171e26; --panel-2:#1e2733; --ink:#e7edf4; --ink-2:#aab6c4; --ink-3:#7d8a99;
+  --line:#2a3542; --accent:#6aa8f0; --accent-soft:#1b2a3d; --pass:#4cc296; --warn:#d8ab4e; --idle:#6f7987;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.8);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);
+  font-family:"IBM Plex Sans","Noto Sans SC","Helvetica Neue",sans-serif;font-size:15px;line-height:1.65}
+.wrap{display:grid;grid-template-columns:232px minmax(0,1fr);gap:40px;max-width:1240px;margin:0 auto;padding:40px 28px 72px}
+nav{position:sticky;top:28px;align-self:start;display:flex;flex-direction:column;gap:2px}
+nav .nav-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-3);padding:0 0 10px}
+nav a{display:flex;gap:10px;align-items:baseline;text-decoration:none;color:var(--ink-2);padding:7px 10px;
+  border-radius:6px;font-size:13.5px;border-left:2px solid transparent}
+nav a:hover{background:var(--panel-2);color:var(--ink)}
+nav a span{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-3)}
+nav a:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header h1{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:34px;line-height:1.15;margin:0 0 10px;
+  text-wrap:balance;letter-spacing:-.01em}
+header p.lede{margin:0 0 18px;color:var(--ink-2);max-width:66ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px}
+.chip{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-2);background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:0 0 42px}
+.status div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px;box-shadow:var(--shadow)}
+.status b{display:block;font-size:12px;font-weight:500;color:var(--ink-3);letter-spacing:.03em;margin-bottom:5px}
+.status strong{font-family:"Newsreader",Georgia,serif;font-size:19px;font-weight:600;display:block}
+.pass strong{color:var(--pass)} .warn strong{color:var(--warn)} .idle strong{color:var(--idle)}
+.status em{font-style:normal;font-size:12.5px;color:var(--ink-2);display:block;margin-top:3px}
+figure{margin:0 0 46px;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:var(--shadow);scroll-margin-top:24px}
+figure .head{padding:18px 22px 14px;border-bottom:1px solid var(--line)}
+figure .eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);display:block;margin-bottom:6px}
+figure h2{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:21px;margin:0;line-height:1.25;text-wrap:balance}
+figure .zh{margin:8px 0 0;color:var(--ink-2);font-size:14px}
+figure .shot{display:block;padding:18px 22px;background:var(--panel)}
+figure .shot img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;background:#fff}
+figcaption{padding:4px 22px 20px;font-size:13px;color:var(--ink-2);max-width:92ch}
+figcaption b{color:var(--ink);font-weight:600}
+.src{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-3);padding:0 22px 18px;
+  border-top:1px solid var(--line);margin-top:4px;padding-top:12px;overflow-x:auto;white-space:nowrap}
+.limits{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:10px;
+  padding:20px 24px;box-shadow:var(--shadow)}
+.limits h2{font-family:"Newsreader",Georgia,serif;font-size:21px;font-weight:600;margin:0 0 4px}
+.limits dl{margin:14px 0 0;display:grid;gap:13px}
+.limits dt{font-weight:600;font-size:14px}
+.limits dd{margin:2px 0 0;color:var(--ink-2);font-size:13.5px}
+@media (max-width:860px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:22px;padding:28px 18px 56px}
+  nav{position:static;flex-direction:row;flex-wrap:wrap;gap:6px}
+  nav .nav-label{width:100%;padding-bottom:4px}
+  header h1{font-size:27px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<div class="wrap">
+<nav>
+  <p class="nav-label">图集 v4</p>
+  <a href="#fig1"><span>1</span>问题设定与四项指标</a>
+  <a href="#fig2"><span>2</span>图论层决定用几个团</a>
+  <a href="#fig3"><span>3</span>四项指标主结果</a>
+  <a href="#fig4"><span>4</span>交互冲突从哪来</a>
+  <a href="#fig5"><span>5</span>局部间距规则</a>
+  <a href="#fig6"><span>6</span>证据状态</a>
+  <a href="#limits"><span>!</span>必须一起带出去的限制</a>
+</nav>
+<main>
+<header>
+  <h1>多磁团血管导航图集 v4</h1>
+  <p class="lede">高层规划把血管拓扑读成站点图，用图搜索决定用几个磁颗粒团、在哪里释放、谁去哪个靶点、按什么顺序释放；局部层在血流扰动与拓扑约束下让各团保持在 2 mm 干涉阈值之外。四项指标：导航安全性、导航成功率、递药效率、交互冲突率。</p>
+  <div class="meta">
+    <span class="chip">冻结测试集 120 个任务</span>
+    <span class="chip">Phase B 1,080 次执行</span>
+    <span class="chip">Phase C 2,400 次执行</span>
+    <span class="chip">0 错误</span>
+    <span class="chip">commit 40363725</span>
+    <span class="chip">局部控制器 = pursuit + 安全层</span>
+  </div>
+</header>
+
+<section class="status" aria-label="结论状态">
+  <div class="pass"><b>全局层（用几个团、在哪释放）</b><strong>四项指标全部 PASS</strong><em>H1–H4 相对固定 N=3 根部释放</em></div>
+  <div class="warn"><b>执行期协调层</b><strong>无代价，收益未证实</strong><em>HC3/HC4 PASS；HC1/HC2 区间含零</em></div>
+  <div class="idle"><b>学习型局部策略</b><strong>未运行</strong><em>接口两项门槛测试已通过</em></div>
+  <div class="idle"><b>磁平台验证</b><strong>未运行</strong><em>仅有协议，无平台数据</em></div>
+</section>
+
+<figure id="fig1">
+  <div class="head">
+    <span class="eyebrow">Fig. 1 · 问题设定</span>
+    <h2>Hierarchical navigation of multiple magnetic clusters in a vascular tree</h2>
+    <p class="zh">拓扑图是规划对象；同一任务在根部释放三团时，血流与共享主干把团间距压进阈值内 11 s。</p>
+  </div>
+  <div class="shot"><img src="fig1.png" alt="图 1：血管站点图、规划器输出、实测团间距与四项指标定义"></div>
+  <figcaption><b>a,</b> 一个解剖体的规划图：站点、按管径加权的血管段、导管根部、递药靶点与全部可行释放站。<b>b,</b> 全局层对该任务的决定：团数、靶点分配、释放站与释放顺序。<b>c,</b> 同一任务三团全部在根部释放时实测的最小团间距：阈值内停留 11 s。<b>d,</b> 全文使用的四项指标定义。</figcaption>
+  <p class="src">CONFIGURATION_RESULTS/test_runs.jsonl · fig1b_configuration.csv · fig1c_pair_distance.csv</p>
+</figure>
+
+<figure id="fig2">
+  <div class="head">
+    <span class="eyebrow">Fig. 2 · 全局层机制</span>
+    <h2>The global layer decides how many clusters to deploy</h2>
+    <p class="zh">N* 自主选出（1:45、2:42、3:25、4:8）；与精确搜索在 98.3% 的任务上同解，代价差 100% 落在注册的 5% 界内。</p>
+  </div>
+  <div class="shot"><img src="fig2.png" alt="图 2：N* 分布、N* 与靶点数的关系、与精确搜索的代价差、资源用量"></div>
+  <figcaption><b>a,</b> 图搜索选出的团数分布。<b>b,</b> N* 与任务靶点数 m 的关系：靶点多并不简单意味着团多。<b>c,</b> 局部最佳优先搜索相对精确搜索的代价差（中位 0.0%、最大 4.2%）。<b>d,</b> 资源用量：图搜索配置比最优固定配置用更少的团与团·秒。</figcaption>
+  <p class="src">CONFIGURATION_RESULTS/test_summary.json · fig2_planner.csv</p>
+</figure>
+
+<figure id="fig3">
+  <div class="head">
+    <span class="eyebrow">Fig. 3 · 主结果</span>
+    <h2>What graph-based configuration buys on the four navigation metrics</h2>
+    <p class="zh">相对常规固定 N=3 根部释放：成功率 +23.3 pp、安全性 +20.0 pp、时间 −54.7 s、冲突 −20.8 pp，H1–H4 全部 PASS。</p>
+  </div>
+  <div class="shot"><img src="fig3.png" alt="图 3：四项指标在各配置臂上的对比与预注册配对效应"></div>
+  <figcaption><b>a–d,</b> 四项指标在各配置臂上的均值与 95% 两级自助区间（先重采样解剖体，再在解剖体内重采样任务）。<b>e,f,</b> 预注册配对比较与判定。主效应来自释放点优化：与「最优固定 N + 优化释放」相比，各项比较均为 inconclusive。</figcaption>
+  <p class="src">CONFIGURATION_RESULTS/test_summary.json · fig3_arms.csv</p>
+</figure>
+
+<figure id="fig4">
+  <div class="head">
+    <span class="eyebrow">Fig. 4 · 交互冲突</span>
+    <h2>Interaction conflicts are removed by the global layer, not by execution-time coordination</h2>
+    <p class="zh">释放点优化把有违规的任务从 25/120 降到 0/120；在规划器自己的配置上，十个协调臂（含完全不协调）全部零冲突。</p>
+  </div>
+  <div class="shot"><img src="fig4.png" alt="图 4：逐任务违规时长、两种配置源下各协调臂的冲突率与违规时长"></div>
+  <figcaption><b>a,</b> 逐任务处于 2 mm 阈值内的时长：常规固定根部释放有 25 个任务违规，图规划配置 0 个。<b>b,</b> 同样 120 个任务在规划器自己的配置上、六种协调层下：没有任何任务违规，各层只在任务时间上有差别。<b>c,d,</b> 常规固定根部释放下：不协调、TPG、可切换 TPG、连续时间先序搜索与测量进度切换在全部 120 个任务的每个指标上完全相同，只有间距门改变结果；其下降逐任务显著（McNemar p = 0.041），但注册的解剖体层级区间含零，故预注册假设维持 inconclusive。</figcaption>
+  <p class="src">COORDINATION_RESULTS/test_summary.json · CONFIGURATION_RESULTS/test_runs.jsonl · fig4_coordination.csv</p>
+</figure>
+
+<figure id="fig5">
+  <div class="head">
+    <span class="eyebrow">Fig. 5 · 局部层</span>
+    <h2>The local spacing rule: what it has to do and what breaks without each guard</h2>
+    <p class="zh">首版规则在共享走廊上活锁：成功率 64%→27%，任务被钉在 300 s 截止时间；七次迭代各加一条约束。</p>
+  </div>
+  <div class="shot"><img src="fig5.png" alt="图 5：间距门的三条带与状态机、七次迭代、活锁特征、冻结测试集上的消融"></div>
+  <figcaption><b>a,</b> 时序计划图无法表达的规则：TPG 只能在冲突区之前拦住一个团，而从释放点起就共用走廊的两团从不被拦。<b>b,</b> 45 个验证任务上的七次设计迭代：首版每任务持有 135 robot·s，在刻意构造的交叉配置上丢掉过半成功率。<b>c,</b> 活锁特征：首版的持有时间增长到任务坐死在截止时间；冻结设计的持有量低一个数量级。<b>d,</b> 冻结测试集上，冻结门与三个单因素消融相对 TPG 的配对冲突下降。两个更激进的变体达到了注册效应，而按对抗性验证条件选出的冻结设计没有达到。</figcaption>
+  <p class="src">COORDINATION_RESULTS/validation_pilot*.jsonl · test_summary.json · fig5_pilot.csv</p>
+</figure>
+
+<figure id="fig6">
+  <div class="head">
+    <span class="eyebrow">Fig. 6 · 证据状态</span>
+    <h2>Evidence status of the hierarchy</h2>
+    <p class="zh">逐层 × 四指标的结论矩阵、全部预注册假设与判定、哪些量是假设而非测量、哪些尚未建立。</p>
+  </div>
+  <div class="shot"><img src="fig6.png" alt="图 6：结论矩阵、预注册假设与判定、假设清单、尚未建立的部分"></div>
+  <figcaption><b>a,</b> 每层在四项指标上建立了什么。PASS：预注册假设在冻结测试集上通过；NO COST：非劣性通过但无已证收益；INCONCLUSIVE：注册区间含零；NOT RUN：尚无实验。<b>b,</b> 全部预注册假设、效应量与判定。<b>c,</b> 属于假设而非测量的量及其注册取值。<b>d,</b> 本图集不支持的结论。</figcaption>
+  <p class="src">EXPERIMENT_PLAN.md · 两份 test_summary.json · configs/v3/assumptions.json</p>
+</figure>
+
+<section class="limits" id="limits">
+  <h2>必须一起带出去的限制</h2>
+  <dl>
+    <dt>局部 RL 尚未训练</dt>
+    <dd>策略与接口已建好并通过两项门槛测试（一套参数跑 N = 1..4；固定选经典候选时与 pursuit 逐项一致），但没有任何训练或对比结果。图集中所有结果用的都是规则型局部控制器。</dd>
+    <dt>协调层收益未被证实</dt>
+    <dd>在常规固定配置上逐任务显著（p = 0.041），但按注册的先重采样解剖体的自助区间含零；在规划器自己的配置上根本没有冲突可消除。</dd>
+    <dt>没有磁学依据</dt>
+    <dd>2 mm 阈值能否避免干涉、磁团能否被原地保持，都是假设；无平台数据，只有协议。Phase C 连在仿真里也没能检验站点保持（符合条件的任务只有 6 个和 1 个，低于注册的 10 个门槛）。</dd>
+    <dt>递药只用到达作为代理</dt>
+    <dd>释放、剂量与溶解均未建模；「递药效率」是最后一个靶点的到达时间（按截止时间计分）。</dd>
+  </dl>
+</section>
+</main>
+</div>

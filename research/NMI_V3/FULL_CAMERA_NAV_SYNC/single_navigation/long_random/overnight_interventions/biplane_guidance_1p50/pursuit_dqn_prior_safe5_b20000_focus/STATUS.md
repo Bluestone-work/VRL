@@ -1,1 +1,1 @@
-3000/20000 episodes, validation 140/192
+Finished 20000 episodes, checkpoint 4000, confirmation 654/768

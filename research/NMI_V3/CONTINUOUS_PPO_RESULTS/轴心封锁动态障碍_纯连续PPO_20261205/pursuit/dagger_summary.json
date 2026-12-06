@@ -1,0 +1,11 @@
+{
+ "guidance": "pursuit",
+ "attempted_episodes": 480,
+ "safe_episodes": 336,
+ "actions": 28603,
+ "endings": {
+  "success": 336,
+  "collision": 141,
+  "timeout": 3
+ }
+}

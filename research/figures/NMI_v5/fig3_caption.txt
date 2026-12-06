@@ -1,0 +1,15 @@
+Fig. 3 | 多血管场景与跨解剖泛化 (frame: VRL_NMI_图片布置.pptx slide 3).
+a, Five of the 15 frozen-test anatomies (catheter root square, delivery targets orange, flow-borne
+obstacle particles grey) and the factors that generated the 120 base tasks: 15 anatomies x 3 flow
+regimes x m in {2, 3, 4, 5} targets x 2 target patterns, 8 obstacle particles per scene, N chosen by
+the global layer (1-4). The pptx frame lists 72 groups with 4 obstacle levels and N = 1/2/3; that was
+the legacy navigation_dataset_v1 design and is not what V3 ran.
+b, Per-anatomy results of the proposed hierarchy (graph planner + rule-based pursuit local controller)
+on the frozen test set, n = 8 tasks per anatomy. Columns follow the frozen navigation_dataset_v1 split
+(9 RL-training anatomies T1-T9, 5 whole-class held-out U1-U5); HCC portal is kept for Extended Data.
+The graph planner has no trained parameters, so for this method the T/U split is a grouping, not a
+generalisation test; the generalisation test of the learned local policy (Phase G) has not run. With
+n = 8 per cell, one task moves a percentage by 12.5 points.
+c, Three executed episodes from the same test set, re-run with the trace on (identical executor and
+arguments as the reported run): one contact-free success, one success with wall contact, one timeout.
+Filled targets were delivered, hollow red ones were not; orange dots mark wall-contact samples.

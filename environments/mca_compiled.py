@@ -348,7 +348,7 @@ class CompiledMCAPhysicalEnv(MCAPhysicalEnv):
             raise ValueError('Expected finite world-frame [num_robots,3] actions')
         action=bound_command(self._apply_action_prior(action),self.config.command_speed)
         commands=np.zeros_like(self.positions_mm);commands[:self.num_robots]=action*self.config.robot_speed_mm_s
-        duration=min(self.config.control_dt_s,self.config.episode_duration_s-self.elapsed_s)
+        duration=self._control_duration()
         potential_before=self._reward_potential()
         assignment_before=self._shaping_assignment()
         geom,hyd=self._compiled_arguments();c=self.config;n=self.num_robots

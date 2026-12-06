@@ -1,0 +1,8 @@
+arm,safe_success,success,T_last_deadline_scored_s,conflict
+fixedN_root,0.425,0.5833,193.79,0.2083
+fixedN_random,0.4667,0.7,171.9625,0.0917
+fixedN_opt,0.5667,0.7917,145.1333,0.0167
+adaptiveN_root,0.5917,0.7333,171.9508,0.0333
+adaptiveN_opt_time,0.625,0.8167,140.1608,0.0167
+proposed,0.625,0.8167,139.0708,0.0
+exact,0.6417,0.8167,138.5608,0.0

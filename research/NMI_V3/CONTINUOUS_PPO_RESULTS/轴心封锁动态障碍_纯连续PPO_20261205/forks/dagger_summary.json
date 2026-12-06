@@ -1,0 +1,10 @@
+{
+ "guidance": "forks",
+ "attempted_episodes": 480,
+ "safe_episodes": 357,
+ "actions": 29371,
+ "endings": {
+  "success": 357,
+  "collision": 123
+ }
+}

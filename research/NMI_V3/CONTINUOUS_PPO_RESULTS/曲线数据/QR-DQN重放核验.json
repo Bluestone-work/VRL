@@ -1,0 +1,10 @@
+{
+  "original_sha256": "2bd9e7634ba54222a90ae23c336865a6488783c3057ac3fbc2d09fcf6e26f8b2",
+  "seed": 92183,
+  "steps": 4500,
+  "exact_parameter_match": true,
+  "max_abs_difference": 0.0,
+  "device": "NVIDIA GeForce RTX 4090",
+  "torch": "2.3.0+cu121",
+  "replay_shards": 10
+}

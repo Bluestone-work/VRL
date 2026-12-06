@@ -1,0 +1,302 @@
+{
+ "28": {
+  "base": {
+   "safe": 62,
+   "rescues": 0,
+   "losses": 0,
+   "score": 0.0,
+   "collision": 29,
+   "timeout": 5,
+   "lost": 0,
+   "mean_scored_s": 59.068245682438146,
+   "before": 62,
+   "n": 96,
+   "pp": 0.0,
+   "ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "retained": 62,
+   "retention_pct": 100.0,
+   "mcnemar_p": 1.0,
+   "common_time_change_s": 0.0,
+   "rescued_endings": {},
+   "success_pct": 64.58333333333333,
+   "collision_types": {
+    "particle_only": 18,
+    "wall_only": 11,
+    "wall_and_particle": 0
+   }
+  },
+  "rule": {
+   "safe": 64,
+   "rescues": 6,
+   "losses": 4,
+   "score": 0.0,
+   "collision": 27,
+   "timeout": 5,
+   "lost": 0,
+   "mean_scored_s": 57.85627606959705,
+   "before": 62,
+   "n": 96,
+   "pp": 2.0833333333333335,
+   "ci95_pp": [
+    -4.166666666666667,
+    8.333333333333334
+   ],
+   "retained": 58,
+   "retention_pct": 93.54838709677419,
+   "mcnemar_p": 0.75390625,
+   "common_time_change_s": 0.20517241379310455,
+   "rescued_endings": {
+    "collision": 6
+   },
+   "success_pct": 66.66666666666667,
+   "collision_types": {
+    "particle_only": 13,
+    "wall_only": 14,
+    "wall_and_particle": 0
+   },
+   "actions": {
+    "continue": 281,
+    "slow": 3,
+    "hold": 3,
+    "offset_0": 18,
+    "offset_1": 11,
+    "offset_2": 14,
+    "offset_3": 18,
+    "offset_4": 30,
+    "offset_5": 17,
+    "offset_6": 17,
+    "offset_7": 12
+   },
+   "altered_routes": 51,
+   "particle_hits_with_recent_gate": 10
+  },
+  "rl": {
+   "safe": 61,
+   "rescues": 5,
+   "losses": 6,
+   "score": -4.0,
+   "collision": 29,
+   "timeout": 6,
+   "lost": 0,
+   "mean_scored_s": 59.64182409380908,
+   "before": 62,
+   "n": 96,
+   "pp": -1.0416666666666667,
+   "ci95_pp": [
+    -8.333333333333334,
+    5.208333333333333
+   ],
+   "retained": 56,
+   "retention_pct": 90.3225806451613,
+   "mcnemar_p": 1.0,
+   "common_time_change_s": 0.12500000000000103,
+   "rescued_endings": {
+    "collision": 5
+   },
+   "success_pct": 63.541666666666664,
+   "collision_types": {
+    "particle_only": 17,
+    "wall_only": 12,
+    "wall_and_particle": 0
+   },
+   "actions": {
+    "continue": 258,
+    "slow": 10,
+    "hold": 11,
+    "offset_0": 11,
+    "offset_1": 5,
+    "offset_2": 8,
+    "offset_3": 13,
+    "offset_4": 26,
+    "offset_5": 24,
+    "offset_6": 32,
+    "offset_7": 11
+   },
+   "altered_routes": 51,
+   "particle_hits_with_recent_gate": 12
+  },
+  "rl_vs_rule": {
+   "safe": 61,
+   "rescues": 3,
+   "losses": 6,
+   "score": -6.0,
+   "collision": 29,
+   "timeout": 6,
+   "lost": 0,
+   "mean_scored_s": 59.64182409380908,
+   "before": 64,
+   "n": 96,
+   "pp": -3.125,
+   "ci95_pp": [
+    -9.375,
+    3.125
+   ],
+   "retained": 58,
+   "retention_pct": 90.625,
+   "mcnemar_p": 0.5078125,
+   "common_time_change_s": -0.003448275862068157,
+   "rescued_endings": {
+    "collision": 3
+   },
+   "success_pct": 63.541666666666664,
+   "collision_types": {
+    "particle_only": 17,
+    "wall_only": 12,
+    "wall_and_particle": 0
+   }
+  }
+ },
+ "48": {
+  "base": {
+   "safe": 55,
+   "rescues": 0,
+   "losses": 0,
+   "score": 0.0,
+   "collision": 36,
+   "timeout": 5,
+   "lost": 0,
+   "mean_scored_s": 63.01206984929295,
+   "before": 55,
+   "n": 96,
+   "pp": 0.0,
+   "ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "retained": 55,
+   "retention_pct": 100.0,
+   "mcnemar_p": 1.0,
+   "common_time_change_s": 0.0,
+   "rescued_endings": {},
+   "success_pct": 57.291666666666664,
+   "collision_types": {
+    "particle_only": 24,
+    "wall_only": 12,
+    "wall_and_particle": 0
+   }
+  },
+  "rule": {
+   "safe": 51,
+   "rescues": 3,
+   "losses": 7,
+   "score": -7.5,
+   "collision": 40,
+   "timeout": 5,
+   "lost": 0,
+   "mean_scored_s": 64.90109880403595,
+   "before": 55,
+   "n": 96,
+   "pp": -4.166666666666667,
+   "ci95_pp": [
+    -10.416666666666666,
+    2.0833333333333335
+   ],
+   "retained": 48,
+   "retention_pct": 87.27272727272727,
+   "mcnemar_p": 0.34375,
+   "common_time_change_s": 0.19583333333333278,
+   "rescued_endings": {
+    "collision": 3
+   },
+   "success_pct": 53.125,
+   "collision_types": {
+    "particle_only": 23,
+    "wall_only": 17,
+    "wall_and_particle": 0
+   },
+   "actions": {
+    "continue": 296,
+    "slow": 2,
+    "hold": 3,
+    "offset_0": 22,
+    "offset_1": 13,
+    "offset_2": 12,
+    "offset_3": 16,
+    "offset_4": 26,
+    "offset_5": 32,
+    "offset_6": 21,
+    "offset_7": 17
+   },
+   "altered_routes": 53,
+   "particle_hits_with_recent_gate": 16
+  },
+  "rl": {
+   "safe": 51,
+   "rescues": 5,
+   "losses": 9,
+   "score": -8.5,
+   "collision": 39,
+   "timeout": 6,
+   "lost": 0,
+   "mean_scored_s": 65.60848875061909,
+   "before": 55,
+   "n": 96,
+   "pp": -4.166666666666667,
+   "ci95_pp": [
+    -11.458333333333334,
+    3.125
+   ],
+   "retained": 46,
+   "retention_pct": 83.63636363636364,
+   "mcnemar_p": 0.4239501953125,
+   "common_time_change_s": 0.2434782608695669,
+   "rescued_endings": {
+    "collision": 5
+   },
+   "success_pct": 53.125,
+   "collision_types": {
+    "particle_only": 23,
+    "wall_only": 16,
+    "wall_and_particle": 0
+   },
+   "actions": {
+    "continue": 311,
+    "slow": 14,
+    "hold": 75,
+    "offset_0": 16,
+    "offset_1": 10,
+    "offset_2": 12,
+    "offset_3": 20,
+    "offset_4": 37,
+    "offset_5": 42,
+    "offset_6": 27,
+    "offset_7": 22
+   },
+   "altered_routes": 56,
+   "particle_hits_with_recent_gate": 16
+  },
+  "rl_vs_rule": {
+   "safe": 51,
+   "rescues": 5,
+   "losses": 5,
+   "score": -2.5,
+   "collision": 39,
+   "timeout": 6,
+   "lost": 0,
+   "mean_scored_s": 65.60848875061909,
+   "before": 51,
+   "n": 96,
+   "pp": 0.0,
+   "ci95_pp": [
+    -6.25,
+    6.25
+   ],
+   "retained": 46,
+   "retention_pct": 90.19607843137256,
+   "mcnemar_p": 1.0,
+   "common_time_change_s": 0.0326086956521765,
+   "rescued_endings": {
+    "collision": 5
+   },
+   "success_pct": 53.125,
+   "collision_types": {
+    "particle_only": 23,
+    "wall_only": 16,
+    "wall_and_particle": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+Fig. 2 | The global layer decides how many clusters to deploy from the vessel graph alone.
+Frozen test set, 120 base tasks; source research/NMI_V3/CONFIGURATION_RESULTS/test_runs.jsonl and test_summary.json.
+a, Distribution of the number of clusters N* the graph planner selects.
+b, N* against the number of delivery targets m: more targets do not simply mean more clusters.
+c, Cost gap of the local best-first search to the exact search over the same planning model: within the registered
+5% bound on 100% of tasks (median 0.0%, maximum 4.2%), with the same N* on 98.3%.
+Median planning time 0.80 s (local) and 0.06 s (exact).
+d, Resource use: the graph-chosen configuration deploys fewer clusters and fewer cluster-seconds than the best
+fixed configuration. Bars are means with 95% two-level bootstrap intervals (territories, then tasks).

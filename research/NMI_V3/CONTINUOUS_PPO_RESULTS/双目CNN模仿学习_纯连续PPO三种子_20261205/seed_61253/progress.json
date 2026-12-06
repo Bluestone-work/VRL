@@ -1,0 +1,21 @@
+{
+ "update": 60,
+ "critic_warmup": false,
+ "decisions": 301332,
+ "new_decisions": 5506,
+ "episodes": 80,
+ "throughput": 82.25,
+ "endings": {
+  "collision": 49,
+  "success": 25,
+  "timeout": 6
+ },
+ "loss": -0.007120972385481847,
+ "epochs": 4,
+ "std": [
+  0.0955,
+  0.0959,
+  0.0954
+ ],
+ "mean_reward": 4.217833906412125
+}

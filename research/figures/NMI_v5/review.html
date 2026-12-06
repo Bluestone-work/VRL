@@ -1,0 +1,107 @@
+<!doctype html><meta charset="utf-8"><title>VRL NMI figures v5</title>
+<style>body{font-family:"Noto Sans CJK SC",sans-serif;max-width:1100px;margin:24px auto;color:#1f2a37;padding:0 16px}img{width:100%;border:1px solid #ccd;margin:8px 0}pre{white-space:pre-wrap;background:#f6f7f9;padding:10px;font-size:13px}</style>
+<h1>NMI 图集 v5（按 VRL_NMI_图片布置.pptx）</h1>
+<h2>Fig. 1</h2>
+<img src="fig1.png">
+<pre>Fig. 1 | 算法框架与控制闭环 (frame: VRL_NMI_图片布置.pptx slide 1).
+a, The task and what the local estimator sees. The render is one frozen-test scene
+(coronary_lm_bifurcation, base_task_hash e0321465f7f7), drawn with the configuration the graph
+planner chose for it: N = 3 clusters, release stations (triangles), per-cluster routes (colours) and
+delivery targets. The spacing constraint d_safe = 2 mm and the flow direction are the quantities the
+estimator supplies each 0.5 s decision step.
+b-d, The three stages of one decision cycle, as registered: the global layer plans configuration and
+passage order before deployment (b); the local layer scores candidate commands with a frozen
+action-conditioned motion predictor (c); the executed command passes the passage gate, the wall and
+spacing guards and the actuator limit, and the new image estimate closes the loop (d).
+Status: b and d are the configuration used for every result in this figure set. The PPO policy in c is
+implemented and its predictor passes the registered D4 gate, but at the budgets run so far the learned
+policy does not reach the rule-based pursuit controller it replaces (Fig. 2b); all navigation results
+in Figs. 3-5 use the rule-based local controller.
+</pre>
+<h2>Fig. 2</h2>
+<img src="fig2.png">
+<pre>Fig. 2 | 预测与策略的统一网络 (frame: VRL_NMI_图片布置.pptx slide 2).
+a, The registered computation graph. Observations, the K = 9 candidate commands and the geometric
+validity mask enter a shared encoder; a frozen action-conditioned ensemble predicts each candidate's
+displacement with a learned variance; the actor scores [s_t, f_k] into masked logits (sampling during
+training, argmax at deployment); the chosen command is passed to the safety layer. The predictor is
+frozen in both training and deployment, so the gradient path (grey dashed) touches actor and critic only.
+b, Learning effectiveness, Phase E. Training success against cumulative transitions (9-iteration moving
+mean): dotted = the registered pilot budget (40 iterations x 12 episodes, 3 seeds, about 200k
+transitions); solid = the 5x budget-sensitivity run (200 iterations, 2 seeds, about 800k). Diamonds are
+the greedy evaluation of each checkpoint on the same 120 fixed episode draws as the baseline. The dashed
+line is the rule-based pursuit controller on those draws (82.5% success). No run reaches it: 52.5-58.3%
+at the registered budget, 50.8% and 68.3% at 5x. Policy entropy is still falling at the last iteration
+of every run, so these curves measure the budget, not the architecture.
+c, Predictor contribution and uncertainty. Left: greedy success of the rule-based controller and of the
+learned policy at both budgets (range over seeds annotated). The w/o-predictor ablation has one training
+seed and no greedy evaluation, so its slot is left empty rather than filled -- Phase F is suspended
+until a budget that reaches the baseline is found. Right: the registered D4 calibration gate. The
+member-spread uncertainty covers 6.7% of outcomes at 2 sigma and fails; the learned variance covers
+89.0% and passes, at RMSE 0.139 mm against a mean displacement of 0.246 mm over the 0.5 s horizon.
+</pre>
+<h2>Fig. 3</h2>
+<img src="fig3.png">
+<pre>Fig. 3 | 多血管场景与跨解剖泛化 (frame: VRL_NMI_图片布置.pptx slide 3).
+a, Five of the 15 frozen-test anatomies (catheter root square, delivery targets orange, flow-borne
+obstacle particles grey) and the factors that generated the 120 base tasks: 15 anatomies x 3 flow
+regimes x m in {2, 3, 4, 5} targets x 2 target patterns, 8 obstacle particles per scene, N chosen by
+the global layer (1-4). The pptx frame lists 72 groups with 4 obstacle levels and N = 1/2/3; that was
+the legacy navigation_dataset_v1 design and is not what V3 ran.
+b, Per-anatomy results of the proposed hierarchy (graph planner + rule-based pursuit local controller)
+on the frozen test set, n = 8 tasks per anatomy. Columns follow the frozen navigation_dataset_v1 split
+(9 RL-training anatomies T1-T9, 5 whole-class held-out U1-U5); HCC portal is kept for Extended Data.
+The graph planner has no trained parameters, so for this method the T/U split is a grouping, not a
+generalisation test; the generalisation test of the learned local policy (Phase G) has not run. With
+n = 8 per cell, one task moves a percentage by 12.5 points.
+c, Three executed episodes from the same test set, re-run with the trace on (identical executor and
+arguments as the reported run): one contact-free success, one success with wall contact, one timeout.
+Filled targets were delivered, hollow red ones were not; orange dots mark wall-contact samples.
+</pre>
+<h2>Fig. 4</h2>
+<img src="fig4.png">
+<pre>Fig. 4 | 血流扰动与动态避碰仿真 (frame: VRL_NMI_图片布置.pptx slide 4).
+a, One carotid-bifurcation scene executed under the three registered flow regimes (inlet 0.025 mm/s
+steady, 0.10 mm/s steady, 0.05 mm/s pulsatile). Geometry, targets and obstacle particles are identical
+across the three (the scene generator draws them before the flow), and the global layer re-plans for
+each. The frozen test set has no such paired triplets -- each base task carries one flow regime -- so
+this panel is an illustrative replay and is not pooled with c or d.
+b, Keyframes of a close approach in one frozen-test episode (proposed configuration, rule-based local
+controller), chosen as the successful N >= 2 episode with passage holds and the smallest inter-cluster
+distance. t1 is the closest approach; t0 and t2 are 8 s before and after. Dashed circles have radius
+1 mm, so two touching circles mean d = d_safe = 2 mm; a black outline marks a cluster that is holding
+at a passage gate. Below, the measured minimum pairwise distance and per-cluster speed on the same time
+axis, with hold intervals as ticks.
+c, d, Contact-free success and wall + obstacle contact by flow regime for four global-layer arms on the
+frozen test set (40 tasks per regime per arm; bars are means, whiskers 95% task-level bootstrap
+intervals). Obstacle load was fixed at 8 particles per scene, so the pptx "obstacle conditions" axis
+has a single level. All arms share the same rule-based local controller.
+</pre>
+<h2>Fig. 5</h2>
+<img src="fig5.png">
+<pre>Fig. 5 | 集群规模与时空协同仿真 (frame: VRL_NMI_图片布置.pptx slide 5).
+a, One coronary-bifurcation scene with N pinned to 1, 2 and 3 and everything else held fixed (geometry,
+targets, obstacles, deadline, executor); the global layer plans each. Illustrative replay, not part of
+the frozen test statistics.
+b, Measured passage timeline of the Fig. 4b episode: grey = waiting (parked before release, or held at a
+passage gate), blue = moving, orange = a step whose command the safety layer rewrote (spacing shield or
+wall projection). The snapshot on the right is the rewrite step nearest the closest approach; arrows are
+the executed command. The trace stores only the executed command, so the pre-rewrite command u_t that
+the pptx frame asks for cannot be drawn.
+c, Executed coverage and last-arrival time of the proposed hierarchy grouped by the N the global layer
+chose (test set, n per group shown; 95% bootstrap intervals). This is observational: the planner picks
+larger N for harder tasks, so the groups differ in task as well as in N. A fixed-N sweep on paired
+tasks was not registered.
+d, Execution-time ablations on the same 120 test tasks and the same planned configurations. Removing the
+passage-order coordination (TPG) changes no metric measurably, because the global layer's
+configurations leave nothing to coordinate (Phase B, Phase C). The shield ablation was never run.
+</pre>
+<h2>Fig. 6</h2>
+<img src="fig6.png">
+<pre>Fig. 6 | 体外平台与导航验证 (frame: VRL_NMI_图片布置.pptx slide 6).
+The pptx frame is reproduced with every slot left as its placeholder. No physical magnetic experiment
+has been run (Phase I: protocol only, research/NMI_V3/MAGNETIC_VALIDATION/PROTOCOL.md), so no panel in
+this figure contains data. The frame's second panel "c" (single-cluster navigation under three flow
+regimes) is relabelled e; the slide itself extends below its page boundary and the figure follows the
+slide content, not the page size.
+</pre>

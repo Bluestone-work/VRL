@@ -1,0 +1,58 @@
+{
+ "28": {
+  "safe": 86,
+  "rescues": 0,
+  "losses": 0,
+  "score": 0.0,
+  "collision": 68,
+  "timeout": 6,
+  "lost": 0,
+  "mean_scored_s": 60.457116376577076,
+  "before": 86,
+  "n": 160,
+  "pp": 0.0,
+  "ci95_pp": [
+   0.0,
+   0.0
+  ],
+  "retained": 86,
+  "retention_pct": 100.0,
+  "mcnemar_p": 1.0,
+  "common_time_change_s": 0.0,
+  "rescued_endings": {},
+  "success_pct": 53.75,
+  "collision_types": {
+   "particle_only": 25,
+   "wall_only": 43,
+   "wall_and_particle": 0
+  }
+ },
+ "48": {
+  "safe": 83,
+  "rescues": 0,
+  "losses": 0,
+  "score": 0.0,
+  "collision": 72,
+  "timeout": 5,
+  "lost": 0,
+  "mean_scored_s": 61.198611339588716,
+  "before": 83,
+  "n": 160,
+  "pp": 0.0,
+  "ci95_pp": [
+   0.0,
+   0.0
+  ],
+  "retained": 83,
+  "retention_pct": 100.0,
+  "mcnemar_p": 1.0,
+  "common_time_change_s": 0.0,
+  "rescued_endings": {},
+  "success_pct": 51.875,
+  "collision_types": {
+   "particle_only": 36,
+   "wall_only": 36,
+   "wall_and_particle": 0
+  }
+ }
+}

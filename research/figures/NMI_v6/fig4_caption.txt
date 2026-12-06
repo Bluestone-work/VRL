@@ -1,0 +1,15 @@
+Fig. 4 | Hemodynamic disturbances, synchronized avoidance telemetry and axial-core dynamic obstacle robustness.
+a, Illustrative paired replay of one carotid-bifurcation scene across three hemodynamic regimes (weak steady
+0.025 mm/s, strong steady 0.10 mm/s, pulsatile nominal 0.05 mm/s) with identical geometry, lesions and obstacles,
+showing flow waveforms, executed trajectories and minimum inter-cluster spacing.
+b, Synchronized close-approach keyframes (t0 = 44.2 s approach, t1 = 52.2 s closest avoidance at d_min = 2.33 mm,
+t2 = 60.2 s recovery) with 1 mm dashed safety circles (touching equals d_safe = 2.0 mm) and black outlines marking
+TPG holds, aligned above measured minimum inter-cluster clearance and per-cluster speed traces.
+c, Safe arrival success on the repaired Poiseuille-core micro-thrombus benchmark (768 held-out test routes at 28
+and 48 debris across weak, strong, pulsatile and flow-jump regimes; bars = mean, whiskers = 95% bootstrap CIs,
+white circles on Ours = 4 individual flow-regime means; exact McNemar p values annotated). Pure-continuous
+multimodal CNN-PPO (3 seeds) achieves 62.9% +/- 0.8% (@28) and 48.1% +/- 0.6% (@48) without any external guide,
+candidate menu or rule, whereas unguided pure pursuit collapses to 1.0% / 0.5%.
+d, Failure-mode decomposition on the same 768 routes showing particle collisions (crimson), wall-only collisions
+(amber) and timeouts (slate). Ours reduces particle collisions from 98.7% (pure pursuit) and 37.6% (residual PPO)
+to 9.6% at 28 debris, and from 96.7% / 42.1% to 20.7% at 48 debris.

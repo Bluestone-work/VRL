@@ -1,0 +1,16 @@
+{
+ "28": {
+  "safe": 58,
+  "rescues": 10,
+  "losses": 4,
+  "long_routes": 31,
+  "long_wall_only": 6
+ },
+ "48": {
+  "safe": 50,
+  "rescues": 8,
+  "losses": 6,
+  "long_routes": 31,
+  "long_wall_only": 4
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "chosen_actor": "student_dagger.pt",
+ "bc_val96": [
+  91,
+  -94,
+  -12899.436731191327
+ ],
+ "bc_val48": [
+  36,
+  -53,
+  -6972.782081933611
+ ],
+ "dagger_val96": [
+  100,
+  -81,
+  -12450.248600284303
+ ],
+ "dagger_val48": [
+  43,
+  -46,
+  -6666.975652059114
+ ],
+ "critic_pretrain": {
+  "episodes": 320,
+  "steps": 20614,
+  "endings": {
+   "success": 144,
+   "collision": 165,
+   "timeout": 11
+  }
+ },
+ "student_init_sha256": "786b78849ba44ee924ed587823071280e637ad3f8cc631ca67f12810aa033cd6"
+}

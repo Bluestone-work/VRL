@@ -1,0 +1,25 @@
+{
+ "guidance": "pursuit",
+ "decisions": 101415,
+ "tested": {
+  "decisions": 0,
+  "file": "checkpoint_0000000.pt",
+  "sha256": "0c74ff8d3a5bcaed9e35ae34f35bb035d393120aad24e3ed2e2a5d35bab589eb"
+ },
+ "best_validation": {
+  "decisions": 0,
+  "score": [
+   121,
+   -62,
+   -11471.290898920863
+  ],
+  "score_48": [
+   62,
+   -29,
+   -5623.243456745427
+  ],
+  "file": "checkpoint_0000000.pt"
+ },
+ "test_routes": 768,
+ "fresh_routes": 160
+}

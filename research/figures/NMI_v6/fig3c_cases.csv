@@ -1,0 +1,4 @@
+regime,base_task_hash,anatomy,n,success,safe_success,targets_got,targets,T_last_s,wall_contact,obstacle_contact,failure_reason
+Safe success,8fc117b32a4dc6f26983b22573fb82bb2f1c5ba585d62fc7ac032d131c51f56c,sma_embolism,3,True,True,3,3,86.19999999999938,0.0,0.0,
+Contact detour,f87e258df04c148323c8333e7647aae675baf6f87480e5ce02ea131ac71f5f57,hcc_portal_multifocal,4,True,False,5,5,83.29999999999954,10.52043159058443,0.0,
+Failure / timeout,1a53a2465e6002370caa5d07d19b726867da8ae3c505193dd84ef77a840c0293,ica_siphon,2,False,False,3,4,300.0,35.975696255673185,0.0,timeout

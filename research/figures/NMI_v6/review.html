@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>NMI Figure Suite v6</title></head>
+<body style="max-width:1040px;margin:24px auto;padding:0 16px;font-family:Liberation Sans,Arial,sans-serif;background:#f9fafb;color:#111827;">
+  <h1>Nature Machine Intelligence — Publication Figure Suite (v6)</h1>
+  <p style="color:#4b5563;font-size:13px;">180 mm double-column width · Liberation Sans (Arial-metric) · Okabe–Ito colorblind-safe palette · 600 dpi PNG + editable vector PDF/SVG + source CSVs.</p>
+  
+        <section style="margin:28px 0;padding:18px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:16px;">FIG1</strong>
+            <span style="font-size:12px;color:#4b5563;">texts=62 · clipped=0 · overlaps=0 · <a href="fig1.pdf">PDF</a> · <a href="fig1.svg">SVG</a> · <a href="fig1.png">PNG (600 dpi)</a></span>
+          </div>
+          <img src="fig1.png" style="width:100%;max-width:960px;border:1px solid #f3f4f6;display:block;margin:0 auto;" />
+          <pre style="white-space:pre-wrap;font-family:sans-serif;font-size:12px;color:#374151;margin-top:12px;line-height:1.45;">Fig. 1 | Cross-domain algorithmic transfer, hierarchical control framework and closed-loop vascular navigation.
+a, Left: structural transfer from aerial-swarm multi-agent path finding (MAPF), temporal plan graphs (TPG) and
+decentralized reinforcement learning to magnetic microrobot clusters, mapping open airspace, independent thrust
+and onboard LiDAR onto lumen-confined vessel trees, shared external magnetic fields (requiring minimum spacing
+d_safe >= 2 mm) and delayed biplane imaging under pulsatile flow. Centre: representative frozen-test multifocal
+coronary left-main bifurcation task (base_task_hash e0321465f7f7; 5 delivery targets, N = 3 planned clusters,
+release stations as triangles, catheter root as black square). Right: local biplane sensing (orthogonal XY/XZ
+masks) extracting cluster pose, command-aligned flow drift, inter-cluster spacing and moving micro-debris tracks
+(r_p = 50 um) every 0.5 s without ground-truth state access.
+b-d, Three-stage closed-loop decision hierarchy: preoperative global configuration, geodesic allocation and
+release-aware TPG ordering (b); perception-driven multimodal continuous PPO outputting direct 3D displacements
+Delta p_t within a 1.10 mm ball (c); and TPG passage authorization, wall/spacing safety projection and 0.1 s PD
+servo execution closing the imaging feedback loop (d).</pre>
+        </section>
+        
+        <section style="margin:28px 0;padding:18px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:16px;">FIG2</strong>
+            <span style="font-size:12px;color:#4b5563;">texts=85 · clipped=0 · overlaps=0 · <a href="fig2.pdf">PDF</a> · <a href="fig2.svg">SVG</a> · <a href="fig2.png">PNG (600 dpi)</a></span>
+          </div>
+          <img src="fig2.png" style="width:100%;max-width:960px;border:1px solid #f3f4f6;display:block;margin:0 auto;" />
+          <pre style="white-space:pre-wrap;font-family:sans-serif;font-size:12px;color:#374151;margin-top:12px;line-height:1.45;">Fig. 2 | Unified perception-prediction-policy architecture, multi-seed learning dynamics and ablations.
+a, End-to-end computation graph of the pure-continuous local controller. Multi-scale biplane lumen masks (3-frame
+coarse + high-resolution fovea), 26-direction stereo corridor rays, command-aligned drift estimates and peak-unmixed
+5-slot debris tracks enter decoupled multi-scale CNN and 4-head ego-relational PointNet encoders. A frozen
+action-conditioned NLL dynamics ensemble (RMSE 0.139 mm, 2-sigma coverage 89.0%, 0.07 ms per decision) and camera
+kinematic clearance evaluator inform an 8-mode continuous proposal head and neural mode scorer, directly outputting
+a bounded 3D displacement Delta p_t (<= 1.10 mm) without external candidate menus, guides or rules. Dashed grey
+arrows indicate training-only anchored trust-region PPO / GAE updates after safe BC and DAgger initialization.
+b, Independent 96-route validation curves (192 episodes per checkpoint) across three training seeds for both the
+standard dynamic-obstacle benchmark (blue; mean rising from 52.1% to 57.1%, peak seed 59.4%) and the repaired
+axial-core micro-thrombus benchmark (teal; peak seed 60.9%), outperforming single-frame CNN (50.5%) and scratch
+dense-reward PPO (28.1%).
+c, Left: representation and training-stage ablation on 768 held-out test routes at 48 obstacles (mean +/- s.d.
+over 3 seeds with individual seed markers), where pure-continuous multi-scale CNN-PPO reaches 59.2% +/- 1.1%,
+surpassing the hybrid discrete QR-DQN + PPO baseline (58.2%). Right: Phase D4 uncertainty calibration gate showing
+2-sigma empirical coverage (top) and normalized predictive residual densities (bottom), contrasting under-dispersed
+ensemble spread (sigma = 0.016 mm, 6.7% coverage) against calibrated NLL variance (sigma = 0.100 mm, 89.0% coverage).</pre>
+        </section>
+        
+        <section style="margin:28px 0;padding:18px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:16px;">FIG3</strong>
+            <span style="font-size:12px;color:#4b5563;">texts=139 · clipped=0 · overlaps=0 · <a href="fig3.pdf">PDF</a> · <a href="fig3.svg">SVG</a> · <a href="fig3.png">PNG (600 dpi)</a></span>
+          </div>
+          <img src="fig3.png" style="width:100%;max-width:960px;border:1px solid #f3f4f6;display:block;margin:0 auto;" />
+          <pre style="white-space:pre-wrap;font-family:sans-serif;font-size:12px;color:#374151;margin-top:12px;line-height:1.45;">Fig. 3 | Multi-vascular anatomical diversity, cross-anatomy safety and clearly differentiated navigation regimes.
+a, Five representative vascular territories from the 15-anatomy benchmark (catheter root as black square, delivery
+targets in vermilion, flow-borne obstacle particles in slate) together with the scenario generation factors for both
+the 120-task multi-cluster testbed and the 768 + 160 dense dynamic-obstacle benchmark.
+b, Per-anatomy performance of the proposed hierarchy across training anatomies (T1-T9, n = 72) and whole-class
+held-out unseen anatomies (U1-U5, n = 40; n = 8 tasks per anatomy), reporting safe success (%), target completion (%)
+and combined wall + debris contact (robot*s) with group mean columns (T1-T9 safe success 61.1% vs. U1-U5 75.0%;
+completion 91.2% vs. 91.4%).
+c, Three representative frozen-test episodes highlighting the exact spatial and temporal signatures separating
+regimes: Safe success (SMA, N = 3; 3/3 green filled targets reached at 86 s, minimum wall clearance always >= 0.33 mm,
+zero contact), Contact detour (HCC portal, N = 4; brief red-shaded wall-contact burst of 10.5 robot*s circled in
+amber, followed by recovery to 5/5 targets at 83 s) and Failure / timeout (ICA siphon, N = 2; repeated red-shaded
+zero-clearance wall stalls totaling 36.0 robot*s and one hollow crimson unreached target at the 300 s deadline).</pre>
+        </section>
+        
+        <section style="margin:28px 0;padding:18px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:16px;">FIG4</strong>
+            <span style="font-size:12px;color:#4b5563;">texts=105 · clipped=0 · overlaps=0 · <a href="fig4.pdf">PDF</a> · <a href="fig4.svg">SVG</a> · <a href="fig4.png">PNG (600 dpi)</a></span>
+          </div>
+          <img src="fig4.png" style="width:100%;max-width:960px;border:1px solid #f3f4f6;display:block;margin:0 auto;" />
+          <pre style="white-space:pre-wrap;font-family:sans-serif;font-size:12px;color:#374151;margin-top:12px;line-height:1.45;">Fig. 4 | Hemodynamic disturbances, synchronized avoidance telemetry and axial-core dynamic obstacle robustness.
+a, Illustrative paired replay of one carotid-bifurcation scene across three hemodynamic regimes (weak steady
+0.025 mm/s, strong steady 0.10 mm/s, pulsatile nominal 0.05 mm/s) with identical geometry, lesions and obstacles,
+showing flow waveforms, executed trajectories and minimum inter-cluster spacing.
+b, Synchronized close-approach keyframes (t0 = 44.2 s approach, t1 = 52.2 s closest avoidance at d_min = 2.33 mm,
+t2 = 60.2 s recovery) with 1 mm dashed safety circles (touching equals d_safe = 2.0 mm) and black outlines marking
+TPG holds, aligned above measured minimum inter-cluster clearance and per-cluster speed traces.
+c, Safe arrival success on the repaired Poiseuille-core micro-thrombus benchmark (768 held-out test routes at 28
+and 48 debris across weak, strong, pulsatile and flow-jump regimes; bars = mean, whiskers = 95% bootstrap CIs,
+white circles on Ours = 4 individual flow-regime means; exact McNemar p values annotated). Pure-continuous
+multimodal CNN-PPO (3 seeds) achieves 62.9% +/- 0.8% (@28) and 48.1% +/- 0.6% (@48) without any external guide,
+candidate menu or rule, whereas unguided pure pursuit collapses to 1.0% / 0.5%.
+d, Failure-mode decomposition on the same 768 routes showing particle collisions (crimson), wall-only collisions
+(amber) and timeouts (slate). Ours reduces particle collisions from 98.7% (pure pursuit) and 37.6% (residual PPO)
+to 9.6% at 28 debris, and from 96.7% / 42.1% to 20.7% at 48 debris.</pre>
+        </section>
+        
+        <section style="margin:28px 0;padding:18px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:16px;">FIG5</strong>
+            <span style="font-size:12px;color:#4b5563;">texts=73 · clipped=0 · overlaps=0 · <a href="fig5.pdf">PDF</a> · <a href="fig5.svg">SVG</a> · <a href="fig5.png">PNG (600 dpi)</a></span>
+          </div>
+          <img src="fig5.png" style="width:100%;max-width:960px;border:1px solid #f3f4f6;display:block;margin:0 auto;" />
+          <pre style="white-space:pre-wrap;font-family:sans-serif;font-size:12px;color:#374151;margin-top:12px;line-height:1.45;">Fig. 5 | Swarm scaling, spatiotemporal TPG coordination and safety-layer ablations.
+a, Illustrative replay of one multifocal coronary left-main bifurcation task (4 targets, 300 s deadline) with
+cluster count fixed to N = 1, 2 or 3 under identical geometry and executor: N = 1 times out at 3/4 targets (300 s),
+whereas N = 2 and the planner-selected N* = 3 deliver all 4/4 targets in 168 s and 160 s with zero spacing
+violations.
+b, Left: measured execution timeline of the Fig. 4b episode showing waiting/TPG hold (grey), authorized passage
+(blue), spacing-shield rewrites (vermilion) and wall projections (charcoal underline), aligned to closest approach
+(t = 52.2 s). Right: local bifurcation conflict snapshot at the shield-rewrite step nearest closest approach
+showing 1 mm dashed safety radii and executed command vectors u_exec (orange denotes shield-rewritten cluster).
+c, Target coverage (left axis, blue circles) and deadline-scored last arrival time T_last (right axis, vermilion
+squares; 95% bootstrap CIs) grouped by planner-chosen N across 120 frozen test tasks, with 0.00 pair*s spacing
+violation across all groups.
+d, Matched ablations on the 120 frozen test tasks showing safe success (bars, 95% bootstrap CIs) and conflict-task
+rate (crimson diamonds). Under shared-root release stress, TPG + headway coordination cuts conflict tasks from 20.8%
+to 12.5% and spacing violation from 1.69 to 1.06 pair*s; full joint release-and-route planning raises safe success
+to 62.5% with 0.0% conflict. The w/o shield slot remains open pending execution.</pre>
+        </section>
+        
+        <section style="margin:28px 0;padding:18px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <strong style="font-size:16px;">FIG6</strong>
+            <span style="font-size:12px;color:#4b5563;">texts=81 · clipped=0 · overlaps=0 · <a href="fig6.pdf">PDF</a> · <a href="fig6.svg">SVG</a> · <a href="fig6.png">PNG (600 dpi)</a></span>
+          </div>
+          <img src="fig6.png" style="width:100%;max-width:960px;border:1px solid #f3f4f6;display:block;margin:0 auto;" />
+          <pre style="white-space:pre-wrap;font-family:sans-serif;font-size:12px;color:#374151;margin-top:12px;line-height:1.45;">Fig. 6 | In vitro magnetic actuation platform schematic, microscopy layout and pre-registered sim-to-real benchmark.
+a, Left: technical vector schematic of the closed-loop in vitro magnetic actuation rig comprising a programmable
+pulsatile perfusion pump (0.025-0.10 mm/s), flow sensor, 3-axis Helmholtz / gradient coil array housing the
+transparent PDMS bifurcation phantom, overhead optical microscope (>= 10 fps), real-time CNN-PPO + TPG control
+workstation (0.5 s / 0.1 s loop) and three-channel current amplifiers. Right: close-up schematic of the transparent
+PDMS channel (lumen 1.0-2.5 mm) illustrating Poiseuille laminar flow, cluster scale (r_r = 80 um), flowing debris
+(r_p = 50 um) and optical imaging field of view.
+b, Microscopy acquisition slots for single-run continuous navigation and bifurcation avoidance in real flow
+(t0 start, t1 bifurcation avoidance, t2 target arrival; scale bars 1 mm).
+c, Microscopy acquisition slots for multi-cluster in vitro coordination across N = 1, 2 and 3 clusters (scale
+bars 2 mm).
+d, Pre-registered sim-to-real quantitative benchmark pairing frozen simulation safe-success predictions across
+weak (55.0%), strong (65.0%), pulsatile (67.5%) and overall (62.5%, n = 120; 95% bootstrap CIs) regimes with open
+dashed slots reserved for physical in vitro repeats (n >= 10 trials per regime; no in vitro data fabricated),
+together with the four-step Phase I measurement protocol (M1-M4).
+e, Microscopy acquisition slots for single-cluster navigation under weak steady, strong steady and pulsatile flow
+regimes (relabeled from the duplicate panel 'c' in the layout slide; scale bars 1 mm).</pre>
+        </section>
+        
+</body></html>

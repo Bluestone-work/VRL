@@ -1,0 +1,4 @@
+n_fixed,success,safe_success,target_coverage,T_last_s,wall_contact,violation_pair_s,hold_robot_s
+1,False,False,0.75,300.0,8.499999999999986,0.0,0.0
+2,True,False,1.0,167.99999999999474,11.399999999999975,0.0,0.0
+3,True,False,1.0,160.29999999999518,15.99999999999996,0.0,0.0

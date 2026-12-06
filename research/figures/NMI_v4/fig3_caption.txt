@@ -1,0 +1,9 @@
+Fig. 3 | What graph-based configuration buys on the four navigation metrics.
+Frozen test set, 120 base tasks, one execution per task and arm, identical local controller and safety layer in
+every arm; source research/NMI_V3/CONFIGURATION_RESULTS/test_summary.json.
+a-d, Navigation safety, navigation success, delivery time and interaction-conflict rate across the configuration
+arms. Bars are means with 95% two-level bootstrap intervals (resampling territories, then tasks within territory).
+e,f, Pre-registered paired comparisons of the proposed joint planning against the conventional fixed configuration
+with root release (H1-H4, registered in research/NMI_V3/EXPERIMENT_PLAN.md before the run) with their verdicts.
+Release-point optimisation is the dominant element: against the best fixed N with optimised release every
+comparison is inconclusive (research/NMI_V3/CONFIGURATION_RESULTS/REPORT.md).

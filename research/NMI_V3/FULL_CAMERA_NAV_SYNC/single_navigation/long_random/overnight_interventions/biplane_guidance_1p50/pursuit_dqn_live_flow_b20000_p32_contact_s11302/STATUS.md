@@ -1,1 +1,1 @@
-3400/20000 episodes, 8160 gradient updates
+14000/20000 episodes, 33600 gradient updates

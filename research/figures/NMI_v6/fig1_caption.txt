@@ -1,0 +1,13 @@
+Fig. 1 | Cross-domain algorithmic transfer, hierarchical control framework and closed-loop vascular navigation.
+a, Left: structural transfer from aerial-swarm multi-agent path finding (MAPF), temporal plan graphs (TPG) and
+decentralized reinforcement learning to magnetic microrobot clusters, mapping open airspace, independent thrust
+and onboard LiDAR onto lumen-confined vessel trees, shared external magnetic fields (requiring minimum spacing
+d_safe >= 2 mm) and delayed biplane imaging under pulsatile flow. Centre: representative frozen-test multifocal
+coronary left-main bifurcation task (base_task_hash e0321465f7f7; 5 delivery targets, N = 3 planned clusters,
+release stations as triangles, catheter root as black square). Right: local biplane sensing (orthogonal XY/XZ
+masks) extracting cluster pose, command-aligned flow drift, inter-cluster spacing and moving micro-debris tracks
+(r_p = 50 um) every 0.5 s without ground-truth state access.
+b-d, Three-stage closed-loop decision hierarchy: preoperative global configuration, geodesic allocation and
+release-aware TPG ordering (b); perception-driven multimodal continuous PPO outputting direct 3D displacements
+Delta p_t within a 1.10 mm ball (c); and TPG passage authorization, wall/spacing safety projection and 0.1 s PD
+servo execution closing the imaging feedback loop (d).

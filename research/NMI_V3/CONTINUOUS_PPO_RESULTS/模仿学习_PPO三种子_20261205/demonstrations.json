@@ -1,0 +1,4617 @@
+{
+ "teacher": "/home/wj/\u684c\u9762/\u8840\u7ba1\u5bfc\u822a_RL\u8bad\u7ec3\u56fe\u4e0e\u65e5\u5fd7/\u8fde\u7eedPPO_\u89c2\u6d4b\u5956\u52b1\u6539\u8fdb/history_safety_04.pt",
+ "sha256": "5437fab0ce3a2fc25c944daf3ce0780b4d7018fb88cdb41daf6e69a8a47784b1",
+ "actions": 51084,
+ "max_mm": 0.8165748715400696,
+ "over_085": 0,
+ "routes": [
+  {
+   "index": 6314201,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 154
+  },
+  {
+   "index": 6315348,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6314464,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6314849,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 36
+  },
+  {
+   "index": 6314461,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 45
+  },
+  {
+   "index": 6314443,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 4
+  },
+  {
+   "index": 6315117,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 90
+  },
+  {
+   "index": 6314112,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 14
+  },
+  {
+   "index": 6314659,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 125
+  },
+  {
+   "index": 6314960,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 61
+  },
+  {
+   "index": 6314825,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 9
+  },
+  {
+   "index": 6314484,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 126
+  },
+  {
+   "index": 6315320,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 71
+  },
+  {
+   "index": 6314896,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 103
+  },
+  {
+   "index": 6314001,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 76
+  },
+  {
+   "index": 6314796,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 17
+  },
+  {
+   "index": 6314966,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 129
+  },
+  {
+   "index": 6314989,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 136
+  },
+  {
+   "index": 6315273,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 8
+  },
+  {
+   "index": 6315218,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 161
+  },
+  {
+   "index": 6314543,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315201,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 9
+  },
+  {
+   "index": 6314519,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 86
+  },
+  {
+   "index": 6314394,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 106
+  },
+  {
+   "index": 6315275,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 35
+  },
+  {
+   "index": 6314498,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 138
+  },
+  {
+   "index": 6314666,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 44
+  },
+  {
+   "index": 6314992,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 119
+  },
+  {
+   "index": 6314929,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 138
+  },
+  {
+   "index": 6314587,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 175
+  },
+  {
+   "index": 6314361,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 79
+  },
+  {
+   "index": 6314409,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 115
+  },
+  {
+   "index": 6315293,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 8
+  },
+  {
+   "index": 6315162,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 14
+  },
+  {
+   "index": 6315268,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 80
+  },
+  {
+   "index": 6315033,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 180
+  },
+  {
+   "index": 6314682,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 27
+  },
+  {
+   "index": 6314359,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 49
+  },
+  {
+   "index": 6314385,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6315281,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 157
+  },
+  {
+   "index": 6314387,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314233,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 228
+  },
+  {
+   "index": 6315027,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314583,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 27
+  },
+  {
+   "index": 6314926,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314246,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 43
+  },
+  {
+   "index": 6315221,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 97
+  },
+  {
+   "index": 6315290,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 149
+  },
+  {
+   "index": 6315229,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 160
+  },
+  {
+   "index": 6314638,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314637,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 23
+  },
+  {
+   "index": 6314242,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 157
+  },
+  {
+   "index": 6315070,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 71
+  },
+  {
+   "index": 6314162,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 18
+  },
+  {
+   "index": 6315236,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 103
+  },
+  {
+   "index": 6314871,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 124
+  },
+  {
+   "index": 6315157,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314291,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 67
+  },
+  {
+   "index": 6314096,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 66
+  },
+  {
+   "index": 6315056,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 137
+  },
+  {
+   "index": 6315105,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 75
+  },
+  {
+   "index": 6314185,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 76
+  },
+  {
+   "index": 6314277,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314947,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 75
+  },
+  {
+   "index": 6315089,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 83
+  },
+  {
+   "index": 6314568,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 61
+  },
+  {
+   "index": 6314717,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6314022,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6315078,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 139
+  },
+  {
+   "index": 6314957,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 90
+  },
+  {
+   "index": 6314403,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 73
+  },
+  {
+   "index": 6315167,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 60
+  },
+  {
+   "index": 6314087,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314778,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6315070,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 68
+  },
+  {
+   "index": 6314723,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6315301,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 87
+  },
+  {
+   "index": 6314335,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 71
+  },
+  {
+   "index": 6314943,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6315022,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6315144,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 74
+  },
+  {
+   "index": 6315226,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 9
+  },
+  {
+   "index": 6314021,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 72
+  },
+  {
+   "index": 6314578,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 103
+  },
+  {
+   "index": 6314137,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 242
+  },
+  {
+   "index": 6315275,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 33
+  },
+  {
+   "index": 6315026,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 67
+  },
+  {
+   "index": 6314089,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315194,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 24
+  },
+  {
+   "index": 6314802,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 138
+  },
+  {
+   "index": 6314301,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 48
+  },
+  {
+   "index": 6314194,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 82
+  },
+  {
+   "index": 6314061,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 128
+  },
+  {
+   "index": 6314091,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 54
+  },
+  {
+   "index": 6315119,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 120
+  },
+  {
+   "index": 6315185,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 79
+  },
+  {
+   "index": 6315142,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 95
+  },
+  {
+   "index": 6314324,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 49
+  },
+  {
+   "index": 6314501,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 23
+  },
+  {
+   "index": 6314381,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 124
+  },
+  {
+   "index": 6314536,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 160
+  },
+  {
+   "index": 6315249,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 73
+  },
+  {
+   "index": 6314826,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 25
+  },
+  {
+   "index": 6314481,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 39
+  },
+  {
+   "index": 6314717,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 49
+  },
+  {
+   "index": 6314052,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 92
+  },
+  {
+   "index": 6314571,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 146
+  },
+  {
+   "index": 6314700,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 91
+  },
+  {
+   "index": 6314954,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 102
+  },
+  {
+   "index": 6314017,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 86
+  },
+  {
+   "index": 6314533,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 139
+  },
+  {
+   "index": 6314571,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 146
+  },
+  {
+   "index": 6314585,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 8
+  },
+  {
+   "index": 6314390,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 141
+  },
+  {
+   "index": 6314839,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 46
+  },
+  {
+   "index": 6315003,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 55
+  },
+  {
+   "index": 6314684,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 75
+  },
+  {
+   "index": 6314365,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 95
+  },
+  {
+   "index": 6314421,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 78
+  },
+  {
+   "index": 6314739,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 165
+  },
+  {
+   "index": 6315319,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 136
+  },
+  {
+   "index": 6315110,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 54
+  },
+  {
+   "index": 6314805,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314947,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 75
+  },
+  {
+   "index": 6314466,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 55
+  },
+  {
+   "index": 6315351,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314307,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 29
+  },
+  {
+   "index": 6314188,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314349,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 48
+  },
+  {
+   "index": 6314344,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6314145,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 55
+  },
+  {
+   "index": 6315020,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 207
+  },
+  {
+   "index": 6314082,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 70
+  },
+  {
+   "index": 6314976,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314289,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6315019,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 47
+  },
+  {
+   "index": 6314650,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 34
+  },
+  {
+   "index": 6314174,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 85
+  },
+  {
+   "index": 6314050,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 95
+  },
+  {
+   "index": 6314522,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 71
+  },
+  {
+   "index": 6314460,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314819,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 70
+  },
+  {
+   "index": 6314521,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 92
+  },
+  {
+   "index": 6314647,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6315279,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314869,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 51
+  },
+  {
+   "index": 6314918,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6315103,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 80
+  },
+  {
+   "index": 6314302,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 87
+  },
+  {
+   "index": 6315354,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 58
+  },
+  {
+   "index": 6314376,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 132
+  },
+  {
+   "index": 6315088,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 63
+  },
+  {
+   "index": 6314360,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 75
+  },
+  {
+   "index": 6314835,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 153
+  },
+  {
+   "index": 6314085,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 24
+  },
+  {
+   "index": 6314664,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 160
+  },
+  {
+   "index": 6314341,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 125
+  },
+  {
+   "index": 6314323,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314876,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 127
+  },
+  {
+   "index": 6315344,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 135
+  },
+  {
+   "index": 6314229,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 14
+  },
+  {
+   "index": 6315357,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6314263,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 42
+  },
+  {
+   "index": 6315218,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 162
+  },
+  {
+   "index": 6315049,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 121
+  },
+  {
+   "index": 6314406,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314439,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 57
+  },
+  {
+   "index": 6314002,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314764,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6315001,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6314051,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 73
+  },
+  {
+   "index": 6314458,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 128
+  },
+  {
+   "index": 6314323,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314256,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 92
+  },
+  {
+   "index": 6314917,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 30
+  },
+  {
+   "index": 6314987,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314276,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 58
+  },
+  {
+   "index": 6314206,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 106
+  },
+  {
+   "index": 6314728,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 52
+  },
+  {
+   "index": 6314020,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 100
+  },
+  {
+   "index": 6314862,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6314933,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314956,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 8
+  },
+  {
+   "index": 6315200,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 26
+  },
+  {
+   "index": 6314324,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 48
+  },
+  {
+   "index": 6314003,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 46
+  },
+  {
+   "index": 6314255,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 162
+  },
+  {
+   "index": 6315263,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 155
+  },
+  {
+   "index": 6314474,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 51
+  },
+  {
+   "index": 6314197,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314524,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 34
+  },
+  {
+   "index": 6314651,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 21
+  },
+  {
+   "index": 6315038,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 49
+  },
+  {
+   "index": 6315238,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 41
+  },
+  {
+   "index": 6314181,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6315257,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6315279,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314668,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314039,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 63
+  },
+  {
+   "index": 6314831,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 135
+  },
+  {
+   "index": 6314666,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6314523,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314286,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 119
+  },
+  {
+   "index": 6314098,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314046,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 40
+  },
+  {
+   "index": 6315308,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 75
+  },
+  {
+   "index": 6314705,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 70
+  },
+  {
+   "index": 6314950,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 119
+  },
+  {
+   "index": 6314604,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 10
+  },
+  {
+   "index": 6315083,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 82
+  },
+  {
+   "index": 6315349,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 126
+  },
+  {
+   "index": 6314035,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314482,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 27
+  },
+  {
+   "index": 6315206,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 84
+  },
+  {
+   "index": 6315206,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 77
+  },
+  {
+   "index": 6314470,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 214
+  },
+  {
+   "index": 6314671,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 89
+  },
+  {
+   "index": 6314846,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314035,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314385,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314032,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 21
+  },
+  {
+   "index": 6314457,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 99
+  },
+  {
+   "index": 6315042,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 60
+  },
+  {
+   "index": 6314873,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 53
+  },
+  {
+   "index": 6314177,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 17
+  },
+  {
+   "index": 6314603,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 45
+  },
+  {
+   "index": 6314280,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 80
+  },
+  {
+   "index": 6314239,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 58
+  },
+  {
+   "index": 6314257,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 20
+  },
+  {
+   "index": 6314842,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 151
+  },
+  {
+   "index": 6315109,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 24
+  },
+  {
+   "index": 6314280,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6315167,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314550,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 28
+  },
+  {
+   "index": 6314418,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6314697,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6315253,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 189
+  },
+  {
+   "index": 6314267,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314218,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 136
+  },
+  {
+   "index": 6314389,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 125
+  },
+  {
+   "index": 6314991,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 54
+  },
+  {
+   "index": 6314123,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6314835,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 157
+  },
+  {
+   "index": 6314878,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 50
+  },
+  {
+   "index": 6315341,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 58
+  },
+  {
+   "index": 6314065,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6315134,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314329,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 103
+  },
+  {
+   "index": 6314139,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314211,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 82
+  },
+  {
+   "index": 6314118,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6314752,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 115
+  },
+  {
+   "index": 6314517,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314808,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 41
+  },
+  {
+   "index": 6315244,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 242
+  },
+  {
+   "index": 6314066,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314500,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6315096,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 9
+  },
+  {
+   "index": 6314192,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 25
+  },
+  {
+   "index": 6315022,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 80
+  },
+  {
+   "index": 6314426,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 91
+  },
+  {
+   "index": 6314044,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 94
+  },
+  {
+   "index": 6315204,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314422,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 131
+  },
+  {
+   "index": 6314007,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 8
+  },
+  {
+   "index": 6314930,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 18
+  },
+  {
+   "index": 6314434,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 129
+  },
+  {
+   "index": 6314346,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 29
+  },
+  {
+   "index": 6315050,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 24
+  },
+  {
+   "index": 6314065,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 43
+  },
+  {
+   "index": 6314191,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 117
+  },
+  {
+   "index": 6314539,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 29
+  },
+  {
+   "index": 6314270,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 54
+  },
+  {
+   "index": 6314416,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 3
+  },
+  {
+   "index": 6314949,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314200,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 47
+  },
+  {
+   "index": 6314347,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 32
+  },
+  {
+   "index": 6315132,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 9
+  },
+  {
+   "index": 6314606,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 111
+  },
+  {
+   "index": 6314521,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 94
+  },
+  {
+   "index": 6314342,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 81
+  },
+  {
+   "index": 6314994,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 24
+  },
+  {
+   "index": 6314703,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6315341,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 59
+  },
+  {
+   "index": 6314938,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314411,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314909,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6314651,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 22
+  },
+  {
+   "index": 6314539,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 12
+  },
+  {
+   "index": 6314718,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 42
+  },
+  {
+   "index": 6314117,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 72
+  },
+  {
+   "index": 6314660,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314924,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 90
+  },
+  {
+   "index": 6315200,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 26
+  },
+  {
+   "index": 6314925,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 36
+  },
+  {
+   "index": 6314293,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6314007,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 12
+  },
+  {
+   "index": 6314814,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314551,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 81
+  },
+  {
+   "index": 6314302,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 84
+  },
+  {
+   "index": 6315198,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 69
+  },
+  {
+   "index": 6315266,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 21
+  },
+  {
+   "index": 6315102,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 24
+  },
+  {
+   "index": 6314590,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 104
+  },
+  {
+   "index": 6314452,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 22
+  },
+  {
+   "index": 6315195,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 44
+  },
+  {
+   "index": 6314098,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 59
+  },
+  {
+   "index": 6315115,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6315015,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6314663,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 9
+  },
+  {
+   "index": 6314920,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6314482,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 26
+  },
+  {
+   "index": 6314203,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 99
+  },
+  {
+   "index": 6314209,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 121
+  },
+  {
+   "index": 6314673,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 105
+  },
+  {
+   "index": 6314388,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6315023,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 21
+  },
+  {
+   "index": 6315258,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314813,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314315,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 17
+  },
+  {
+   "index": 6315033,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 180
+  },
+  {
+   "index": 6314254,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 154
+  },
+  {
+   "index": 6314629,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 83
+  },
+  {
+   "index": 6314609,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 33
+  },
+  {
+   "index": 6314014,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 124
+  },
+  {
+   "index": 6314479,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 116
+  },
+  {
+   "index": 6315054,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 99
+  },
+  {
+   "index": 6315282,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 12
+  },
+  {
+   "index": 6314702,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 53
+  },
+  {
+   "index": 6314346,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 31
+  },
+  {
+   "index": 6315336,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 25
+  },
+  {
+   "index": 6314932,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 56
+  },
+  {
+   "index": 6314794,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 150
+  },
+  {
+   "index": 6314120,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 100
+  },
+  {
+   "index": 6315020,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 204
+  },
+  {
+   "index": 6314558,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 51
+  },
+  {
+   "index": 6315111,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 12
+  },
+  {
+   "index": 6314820,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 27
+  },
+  {
+   "index": 6314249,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 28
+  },
+  {
+   "index": 6314154,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 83
+  },
+  {
+   "index": 6314192,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 27
+  },
+  {
+   "index": 6314567,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 43
+  },
+  {
+   "index": 6314968,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 76
+  },
+  {
+   "index": 6314672,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 135
+  },
+  {
+   "index": 6314859,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315108,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 75
+  },
+  {
+   "index": 6314567,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 9
+  },
+  {
+   "index": 6314962,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6314601,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 94
+  },
+  {
+   "index": 6314931,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 37
+  },
+  {
+   "index": 6314707,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6314795,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 137
+  },
+  {
+   "index": 6314239,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 59
+  },
+  {
+   "index": 6314789,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 55
+  },
+  {
+   "index": 6314285,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 17
+  },
+  {
+   "index": 6314105,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 92
+  },
+  {
+   "index": 6314129,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 50
+  },
+  {
+   "index": 6314644,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 71
+  },
+  {
+   "index": 6314672,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 133
+  },
+  {
+   "index": 6314189,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 47
+  },
+  {
+   "index": 6315270,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314772,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 25
+  },
+  {
+   "index": 6314565,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 72
+  },
+  {
+   "index": 6314109,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 25
+  },
+  {
+   "index": 6314071,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 52
+  },
+  {
+   "index": 6315331,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 22
+  },
+  {
+   "index": 6314011,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314557,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 83
+  },
+  {
+   "index": 6314772,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314298,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 27
+  },
+  {
+   "index": 6314325,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 28
+  },
+  {
+   "index": 6314729,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 19
+  },
+  {
+   "index": 6315135,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 18
+  },
+  {
+   "index": 6314874,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 16
+  },
+  {
+   "index": 6315294,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 136
+  },
+  {
+   "index": 6314610,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314798,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 123
+  },
+  {
+   "index": 6315160,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 47
+  },
+  {
+   "index": 6314028,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314780,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314548,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 26
+  },
+  {
+   "index": 6314101,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 91
+  },
+  {
+   "index": 6314759,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 186
+  },
+  {
+   "index": 6314080,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314798,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 77
+  },
+  {
+   "index": 6315225,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 37
+  },
+  {
+   "index": 6314350,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 56
+  },
+  {
+   "index": 6314980,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 13
+  },
+  {
+   "index": 6315146,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 143
+  },
+  {
+   "index": 6314931,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 37
+  },
+  {
+   "index": 6314618,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6314627,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 82
+  },
+  {
+   "index": 6314326,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6315213,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 17
+  },
+  {
+   "index": 6314696,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 116
+  },
+  {
+   "index": 6315068,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 31
+  },
+  {
+   "index": 6315323,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6315115,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6314003,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 49
+  },
+  {
+   "index": 6314900,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 37
+  },
+  {
+   "index": 6314824,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 62
+  },
+  {
+   "index": 6314182,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 181
+  },
+  {
+   "index": 6315100,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 131
+  },
+  {
+   "index": 6314378,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 66
+  },
+  {
+   "index": 6314245,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 240
+  },
+  {
+   "index": 6314613,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6314271,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 57
+  },
+  {
+   "index": 6314156,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 86
+  },
+  {
+   "index": 6314617,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 115
+  },
+  {
+   "index": 6314504,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 59
+  },
+  {
+   "index": 6314803,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 82
+  },
+  {
+   "index": 6314767,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 160
+  },
+  {
+   "index": 6314981,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 28
+  },
+  {
+   "index": 6315002,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 63
+  },
+  {
+   "index": 6315074,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 148
+  },
+  {
+   "index": 6314207,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 84
+  },
+  {
+   "index": 6314222,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 62
+  },
+  {
+   "index": 6314912,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 143
+  },
+  {
+   "index": 6314191,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 117
+  },
+  {
+   "index": 6314352,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6315064,
+   "obstacles": 28,
+   "ending": "lost",
+   "actions": 156
+  },
+  {
+   "index": 6314030,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 139
+  },
+  {
+   "index": 6314716,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 125
+  },
+  {
+   "index": 6315025,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314681,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 22
+  },
+  {
+   "index": 6314198,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 84
+  },
+  {
+   "index": 6315120,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 28
+  },
+  {
+   "index": 6315323,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 39
+  },
+  {
+   "index": 6314581,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314159,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6314161,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 65
+  },
+  {
+   "index": 6314559,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314166,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 51
+  },
+  {
+   "index": 6314074,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 102
+  },
+  {
+   "index": 6314138,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 128
+  },
+  {
+   "index": 6315285,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 90
+  },
+  {
+   "index": 6314515,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 33
+  },
+  {
+   "index": 6314873,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 41
+  },
+  {
+   "index": 6314091,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 48
+  },
+  {
+   "index": 6315286,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 98
+  },
+  {
+   "index": 6314269,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314957,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 90
+  },
+  {
+   "index": 6314513,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 52
+  },
+  {
+   "index": 6315064,
+   "obstacles": 48,
+   "ending": "lost",
+   "actions": 156
+  },
+  {
+   "index": 6314117,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6314935,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 39
+  },
+  {
+   "index": 6314573,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314028,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314423,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314827,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 107
+  },
+  {
+   "index": 6314315,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6315232,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 59
+  },
+  {
+   "index": 6314413,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 144
+  },
+  {
+   "index": 6315166,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314454,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314640,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 48
+  },
+  {
+   "index": 6314687,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315174,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 74
+  },
+  {
+   "index": 6314276,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 67
+  },
+  {
+   "index": 6314023,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 176
+  },
+  {
+   "index": 6315120,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6314810,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 53
+  },
+  {
+   "index": 6315354,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 58
+  },
+  {
+   "index": 6315125,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6314476,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6315260,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 29
+  },
+  {
+   "index": 6314854,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 23
+  },
+  {
+   "index": 6314158,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 93
+  },
+  {
+   "index": 6314970,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 127
+  },
+  {
+   "index": 6314638,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6314784,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 34
+  },
+  {
+   "index": 6314405,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 158
+  },
+  {
+   "index": 6315025,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315191,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 57
+  },
+  {
+   "index": 6314171,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314908,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 73
+  },
+  {
+   "index": 6314103,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6314168,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 14
+  },
+  {
+   "index": 6314129,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 52
+  },
+  {
+   "index": 6314978,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 73
+  },
+  {
+   "index": 6315187,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 21
+  },
+  {
+   "index": 6314677,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 151
+  },
+  {
+   "index": 6315214,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 30
+  },
+  {
+   "index": 6314727,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 44
+  },
+  {
+   "index": 6314088,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6315133,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 85
+  },
+  {
+   "index": 6314604,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314350,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 56
+  },
+  {
+   "index": 6314551,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 81
+  },
+  {
+   "index": 6314053,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 129
+  },
+  {
+   "index": 6314241,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 41
+  },
+  {
+   "index": 6314200,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 47
+  },
+  {
+   "index": 6314427,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314415,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 24
+  },
+  {
+   "index": 6314304,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 18
+  },
+  {
+   "index": 6315208,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 83
+  },
+  {
+   "index": 6314777,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 90
+  },
+  {
+   "index": 6314050,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 98
+  },
+  {
+   "index": 6314507,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 61
+  },
+  {
+   "index": 6314934,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 53
+  },
+  {
+   "index": 6315172,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6315296,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 10
+  },
+  {
+   "index": 6315077,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 72
+  },
+  {
+   "index": 6315088,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 61
+  },
+  {
+   "index": 6314112,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 13
+  },
+  {
+   "index": 6314688,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6315093,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6314868,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314380,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6314683,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 18
+  },
+  {
+   "index": 6314325,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 31
+  },
+  {
+   "index": 6314620,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 44
+  },
+  {
+   "index": 6314463,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 80
+  },
+  {
+   "index": 6315329,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 32
+  },
+  {
+   "index": 6314860,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6314238,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314314,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6315032,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 34
+  },
+  {
+   "index": 6314414,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314600,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 1
+  },
+  {
+   "index": 6314068,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 37
+  },
+  {
+   "index": 6314454,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6315146,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 78
+  },
+  {
+   "index": 6314590,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 106
+  },
+  {
+   "index": 6314770,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 46
+  },
+  {
+   "index": 6314268,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6315021,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 30
+  },
+  {
+   "index": 6314207,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6315302,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6315006,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314533,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 138
+  },
+  {
+   "index": 6314714,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 48
+  },
+  {
+   "index": 6314113,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 89
+  },
+  {
+   "index": 6315090,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 58
+  },
+  {
+   "index": 6314266,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 147
+  },
+  {
+   "index": 6315307,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 46
+  },
+  {
+   "index": 6315002,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 34
+  },
+  {
+   "index": 6314433,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 83
+  },
+  {
+   "index": 6314477,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 31
+  },
+  {
+   "index": 6315262,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 22
+  },
+  {
+   "index": 6314690,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 15
+  },
+  {
+   "index": 6314628,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 162
+  },
+  {
+   "index": 6315242,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314703,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314069,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 59
+  },
+  {
+   "index": 6315072,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 6
+  },
+  {
+   "index": 6315259,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 56
+  },
+  {
+   "index": 6314219,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 40
+  },
+  {
+   "index": 6314380,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6314508,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6314213,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6314067,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 68
+  },
+  {
+   "index": 6314502,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 41
+  },
+  {
+   "index": 6314694,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 28
+  },
+  {
+   "index": 6314213,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6314273,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 52
+  },
+  {
+   "index": 6314234,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 32
+  },
+  {
+   "index": 6315191,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 52
+  },
+  {
+   "index": 6314107,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6315039,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 9
+  },
+  {
+   "index": 6314593,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 93
+  },
+  {
+   "index": 6314500,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6315106,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 8
+  },
+  {
+   "index": 6315054,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 97
+  },
+  {
+   "index": 6314148,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 13
+  },
+  {
+   "index": 6315127,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314025,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 63
+  },
+  {
+   "index": 6315122,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 34
+  },
+  {
+   "index": 6314859,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314449,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 59
+  },
+  {
+   "index": 6314095,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 42
+  },
+  {
+   "index": 6314401,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6315251,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 89
+  },
+  {
+   "index": 6314194,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 81
+  },
+  {
+   "index": 6314853,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 10
+  },
+  {
+   "index": 6314893,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 41
+  },
+  {
+   "index": 6315019,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 47
+  },
+  {
+   "index": 6314119,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 200
+  },
+  {
+   "index": 6314613,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 21
+  },
+  {
+   "index": 6315132,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 9
+  },
+  {
+   "index": 6314475,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 126
+  },
+  {
+   "index": 6315123,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 90
+  },
+  {
+   "index": 6314392,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 25
+  },
+  {
+   "index": 6314345,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 172
+  },
+  {
+   "index": 6314655,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 240
+  },
+  {
+   "index": 6315137,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 89
+  },
+  {
+   "index": 6314494,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 123
+  },
+  {
+   "index": 6314532,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 131
+  },
+  {
+   "index": 6314282,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 108
+  },
+  {
+   "index": 6314895,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314653,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 67
+  },
+  {
+   "index": 6314448,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 59
+  },
+  {
+   "index": 6314327,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 12
+  },
+  {
+   "index": 6314706,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314013,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 52
+  },
+  {
+   "index": 6314222,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 23
+  },
+  {
+   "index": 6315150,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 127
+  },
+  {
+   "index": 6315347,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6315104,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314678,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 135
+  },
+  {
+   "index": 6314384,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 107
+  },
+  {
+   "index": 6314247,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315308,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 76
+  },
+  {
+   "index": 6314312,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 72
+  },
+  {
+   "index": 6314319,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 32
+  },
+  {
+   "index": 6314147,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 110
+  },
+  {
+   "index": 6314813,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314922,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6314364,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6315215,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 12
+  },
+  {
+   "index": 6314462,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 22
+  },
+  {
+   "index": 6315281,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 156
+  },
+  {
+   "index": 6315290,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 148
+  },
+  {
+   "index": 6314854,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 21
+  },
+  {
+   "index": 6315097,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 36
+  },
+  {
+   "index": 6314310,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 35
+  },
+  {
+   "index": 6314508,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 28
+  },
+  {
+   "index": 6315230,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 8
+  },
+  {
+   "index": 6314059,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 71
+  },
+  {
+   "index": 6314954,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 99
+  },
+  {
+   "index": 6314526,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 57
+  },
+  {
+   "index": 6315312,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 42
+  },
+  {
+   "index": 6314264,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 165
+  },
+  {
+   "index": 6314903,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 23
+  },
+  {
+   "index": 6314865,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 107
+  },
+  {
+   "index": 6315112,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 84
+  },
+  {
+   "index": 6314710,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 110
+  },
+  {
+   "index": 6314884,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314057,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 123
+  },
+  {
+   "index": 6314792,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 67
+  },
+  {
+   "index": 6314882,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314415,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 68
+  },
+  {
+   "index": 6314419,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 46
+  },
+  {
+   "index": 6315274,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 42
+  },
+  {
+   "index": 6314632,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 219
+  },
+  {
+   "index": 6314369,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 32
+  },
+  {
+   "index": 6314857,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 102
+  },
+  {
+   "index": 6314588,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 158
+  },
+  {
+   "index": 6315350,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 3
+  },
+  {
+   "index": 6314424,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 52
+  },
+  {
+   "index": 6314010,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6314683,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 9
+  },
+  {
+   "index": 6314074,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 101
+  },
+  {
+   "index": 6315082,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314823,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314331,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 18
+  },
+  {
+   "index": 6314904,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 18
+  },
+  {
+   "index": 6315188,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 49
+  },
+  {
+   "index": 6315036,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 22
+  },
+  {
+   "index": 6314705,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 70
+  },
+  {
+   "index": 6314577,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 113
+  },
+  {
+   "index": 6314110,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 28
+  },
+  {
+   "index": 6315254,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 72
+  },
+  {
+   "index": 6314329,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 98
+  },
+  {
+   "index": 6314491,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 31
+  },
+  {
+   "index": 6314993,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 8
+  },
+  {
+   "index": 6314001,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 145
+  },
+  {
+   "index": 6314790,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 39
+  },
+  {
+   "index": 6314658,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 98
+  },
+  {
+   "index": 6314429,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6314635,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 82
+  },
+  {
+   "index": 6315073,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 218
+  },
+  {
+   "index": 6315136,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 36
+  },
+  {
+   "index": 6314481,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 42
+  },
+  {
+   "index": 6314776,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 34
+  },
+  {
+   "index": 6314221,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 55
+  },
+  {
+   "index": 6314680,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 153
+  },
+  {
+   "index": 6314661,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 27
+  },
+  {
+   "index": 6314084,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 12
+  },
+  {
+   "index": 6315337,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 57
+  },
+  {
+   "index": 6314889,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 117
+  },
+  {
+   "index": 6315081,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 49
+  },
+  {
+   "index": 6314822,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 103
+  },
+  {
+   "index": 6314354,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 92
+  },
+  {
+   "index": 6314670,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 34
+  },
+  {
+   "index": 6315104,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 5
+  },
+  {
+   "index": 6314301,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 27
+  },
+  {
+   "index": 6314988,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 79
+  },
+  {
+   "index": 6314748,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 22
+  },
+  {
+   "index": 6315312,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 39
+  },
+  {
+   "index": 6314468,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 55
+  },
+  {
+   "index": 6314783,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 88
+  },
+  {
+   "index": 6315337,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 58
+  },
+  {
+   "index": 6314087,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314243,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 91
+  },
+  {
+   "index": 6314292,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 11
+  },
+  {
+   "index": 6315269,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 96
+  },
+  {
+   "index": 6314085,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 28
+  },
+  {
+   "index": 6314337,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 10
+  },
+  {
+   "index": 6314902,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 220
+  },
+  {
+   "index": 6314637,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 24
+  },
+  {
+   "index": 6314272,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 75
+  },
+  {
+   "index": 6314667,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 140
+  },
+  {
+   "index": 6314692,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 117
+  },
+  {
+   "index": 6315000,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 108
+  },
+  {
+   "index": 6314894,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 61
+  },
+  {
+   "index": 6314097,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 13
+  },
+  {
+   "index": 6314972,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 85
+  },
+  {
+   "index": 6314700,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 90
+  },
+  {
+   "index": 6314998,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 93
+  },
+  {
+   "index": 6314313,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 105
+  },
+  {
+   "index": 6315276,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 78
+  },
+  {
+   "index": 6314569,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 242
+  },
+  {
+   "index": 6314419,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 43
+  },
+  {
+   "index": 6314977,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 124
+  },
+  {
+   "index": 6315324,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 95
+  },
+  {
+   "index": 6315006,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 17
+  },
+  {
+   "index": 6314702,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 53
+  },
+  {
+   "index": 6314230,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 102
+  },
+  {
+   "index": 6314362,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6315037,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 62
+  },
+  {
+   "index": 6314215,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314522,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 74
+  },
+  {
+   "index": 6315284,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 28
+  },
+  {
+   "index": 6315057,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6315209,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6315303,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314769,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 154
+  },
+  {
+   "index": 6314565,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 71
+  },
+  {
+   "index": 6314540,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 30
+  },
+  {
+   "index": 6314393,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 35
+  },
+  {
+   "index": 6314262,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 91
+  },
+  {
+   "index": 6314761,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 241
+  },
+  {
+   "index": 6314591,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 58
+  },
+  {
+   "index": 6315271,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 2
+  },
+  {
+   "index": 6314754,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 166
+  },
+  {
+   "index": 6314971,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 49
+  },
+  {
+   "index": 6314128,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 34
+  },
+  {
+   "index": 6314125,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 240
+  },
+  {
+   "index": 6315087,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6315161,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 14
+  },
+  {
+   "index": 6314309,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 70
+  },
+  {
+   "index": 6314195,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 40
+  },
+  {
+   "index": 6314818,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 152
+  },
+  {
+   "index": 6314676,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 130
+  },
+  {
+   "index": 6315356,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 107
+  },
+  {
+   "index": 6314141,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 112
+  },
+  {
+   "index": 6314253,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 14
+  },
+  {
+   "index": 6315096,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 28
+  },
+  {
+   "index": 6314692,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 116
+  },
+  {
+   "index": 6314502,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 30
+  },
+  {
+   "index": 6314959,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 147
+  },
+  {
+   "index": 6314049,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6315326,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 72
+  },
+  {
+   "index": 6314269,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 64
+  },
+  {
+   "index": 6314885,
+   "obstacles": 28,
+   "ending": "timeout",
+   "actions": 203
+  },
+  {
+   "index": 6314271,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 45
+  },
+  {
+   "index": 6314847,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 2
+  },
+  {
+   "index": 6314453,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 141
+  },
+  {
+   "index": 6314996,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 7
+  },
+  {
+   "index": 6314814,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 20
+  },
+  {
+   "index": 6314287,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 16
+  },
+  {
+   "index": 6314963,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 47
+  },
+  {
+   "index": 6314757,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 45
+  },
+  {
+   "index": 6314619,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 75
+  },
+  {
+   "index": 6315052,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 25
+  },
+  {
+   "index": 6314487,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 72
+  },
+  {
+   "index": 6314920,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 13
+  },
+  {
+   "index": 6314364,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 29
+  },
+  {
+   "index": 6314851,
+   "obstacles": 48,
+   "ending": "success",
+   "actions": 113
+  },
+  {
+   "index": 6314984,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 5
+  },
+  {
+   "index": 6314256,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 4
+  },
+  {
+   "index": 6314464,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 15
+  },
+  {
+   "index": 6315232,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 57
+  },
+  {
+   "index": 6315261,
+   "obstacles": 48,
+   "ending": "collision",
+   "actions": 95
+  },
+  {
+   "index": 6314773,
+   "obstacles": 28,
+   "ending": "success",
+   "actions": 79
+  },
+  {
+   "index": 6315243,
+   "obstacles": 48,
+   "ending": "timeout",
+   "actions": 124
+  },
+  {
+   "index": 6315076,
+   "obstacles": 28,
+   "ending": "collision",
+   "actions": 5
+  }
+ ]
+}

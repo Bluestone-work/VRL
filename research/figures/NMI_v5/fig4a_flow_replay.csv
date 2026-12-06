@@ -1,0 +1,4 @@
+flow_mode,inlet_mm_s,n,success,safe_success,T_last_s,wall_contact,min_pair_mm
+weak,0.025,2,False,False,300.0,0.0,2.4635954237962165
+strong,0.1,2,True,True,195.59999999999317,0.0,2.467793142761621
+pulsatile,0.05,2,True,True,284.4999999999962,0.0,2.4498774485334183
