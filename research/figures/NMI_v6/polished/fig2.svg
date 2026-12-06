@@ -1,0 +1,508 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180mm" height="127.000000mm" viewBox="0 0 510.236220 360" font-family="Liberation Sans, Arial, sans-serif"><title>Perception, action selection and training of the local controller</title><rect width="510.23622047244095" height="360" fill="white"/><text x="8" y="15" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">a</text><text x="21" y="14.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">From two image planes to a bounded 3D action</text><text x="12" y="35" fill="#192e39" font-size="6.8" font-weight="bold" text-anchor="start">Observe</text><text x="144" y="35" fill="#192e39" font-size="6.8" font-weight="bold" text-anchor="start">Encode</text><text x="277" y="35" fill="#192e39" font-size="6.8" font-weight="bold" text-anchor="start">Predict and score</text><text x="405" y="35" fill="#192e39" font-size="6.8" font-weight="bold" text-anchor="start">Act</text><line x1="92" y1="61" x2="132" y2="61" stroke="#465c66" stroke-width="1" stroke-linecap="round"/><path d="M132,61 L129.33901523166216,62.38533752662445 129.33901523166216,59.61466247337555 Z" fill="#465c66" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="220" y1="61" x2="265" y2="61" stroke="#465c66" stroke-width="1" stroke-linecap="round"/><path d="M265,61 L262.33901523166213,62.38533752662445 262.33901523166213,59.61466247337555 Z" fill="#465c66" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="359" y1="61" x2="394" y2="61" stroke="#465c66" stroke-width="1" stroke-linecap="round"/><path d="M394,61 L391.33901523166213,62.38533752662445 391.33901523166213,59.61466247337555 Z" fill="#465c66" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M15,47 l35,0 0,22 -35,0 Z" fill="#f6fafb" stroke="#226792" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,50 l35,0 0,22 -35,0 Z" fill="#f6fafb" stroke="#226792" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/><path d="M21,53 l35,0 0,22 -35,0 Z" fill="#f6fafb" stroke="#226792" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/><path d="M23,69 Q36,68 41,62 L53,57 M41,62 L55,66" fill="none" stroke="#226792" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M152,47 l12,-4 0,29 -12,4 Z" fill="#d6e7ef" stroke="#226792" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M161,49 l12,-4 0,29 -12,4 Z" fill="#aacddc" stroke="#226792" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M170,51 l12,-4 0,29 -12,4 Z" fill="#226792" stroke="#226792" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="51" r="2" fill="#117a73" stroke="none" stroke-width="0.6"/><circle cx="196" cy="65" r="2" fill="#117a73" stroke="none" stroke-width="0.6"/><circle cx="205" cy="54" r="2" fill="#117a73" stroke="none" stroke-width="0.6"/><circle cx="199" cy="58" r="2" fill="#117a73" stroke="none" stroke-width="0.6"/><circle cx="189" cy="65" r="2" fill="#117a73" stroke="none" stroke-width="0.6"/><line x1="288" y1="61" x2="305.26769894975274" y2="44.39005259016059" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M305.26769894975274,44.39005259016059 L304.31030928134965,47.23318554921034 302.38954629285206,45.23636062130263 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="311.7101078058191" y2="48.115646255246176" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M311.7101078058191,48.115646255246176 L310.0334909589327,50.603407487506345 308.71058150973033,48.16895665828286 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="316.30575714968154" y2="52.8447909388086" stroke="#117a73" stroke-width="1.5" stroke-linecap="round"/><path d="M316.30575714968154,52.8447909388086 L314.1323125058247,54.91267352253767 313.36525123098016,52.25029540301189 Z" fill="#117a73" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="318.69669588259177" y2="58.20913770711527" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M318.69669588259177,58.20913770711527 L316.17207507311434,59.82972086399227 315.92120733325777,57.07042645639546 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="318.69669588259177" y2="63.79086229288473" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M318.69669588259177,63.79086229288473 L315.92120733325777,64.92957354360453 316.17207507311434,62.17027913600773 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="316.30575714968154" y2="69.1552090611914" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M316.30575714968154,69.1552090611914 L313.36525123098016,69.74970459698811 314.1323125058247,67.08732647746233 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="311.7101078058191" y2="73.88435374475382" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M311.7101078058191,73.88435374475382 L308.71058150973033,73.83104334171713 310.0334909589327,71.39659251249365 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="61" x2="305.26769894975274" y2="77.6099474098394" stroke="#b4c8c8" stroke-width="0.55" stroke-linecap="round"/><path d="M305.26769894975274,77.6099474098394 L302.38954629285206,76.76363937869738 304.31030928134965,74.76681445078965 Z" fill="#b4c8c8" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="418" y1="65" x2="439" y2="65" stroke="#465c66" stroke-width="0.6" stroke-linecap="round"/><path d="M439,65 L436.33901523166213,66.38533752662445 436.33901523166213,63.61466247337555 Z" fill="#465c66" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="418" y1="65" x2="410" y2="53" stroke="#465c66" stroke-width="0.6" stroke-linecap="round"/><path d="M410,53 L412.6287192699345,54.445626161867274 410.3233782763642,55.98252015758079 Z" fill="#465c66" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="418" y1="65" x2="412" y2="76" stroke="#465c66" stroke-width="0.6" stroke-linecap="round"/><path d="M412,76 L412.0580365444114,73.00056142594772 414.4903999076429,74.32730507861946 Z" fill="#465c66" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><line x1="418" y1="65" x2="438" y2="48" stroke="#b8502b" stroke-width="1.5" stroke-linecap="round"/><path d="M438,48 L436.8697027414617,50.77892571101512 435.07527942062694,48.667839451209495 Z" fill="#b8502b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><text x="12" y="89" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Biplane masks and rays</text><text x="12" y="98" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Drift, target and debris tracks</text><text x="144" y="89" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Multi-scale visual CNN</text><text x="144" y="98" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Ego-relational PointNet</text><text x="277" y="89" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Frozen dynamics ensemble</text><text x="277" y="98" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">8 continuous proposals</text><text x="405" y="89" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Selected displacement</text><text x="405" y="98" fill="#465c66" font-size="6" font-weight="normal" text-anchor="start">Bound of 1.10 mm</text><line x1="12" y1="111" x2="498" y2="111" stroke="#cad5d8" stroke-width="0.55" stroke-linecap="round" stroke-dasharray="2 2"/><text x="12" y="123" fill="#192e39" font-size="6.3" font-weight="bold" text-anchor="start">Training only</text><text x="78" y="123" fill="#192e39" font-size="6" font-weight="normal" text-anchor="start">Behaviour cloning and DAgger initialization, then anchored PPO with a separate value network.</text><line x1="8" y1="137" x2="502" y2="137" stroke="#cad5d8" stroke-width="0.55" stroke-linecap="round"/><text x="8" y="153" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">b</text><text x="21" y="152.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">Validation across training seeds</text><text x="258" y="153" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">c</text><text x="271" y="152.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">Representation and training stage</text><g transform="translate(7 171)"><defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="plot66figure_1">
+  <g id="plot66patch_1">
+   <path d="M 0 106  L 237 106  L 237 0  L 0 0  L 0 106  z " style="fill: none"/>
+  </g>
+  <g id="plot66axes_1">
+   <g id="plot66patch_2">
+    <path d="M 29 81  L 232 81  L 232 3  L 29 3  L 29 81  z " style="fill: none"/>
+   </g>
+   <g id="plot66matplotlib.axis_1">
+    <g id="plot66xtick_1">
+     <g id="plot66line2d_1">
+      <defs>
+       <path id="plot66m22a76a24cc" d="M 0 0  L 0 2  " style="stroke: #465c66; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="31.585987" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_1">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="31.585987" y="88.985781" transform="rotate(-0 31.585987 88.985781)">0</text>
+     </g>
+    </g>
+    <g id="plot66xtick_2">
+     <g id="plot66line2d_2">
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="63.910828" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_2">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="63.910828" y="88.985781" transform="rotate(-0 63.910828 88.985781)">50</text>
+     </g>
+    </g>
+    <g id="plot66xtick_3">
+     <g id="plot66line2d_3">
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="96.235669" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_3">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="96.235669" y="88.985781" transform="rotate(-0 96.235669 88.985781)">100</text>
+     </g>
+    </g>
+    <g id="plot66xtick_4">
+     <g id="plot66line2d_4">
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="128.56051" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_4">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="128.56051" y="88.985781" transform="rotate(-0 128.56051 88.985781)">150</text>
+     </g>
+    </g>
+    <g id="plot66xtick_5">
+     <g id="plot66line2d_5">
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="160.88535" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_5">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="160.88535" y="88.985781" transform="rotate(-0 160.88535 88.985781)">200</text>
+     </g>
+    </g>
+    <g id="plot66xtick_6">
+     <g id="plot66line2d_6">
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="193.210191" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_6">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="193.210191" y="88.985781" transform="rotate(-0 193.210191 88.985781)">250</text>
+     </g>
+    </g>
+    <g id="plot66xtick_7">
+     <g id="plot66line2d_7">
+      <g>
+       <use xlink:href="#plot66m22a76a24cc" x="225.535032" y="81" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_7">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="225.535032" y="88.985781" transform="rotate(-0 225.535032 88.985781)">300</text>
+     </g>
+    </g>
+    <g id="plot66text_8">
+     <text style="font-size: 6px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192e39" x="130.5" y="98.475156" transform="rotate(-0 130.5 98.475156)">Training decisions (thousands)</text>
+    </g>
+   </g>
+   <g id="plot66matplotlib.axis_2">
+    <g id="plot66ytick_1">
+     <g id="plot66line2d_8">
+      <path d="M 29 70.6  L 232 70.6  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #dfe6e8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot66line2d_9">
+      <defs>
+       <path id="plot66m3626c3f027" d="M 0 0  L -2 0  " style="stroke: #465c66; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#plot66m3626c3f027" x="29" y="70.6" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_9">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="25" y="72.592891" transform="rotate(-0 25 72.592891)">50</text>
+     </g>
+    </g>
+    <g id="plot66ytick_2">
+     <g id="plot66line2d_10">
+      <path d="M 29 49.8  L 232 49.8  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #dfe6e8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot66line2d_11">
+      <g>
+       <use xlink:href="#plot66m3626c3f027" x="29" y="49.8" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_10">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="25" y="51.792891" transform="rotate(-0 25 51.792891)">54</text>
+     </g>
+    </g>
+    <g id="plot66ytick_3">
+     <g id="plot66line2d_12">
+      <path d="M 29 29  L 232 29  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #dfe6e8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot66line2d_13">
+      <g>
+       <use xlink:href="#plot66m3626c3f027" x="29" y="29" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_11">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="25" y="30.992891" transform="rotate(-0 25 30.992891)">58</text>
+     </g>
+    </g>
+    <g id="plot66ytick_4">
+     <g id="plot66line2d_14">
+      <path d="M 29 8.2  L 232 8.2  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #dfe6e8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot66line2d_15">
+      <g>
+       <use xlink:href="#plot66m3626c3f027" x="29" y="8.2" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot66text_12">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="25" y="10.192891" transform="rotate(-0 25 10.192891)">62</text>
+     </g>
+    </g>
+    <g id="plot66text_13">
+     <text style="font-size: 6px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192e39" x="13.637969" y="42" transform="rotate(-90 13.637969 42)">Safe success (%)</text>
+    </g>
+   </g>
+   <g id="plot66line2d_16">
+    <path d="M 31.585987 48.916  L 49.3 43.508  L 65.46242 40.804  L 78.909554 46.212  L 94.878025 62.488  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke-dasharray: 3.145,1.36; stroke-dashoffset: 0; stroke: #117a73; stroke-width: 0.85"/>
+    <defs>
+     <path id="plot66m6d8e99e97b" d="M 0 0.875  C 0.232053 0.875 0.454632 0.782804 0.618718 0.618718  C 0.782804 0.454632 0.875 0.232053 0.875 0  C 0.875 -0.232053 0.782804 -0.454632 0.618718 -0.618718  C 0.454632 -0.782804 0.232053 -0.875 0 -0.875  C -0.232053 -0.875 -0.454632 -0.782804 -0.618718 -0.618718  C -0.782804 -0.454632 -0.875 -0.232053 -0.875 0  C -0.875 0.232053 -0.782804 0.454632 -0.618718 0.618718  C -0.454632 0.782804 -0.232053 0.875 0 0.875  z " style="stroke: #117a73"/>
+    </defs>
+    <g clip-path="url(#plot66pf5988227d0)">
+     <use xlink:href="#plot66m6d8e99e97b" x="31.585987" y="48.916" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="49.3" y="43.508" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="65.46242" y="40.804" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="78.909554" y="46.212" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="94.878025" y="62.488" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot66line2d_17">
+    <path d="M 31.585987 48.916  L 48.653503 70.6  L 65.914968 40.804  L 78.392357 46.212  L 94.490127 51.62  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke-dasharray: 3.145,1.36; stroke-dashoffset: 0; stroke: #117a73; stroke-width: 0.85"/>
+    <g clip-path="url(#plot66pf5988227d0)">
+     <use xlink:href="#plot66m6d8e99e97b" x="31.585987" y="48.916" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="48.653503" y="70.6" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="65.914968" y="40.804" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="78.392357" y="46.212" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="94.490127" y="51.62" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot66line2d_18">
+    <path d="M 31.585987 48.916  L 49.3 59.784  L 63.846178 54.376  L 81.107643 13.712  L 95.136624 27.284  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke-dasharray: 3.145,1.36; stroke-dashoffset: 0; stroke: #117a73; stroke-width: 0.85"/>
+    <g clip-path="url(#plot66pf5988227d0)">
+     <use xlink:href="#plot66m6d8e99e97b" x="31.585987" y="48.916" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="49.3" y="59.784" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="63.846178" y="54.376" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="81.107643" y="13.712" style="fill: #117a73; stroke: #117a73"/>
+     <use xlink:href="#plot66m6d8e99e97b" x="95.136624" y="27.284" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot66line2d_19">
+    <path d="M 31.585987 59.784  L 65.850318 59.784  L 98.821656 48.916  L 129.207006 43.508  L 161.661146 46.212  L 195.020382 32.692  L 228.702866 38.1  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #226792; stroke-width: 0.85; stroke-linecap: square"/>
+    <defs>
+     <path id="plot66m3f951ec6ba" d="M 0 0.875  C 0.232053 0.875 0.454632 0.782804 0.618718 0.618718  C 0.782804 0.454632 0.875 0.232053 0.875 0  C 0.875 -0.232053 0.782804 -0.454632 0.618718 -0.618718  C 0.454632 -0.782804 0.232053 -0.875 0 -0.875  C -0.232053 -0.875 -0.454632 -0.782804 -0.618718 -0.618718  C -0.782804 -0.454632 -0.875 -0.232053 -0.875 0  C -0.875 0.232053 -0.782804 0.454632 -0.618718 0.618718  C -0.454632 0.782804 -0.232053 0.875 0 0.875  z " style="stroke: #226792"/>
+    </defs>
+    <g clip-path="url(#plot66pf5988227d0)">
+     <use xlink:href="#plot66m3f951ec6ba" x="31.585987" y="59.784" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="65.850318" y="59.784" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="98.821656" y="48.916" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="129.207006" y="43.508" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="161.661146" y="46.212" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="195.020382" y="32.692" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="228.702866" y="38.1" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot66line2d_20">
+    <path d="M 31.585987 59.784  L 66.755414 48.916  L 96.688217 40.804  L 131.599045 43.508  L 161.01465 51.62  L 194.891083 46.212  L 226.892675 59.784  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #226792; stroke-width: 0.85; stroke-linecap: square"/>
+    <g clip-path="url(#plot66pf5988227d0)">
+     <use xlink:href="#plot66m3f951ec6ba" x="31.585987" y="59.784" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="66.755414" y="48.916" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="96.688217" y="40.804" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="131.599045" y="43.508" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="161.01465" y="51.62" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="194.891083" y="46.212" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="226.892675" y="59.784" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot66line2d_21">
+    <path d="M 31.585987 59.784  L 66.108917 67.896  L 98.627707 62.488  L 130.43535 21.824  L 163.729936 38.1  L 195.47293 35.396  L 226.375478 43.508  " clip-path="url(#plot66pf5988227d0)" style="fill: none; stroke: #226792; stroke-width: 0.85; stroke-linecap: square"/>
+    <g clip-path="url(#plot66pf5988227d0)">
+     <use xlink:href="#plot66m3f951ec6ba" x="31.585987" y="59.784" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="66.108917" y="67.896" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="98.627707" y="62.488" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="130.43535" y="21.824" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="163.729936" y="38.1" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="195.47293" y="35.396" style="fill: #226792; stroke: #226792"/>
+     <use xlink:href="#plot66m3f951ec6ba" x="226.375478" y="43.508" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot66patch_3">
+    <path d="M 29 81  L 29 3  " style="fill: none; stroke: #465c66; stroke-width: 0.55; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="plot66patch_4">
+    <path d="M 29 81  L 232 81  " style="fill: none; stroke: #465c66; stroke-width: 0.55; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="plot66pf5988227d0">
+   <rect x="29" y="3" width="203" height="78"/>
+  </clipPath>
+ </defs>
+</g><line x1="40" y1="164.3" x2="50" y2="164.3" stroke="#226792" stroke-width="1.3" stroke-linecap="round"/><text x="53" y="166" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Standard</text><line x1="100" y1="164.3" x2="110" y2="164.3" stroke="#117a73" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="3 2"/><text x="113" y="166" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Axial-core</text><g transform="translate(254 161)"><defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="plot71figure_1">
+  <g id="plot71patch_1">
+   <path d="M 0 118  L 248 118  L 248 0  L 0 0  L 0 118  z " style="fill: none"/>
+  </g>
+  <g id="plot71axes_1">
+   <g id="plot71patch_2">
+    <path d="M 65 92  L 242 92  L 242 6  L 65 6  L 65 92  z " style="fill: none"/>
+   </g>
+   <g id="plot71matplotlib.axis_1">
+    <g id="plot71xtick_1">
+     <g id="plot71line2d_1">
+      <path d="M 65 92  L 65 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_2">
+      <defs>
+       <path id="plot71m3b4dc41148" d="M 0 0  L 0 2  " style="stroke: #465c66; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="65" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_1">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="65" y="99.985781" transform="rotate(-0 65 99.985781)">25</text>
+     </g>
+    </g>
+    <g id="plot71xtick_2">
+     <g id="plot71line2d_3">
+      <path d="M 87.692308 92  L 87.692308 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_4">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="87.692308" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_2">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="87.692308" y="99.985781" transform="rotate(-0 87.692308 99.985781)">30</text>
+     </g>
+    </g>
+    <g id="plot71xtick_3">
+     <g id="plot71line2d_5">
+      <path d="M 110.384615 92  L 110.384615 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_6">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="110.384615" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_3">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="110.384615" y="99.985781" transform="rotate(-0 110.384615 99.985781)">35</text>
+     </g>
+    </g>
+    <g id="plot71xtick_4">
+     <g id="plot71line2d_7">
+      <path d="M 133.076923 92  L 133.076923 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_8">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="133.076923" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_4">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="133.076923" y="99.985781" transform="rotate(-0 133.076923 99.985781)">40</text>
+     </g>
+    </g>
+    <g id="plot71xtick_5">
+     <g id="plot71line2d_9">
+      <path d="M 155.769231 92  L 155.769231 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_10">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="155.769231" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_5">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="155.769231" y="99.985781" transform="rotate(-0 155.769231 99.985781)">45</text>
+     </g>
+    </g>
+    <g id="plot71xtick_6">
+     <g id="plot71line2d_11">
+      <path d="M 178.461538 92  L 178.461538 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_12">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="178.461538" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_6">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="178.461538" y="99.985781" transform="rotate(-0 178.461538 99.985781)">50</text>
+     </g>
+    </g>
+    <g id="plot71xtick_7">
+     <g id="plot71line2d_13">
+      <path d="M 201.153846 92  L 201.153846 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_14">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="201.153846" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_7">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="201.153846" y="99.985781" transform="rotate(-0 201.153846 99.985781)">55</text>
+     </g>
+    </g>
+    <g id="plot71xtick_8">
+     <g id="plot71line2d_15">
+      <path d="M 223.846154 92  L 223.846154 6  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot71line2d_16">
+      <g>
+       <use xlink:href="#plot71m3b4dc41148" x="223.846154" y="92" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_8">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="223.846154" y="99.985781" transform="rotate(-0 223.846154 99.985781)">60</text>
+     </g>
+    </g>
+    <g id="plot71text_9">
+     <text style="font-size: 6px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192e39" x="153.5" y="109.475156" transform="rotate(-0 153.5 109.475156)">Safe success at 48 obstacles (%)</text>
+    </g>
+   </g>
+   <g id="plot71matplotlib.axis_2">
+    <g id="plot71ytick_1">
+     <g id="plot71line2d_17">
+      <defs>
+       <path id="plot71m2ce852721f" d="M 0 0  L -2 0  " style="stroke: #465c66; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#plot71m2ce852721f" x="65" y="14.944" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_10">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="61" y="16.936891" transform="rotate(-0 61 16.936891)">Scratch PPO</text>
+     </g>
+    </g>
+    <g id="plot71ytick_2">
+     <g id="plot71line2d_18">
+      <g>
+       <use xlink:href="#plot71m2ce852721f" x="65" y="28.704" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_11">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="61" y="30.696891" transform="rotate(-0 61 30.696891)">24-ray PPO</text>
+     </g>
+    </g>
+    <g id="plot71ytick_3">
+     <g id="plot71line2d_19">
+      <g>
+       <use xlink:href="#plot71m2ce852721f" x="65" y="42.464" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_12">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="61" y="44.456891" transform="rotate(-0 61 44.456891)">1-frame CNN</text>
+     </g>
+    </g>
+    <g id="plot71ytick_4">
+     <g id="plot71line2d_20">
+      <g>
+       <use xlink:href="#plot71m2ce852721f" x="65" y="56.224" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_13">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="61" y="58.216891" transform="rotate(-0 61 58.216891)">MS-CNN BC</text>
+     </g>
+    </g>
+    <g id="plot71ytick_5">
+     <g id="plot71line2d_21">
+      <g>
+       <use xlink:href="#plot71m2ce852721f" x="65" y="69.984" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_14">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="61" y="71.976891" transform="rotate(-0 61 71.976891)">MS-CNN DAgger</text>
+     </g>
+    </g>
+    <g id="plot71ytick_6">
+     <g id="plot71line2d_22">
+      <g>
+       <use xlink:href="#plot71m2ce852721f" x="65" y="83.744" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot71text_15">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="61" y="85.736891" transform="rotate(-0 61 85.736891)">MS-CNN PPO</text>
+     </g>
+    </g>
+   </g>
+   <g id="plot71PathCollection_1">
+    <defs>
+     <path id="plot71mc2fc17c901" d="M 0 1.224745  C 0.324806 1.224745 0.636353 1.095698 0.866025 0.866025  C 1.095698 0.636353 1.224745 0.324806 1.224745 0  C 1.224745 -0.324806 1.095698 -0.636353 0.866025 -0.866025  C 0.636353 -1.095698 0.324806 -1.224745 0 -1.224745  C -0.324806 -1.224745 -0.636353 -1.095698 -0.866025 -0.866025  C -1.095698 -0.636353 -1.224745 -0.324806 -1.224745 0  C -1.224745 0.324806 -1.095698 0.636353 -0.866025 0.866025  C -0.636353 1.095698 -0.324806 1.224745 0 1.224745  z " style="stroke: #465c66; stroke-width: 0.5"/>
+    </defs>
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc2fc17c901" x="143.606154" y="25.8144" style="fill: #ffffff; stroke: #465c66; stroke-width: 0.5"/>
+     <use xlink:href="#plot71mc2fc17c901" x="164.301538" y="25.8144" style="fill: #ffffff; stroke: #465c66; stroke-width: 0.5"/>
+     <use xlink:href="#plot71mc2fc17c901" x="150.686154" y="25.8144" style="fill: #ffffff; stroke: #465c66; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="plot71PathCollection_2">
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc2fc17c901" x="225.752308" y="80.8544" style="fill: #ffffff; stroke: #465c66; stroke-width: 0.5"/>
+     <use xlink:href="#plot71mc2fc17c901" x="219.216923" y="80.8544" style="fill: #ffffff; stroke: #465c66; stroke-width: 0.5"/>
+     <use xlink:href="#plot71mc2fc17c901" x="216.266923" y="80.8544" style="fill: #ffffff; stroke: #465c66; stroke-width: 0.5"/>
+    </g>
+   </g>
+   <g id="plot71line2d_23">
+    <path d="M 65 14.944  L 100.445385 14.944  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="plot71line2d_24">
+    <defs>
+     <path id="plot71mc98c1cd946" d="M 0 1.9  C 0.503886 1.9 0.987202 1.699804 1.343503 1.343503  C 1.699804 0.987202 1.9 0.503886 1.9 0  C 1.9 -0.503886 1.699804 -0.987202 1.343503 -1.343503  C 0.987202 -1.699804 0.503886 -1.9 0 -1.9  C -0.503886 -1.9 -0.987202 -1.699804 -1.343503 -1.343503  C -1.699804 -0.987202 -1.9 -0.503886 -1.9 0  C -1.9 0.503886 -1.699804 0.987202 -1.343503 1.343503  C -0.987202 1.699804 -0.503886 1.9 0 1.9  z " style="stroke: #226792"/>
+    </defs>
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc98c1cd946" x="100.445385" y="14.944" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot71line2d_25">
+    <path d="M 65 28.704  L 152.864615 28.704  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="plot71line2d_26">
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc98c1cd946" x="152.864615" y="28.704" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot71line2d_27">
+    <path d="M 65 42.464  L 157.766154 42.464  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="plot71line2d_28">
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc98c1cd946" x="157.766154" y="42.464" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot71line2d_29">
+    <path d="M 65 56.224  L 209.776923 56.224  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="plot71line2d_30">
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc98c1cd946" x="209.776923" y="56.224" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot71line2d_31">
+    <path d="M 65 69.984  L 212.136923 69.984  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="plot71line2d_32">
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71mc98c1cd946" x="212.136923" y="69.984" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot71line2d_33">
+    <path d="M 65 83.744  L 220.396923 83.744  " clip-path="url(#plot71pf98c57977d)" style="fill: none; stroke: #cad5d8; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="plot71line2d_34">
+    <defs>
+     <path id="plot71m5a822a94a6" d="M 0 1.9  C 0.503886 1.9 0.987202 1.699804 1.343503 1.343503  C 1.699804 0.987202 1.9 0.503886 1.9 0  C 1.9 -0.503886 1.699804 -0.987202 1.343503 -1.343503  C 0.987202 -1.699804 0.503886 -1.9 0 -1.9  C -0.503886 -1.9 -0.987202 -1.699804 -1.343503 -1.343503  C -1.699804 -0.987202 -1.9 -0.503886 -1.9 0  C -1.9 0.503886 -1.699804 0.987202 -1.343503 1.343503  C -0.987202 1.699804 -0.503886 1.9 0 1.9  z " style="stroke: #117a73"/>
+    </defs>
+    <g clip-path="url(#plot71pf98c57977d)">
+     <use xlink:href="#plot71m5a822a94a6" x="220.396923" y="83.744" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot71patch_3">
+    <path d="M 65 92  L 65 6  " style="fill: none; stroke: #465c66; stroke-width: 0.55; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="plot71patch_4">
+    <path d="M 65 92  L 242 92  " style="fill: none; stroke: #465c66; stroke-width: 0.55; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="plot71pf98c57977d">
+   <rect x="65" y="6" width="177" height="86"/>
+  </clipPath>
+ </defs>
+</g><line x1="8" y1="282" x2="502" y2="282" stroke="#cad5d8" stroke-width="0.55" stroke-linecap="round"/><text x="8" y="299" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">d</text><text x="21" y="298.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">Predictive uncertainty on held-out data</text><text x="23" y="314" fill="#192e39" font-size="6.1" font-weight="bold" text-anchor="start">Estimator</text><text x="192" y="314" fill="#192e39" font-size="6.1" font-weight="bold" text-anchor="start">RMSE (mm)</text><text x="302" y="314" fill="#192e39" font-size="6.1" font-weight="bold" text-anchor="start">Mean σ (mm)</text><text x="418" y="314" fill="#192e39" font-size="6.1" font-weight="bold" text-anchor="start">2σ coverage</text><text x="23" y="327" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">Online least squares</text><text x="192" y="327" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">0.200</text><text x="302" y="327" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">—</text><text x="418" y="327" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">38.0%</text><text x="23" y="339" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">Ensemble spread</text><text x="192" y="339" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">0.140</text><text x="302" y="339" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">0.016</text><text x="418" y="339" fill="#465c66" font-size="6.1" font-weight="normal" text-anchor="start">6.7%</text><text x="23" y="351" fill="#117a73" font-size="6.1" font-weight="bold" text-anchor="start">Ensemble NLL variance</text><text x="192" y="351" fill="#117a73" font-size="6.1" font-weight="bold" text-anchor="start">0.139</text><text x="302" y="351" fill="#117a73" font-size="6.1" font-weight="bold" text-anchor="start">0.100</text><text x="418" y="351" fill="#117a73" font-size="6.1" font-weight="bold" text-anchor="start">89.0%</text></svg>

@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180mm" height="118.180556mm" viewBox="0 0 510.236220 335" font-family="Liberation Sans, Arial, sans-serif"><title>Planned benchtop validation and simulation reference</title><rect width="510.23622047244095" height="335" fill="white"/><text x="8" y="15" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">a</text><text x="21" y="14.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">Proposed perfusion and imaging platform</text><path d="M67,86 H108 C117,86 112,105 129,105 H192" fill="none" stroke="#226792" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M257,51 H359 V62" fill="none" stroke="#117a73" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><line x1="359" y1="56" x2="359" y2="62" stroke="#117a73" stroke-width="0.8" stroke-linecap="round"/><path d="M359,62 L357.6146624733756,59.339015231662145 360.3853375266244,59.339015231662145 Z" fill="#117a73" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M382,81 H419 V100" fill="none" stroke="#b8502b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><line x1="419" y1="94" x2="419" y2="100" stroke="#b8502b" stroke-width="0.8" stroke-linecap="round"/><path d="M419,100 L417.6146624733756,97.33901523166215 420.3853375266244,97.33901523166215 Z" fill="#b8502b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M417,123 V132 H288 V110" fill="none" stroke="#b8502b" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/><line x1="288" y1="116" x2="288" y2="110" stroke="#b8502b" stroke-width="0.8" stroke-linecap="round"/><path d="M288,110 L289.3853375266244,112.66098476833785 286.6146624733756,112.66098476833785 Z" fill="#b8502b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M21,97 l58,0 10,-7 -58,0 Z" fill="#e1e9e9" stroke="#465c66" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M21,97 h58 v10 h-58 Z" fill="#d4dfe1" stroke="#465c66" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="32" y="78" width="35" height="12" rx="2" fill="#e6f2f4" stroke="#226792" stroke-width="0.9"/><line x1="37" y1="79" x2="37" y2="83" stroke="#226792" stroke-width="0.5" stroke-linecap="round"/><line x1="42" y1="79" x2="42" y2="83" stroke="#226792" stroke-width="0.5" stroke-linecap="round"/><line x1="47" y1="79" x2="47" y2="83" stroke="#226792" stroke-width="0.5" stroke-linecap="round"/><line x1="52" y1="79" x2="52" y2="83" stroke="#226792" stroke-width="0.5" stroke-linecap="round"/><line x1="57" y1="79" x2="57" y2="83" stroke="#226792" stroke-width="0.5" stroke-linecap="round"/><line x1="62" y1="79" x2="62" y2="83" stroke="#226792" stroke-width="0.5" stroke-linecap="round"/><line x1="16" y1="84" x2="34" y2="84" stroke="#465c66" stroke-width="1.6" stroke-linecap="round"/><line x1="16" y1="80" x2="16" y2="88" stroke="#465c66" stroke-width="1.6" stroke-linecap="round"/><path d="M67,81 L72,84 67,87 Z" fill="#226792" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><text x="18" y="124" fill="#192e39" font-size="6.2" font-weight="bold" text-anchor="start">Perfusion pump</text><text x="18" y="135" fill="#465c66" font-size="5.85" font-weight="normal" text-anchor="start">0.025–0.10 mm/s</text><rect x="104" y="83" width="11" height="8" fill="white" stroke="#226792" stroke-width="0.8"/><line x1="109" y1="82" x2="113" y2="66" stroke="#465c66" stroke-width="0.55" stroke-linecap="round"/><text x="92" y="61" fill="#192e39" font-size="6" font-weight="normal" text-anchor="start">Flow sensor</text><path d="M159,114 l86,18 65,-28 -84,-16 Z" fill="#e0e7e8" stroke="#9eb0b5" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M159,114 v7 l87,18 v-7 Z" fill="#cbd7da" stroke="#9eb0b5" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M246,132 l64,-28 v7 l-64,28 Z" fill="#d7e1e2" stroke="#9eb0b5" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(193 91) rotate(-20)"><ellipse cx="-4" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="-2" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="2" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="4" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/></g><g transform="translate(278 98) rotate(-20)"><ellipse cx="-4" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="-2" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="0" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="2" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/><ellipse cx="4" cy="0" rx="9" ry="16" fill="none" stroke="#b77842" stroke-width="1.05"/></g><path d="M198,103 l42,-12 27,8 -42,13 Z" fill="#e5f3f4" stroke="#226792" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/><path d="M203,103 l24,-5 16,0 M227,98 l9,-5" fill="none" stroke="#226792" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(220 100) scale(0.55)"><circle cx="-3" cy="-0.4" r="1.8" fill="#117a73" stroke="white" stroke-width="0.25"/><circle cx="-1" cy="-2" r="1.8" fill="#117a73" stroke="white" stroke-width="0.25"/><circle cx="1.7" cy="-2.4" r="1.45" fill="#117a73" stroke="white" stroke-width="0.25"/><circle cx="3.3" cy="-0.4" r="1.5" fill="#117a73" stroke="white" stroke-width="0.25"/><circle cx="1.8" cy="1.6" r="1.9" fill="#117a73" stroke="white" stroke-width="0.25"/><circle cx="-1.1" cy="1.5" r="1.75" fill="#117a73" stroke="white" stroke-width="0.25"/><circle cx="0.2" cy="-0.2" r="1.8" fill="#117a73" stroke="white" stroke-width="0.25"/></g><path d="M230,62 l-14,32 35,1 -12,-33 Z" fill="#eef5f5" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="222" y="40" width="29" height="15" rx="1" fill="#d5e0e2" stroke="#465c66" stroke-width="0.8"/><path d="M227,55 h17 l-3,9 h-11 Z" fill="#94a7ad" stroke="#465c66" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/><text x="183" y="33" fill="#192e39" font-size="6.2" font-weight="bold" text-anchor="start">Optical camera, ≥10 fps</text><text x="168" y="153" fill="#192e39" font-size="6.2" font-weight="bold" text-anchor="start">Coil array and transparent PDMS bifurcation</text><rect x="337" y="63" width="43" height="25" rx="1.5" fill="#d8e4e5" stroke="#465c66" stroke-width="1"/><rect x="340" y="66" width="37" height="18" fill="#f8fbfb" stroke="#465c66" stroke-width="0.4"/><path d="M342,79 q12,-1 17,-7 l13,-2 M357,75 l13,5" fill="none" stroke="#117a73" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="357" y1="89" x2="357" y2="94" stroke="#465c66" stroke-width="2" stroke-linecap="round"/><line x1="350" y1="95" x2="365" y2="95" stroke="#465c66" stroke-width="1.6" stroke-linecap="round"/><text x="324" y="47" fill="#192e39" font-size="6.2" font-weight="bold" text-anchor="start">Control workstation</text><rect x="401" y="101" width="42" height="6" fill="#f3e7db" stroke="#927251" stroke-width="0.6"/><circle cx="407" cy="104" r="1.1" fill="#b8502b" stroke="none" stroke-width="0.6"/><line x1="414" y1="104" x2="435" y2="104" stroke="#aa8969" stroke-width="0.6" stroke-linecap="round"/><rect x="401" y="108" width="42" height="6" fill="#f3e7db" stroke="#927251" stroke-width="0.6"/><circle cx="407" cy="111" r="1.1" fill="#b8502b" stroke="none" stroke-width="0.6"/><line x1="414" y1="111" x2="435" y2="111" stroke="#aa8969" stroke-width="0.6" stroke-linecap="round"/><rect x="401" y="115" width="42" height="6" fill="#f3e7db" stroke="#927251" stroke-width="0.6"/><circle cx="407" cy="118" r="1.1" fill="#b8502b" stroke="none" stroke-width="0.6"/><line x1="414" y1="118" x2="435" y2="118" stroke="#aa8969" stroke-width="0.6" stroke-linecap="round"/><text x="385" y="147" fill="#192e39" font-size="6.2" font-weight="bold" text-anchor="start">Current amplifiers</text><line x1="8" y1="166" x2="502" y2="166" stroke="#cad5d8" stroke-width="0.55" stroke-linecap="round"/><text x="8" y="181" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">b</text><text x="21" y="180.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">Simulation reference</text><text x="270" y="181" fill="#192e39" font-size="9" font-weight="bold" text-anchor="start">c</text><text x="283" y="180.8" fill="#192e39" font-size="7" font-weight="bold" text-anchor="start">Planned physical measurements</text><g transform="translate(8 197)"><defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="plot65figure_1">
+  <g id="plot65patch_1">
+   <path d="M 0 98  L 238 98  L 238 0  L 0 0  L 0 98  z " style="fill: none"/>
+  </g>
+  <g id="plot65axes_1">
+   <g id="plot65patch_2">
+    <path d="M 55 74  L 232 74  L 232 4  L 55 4  L 55 74  z " style="fill: none"/>
+   </g>
+   <g id="plot65matplotlib.axis_1">
+    <g id="plot65xtick_1">
+     <g id="plot65line2d_1">
+      <path d="M 55 74  L 55 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_2">
+      <defs>
+       <path id="plot65m8a9512aa8f" d="M 0 0  L 0 2  " style="stroke: #465c66; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="55" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_1">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="55" y="81.985781" transform="rotate(-0 55 81.985781)">30</text>
+     </g>
+    </g>
+    <g id="plot65xtick_2">
+     <g id="plot65line2d_3">
+      <path d="M 83.548387 74  L 83.548387 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_4">
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="83.548387" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_2">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="83.548387" y="81.985781" transform="rotate(-0 83.548387 81.985781)">40</text>
+     </g>
+    </g>
+    <g id="plot65xtick_3">
+     <g id="plot65line2d_5">
+      <path d="M 112.096774 74  L 112.096774 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_6">
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="112.096774" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_3">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="112.096774" y="81.985781" transform="rotate(-0 112.096774 81.985781)">50</text>
+     </g>
+    </g>
+    <g id="plot65xtick_4">
+     <g id="plot65line2d_7">
+      <path d="M 140.645161 74  L 140.645161 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_8">
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="140.645161" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_4">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="140.645161" y="81.985781" transform="rotate(-0 140.645161 81.985781)">60</text>
+     </g>
+    </g>
+    <g id="plot65xtick_5">
+     <g id="plot65line2d_9">
+      <path d="M 169.193548 74  L 169.193548 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_10">
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="169.193548" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_5">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="169.193548" y="81.985781" transform="rotate(-0 169.193548 81.985781)">70</text>
+     </g>
+    </g>
+    <g id="plot65xtick_6">
+     <g id="plot65line2d_11">
+      <path d="M 197.741935 74  L 197.741935 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_12">
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="197.741935" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_6">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="197.741935" y="81.985781" transform="rotate(-0 197.741935 81.985781)">80</text>
+     </g>
+    </g>
+    <g id="plot65xtick_7">
+     <g id="plot65line2d_13">
+      <path d="M 226.290323 74  L 226.290323 4  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #cad5d8; stroke-width: 0.4; stroke-linecap: square"/>
+     </g>
+     <g id="plot65line2d_14">
+      <g>
+       <use xlink:href="#plot65m8a9512aa8f" x="226.290323" y="74" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_7">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #465c66" x="226.290323" y="81.985781" transform="rotate(-0 226.290323 81.985781)">90</text>
+     </g>
+    </g>
+    <g id="plot65text_8">
+     <text style="font-size: 6px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #192e39" x="143.5" y="91.475156" transform="rotate(-0 143.5 91.475156)">Simulated safe success (%)</text>
+    </g>
+   </g>
+   <g id="plot65matplotlib.axis_2">
+    <g id="plot65ytick_1">
+     <g id="plot65line2d_15">
+      <defs>
+       <path id="plot65mcc5adeab78" d="M 0 0  L -2 0  " style="stroke: #465c66; stroke-width: 0.5"/>
+      </defs>
+      <g>
+       <use xlink:href="#plot65mcc5adeab78" x="55" y="7.181818" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_9">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="51" y="9.174709" transform="rotate(-0 51 9.174709)">Weak (40)</text>
+     </g>
+    </g>
+    <g id="plot65ytick_2">
+     <g id="plot65line2d_16">
+      <g>
+       <use xlink:href="#plot65mcc5adeab78" x="55" y="28.393939" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_10">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="51" y="30.38683" transform="rotate(-0 51 30.38683)">Strong (40)</text>
+     </g>
+    </g>
+    <g id="plot65ytick_3">
+     <g id="plot65line2d_17">
+      <g>
+       <use xlink:href="#plot65mcc5adeab78" x="55" y="49.606061" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_11">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="51" y="51.598951" transform="rotate(-0 51 51.598951)">Pulsatile (40)</text>
+     </g>
+    </g>
+    <g id="plot65ytick_4">
+     <g id="plot65line2d_18">
+      <g>
+       <use xlink:href="#plot65mcc5adeab78" x="55" y="70.818182" style="fill: #465c66; stroke: #465c66; stroke-width: 0.5"/>
+      </g>
+     </g>
+     <g id="plot65text_12">
+      <text style="font-size: 5.5px; font-family: 'Liberation Sans'; text-anchor: end; fill: #465c66" x="51" y="72.811072" transform="rotate(-0 51 72.811072)">All (120)</text>
+     </g>
+    </g>
+   </g>
+   <g id="plot65LineCollection_1">
+    <path d="M 83.548387 7.181818  L 169.193548 7.181818  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #226792"/>
+   </g>
+   <g id="plot65line2d_19">
+    <defs>
+     <path id="plot65mcf166432a9" d="M 0 1.8  L 0 -1.8  " style="stroke: #226792"/>
+    </defs>
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65mcf166432a9" x="83.548387" y="7.181818" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65line2d_20">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65mcf166432a9" x="169.193548" y="7.181818" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65LineCollection_2">
+    <path d="M 112.096774 28.393939  L 197.741935 28.393939  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #226792"/>
+   </g>
+   <g id="plot65line2d_21">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65mcf166432a9" x="112.096774" y="28.393939" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65line2d_22">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65mcf166432a9" x="197.741935" y="28.393939" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65LineCollection_3">
+    <path d="M 119.233871 49.606061  L 204.879032 49.606061  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #226792"/>
+   </g>
+   <g id="plot65line2d_23">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65mcf166432a9" x="119.233871" y="49.606061" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65line2d_24">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65mcf166432a9" x="204.879032" y="49.606061" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65LineCollection_4">
+    <path d="M 124.001452 70.818182  L 173.961129 70.818182  " clip-path="url(#plot65p7573c14e54)" style="fill: none; stroke: #117a73"/>
+   </g>
+   <g id="plot65line2d_25">
+    <defs>
+     <path id="plot65meefddcc340" d="M 0 1.8  L 0 -1.8  " style="stroke: #117a73"/>
+    </defs>
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65meefddcc340" x="124.001452" y="70.818182" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot65line2d_26">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65meefddcc340" x="173.961129" y="70.818182" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot65line2d_27">
+    <defs>
+     <path id="plot65m2ce3cda60a" d="M 0 1.7  C 0.450845 1.7 0.883286 1.520877 1.202082 1.202082  C 1.520877 0.883286 1.7 0.450845 1.7 0  C 1.7 -0.450845 1.520877 -0.883286 1.202082 -1.202082  C 0.883286 -1.520877 0.450845 -1.7 0 -1.7  C -0.450845 -1.7 -0.883286 -1.520877 -1.202082 -1.202082  C -1.520877 -0.883286 -1.7 -0.450845 -1.7 0  C -1.7 0.450845 -1.520877 0.883286 -1.202082 1.202082  C -0.883286 1.520877 -0.450845 1.7 0 1.7  z " style="stroke: #226792"/>
+    </defs>
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65m2ce3cda60a" x="126.370968" y="7.181818" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65line2d_28">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65m2ce3cda60a" x="154.919355" y="28.393939" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65line2d_29">
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65m2ce3cda60a" x="162.056452" y="49.606061" style="fill: #226792; stroke: #226792"/>
+    </g>
+   </g>
+   <g id="plot65line2d_30">
+    <defs>
+     <path id="plot65m6572f60851" d="M 0 1.7  C 0.450845 1.7 0.883286 1.520877 1.202082 1.202082  C 1.520877 0.883286 1.7 0.450845 1.7 0  C 1.7 -0.450845 1.520877 -0.883286 1.202082 -1.202082  C 0.883286 -1.520877 0.450845 -1.7 0 -1.7  C -0.450845 -1.7 -0.883286 -1.520877 -1.202082 -1.202082  C -1.520877 -0.883286 -1.7 -0.450845 -1.7 0  C -1.7 0.450845 -1.520877 0.883286 -1.202082 1.202082  C -0.883286 1.520877 -0.450845 1.7 0 1.7  z " style="stroke: #117a73"/>
+    </defs>
+    <g clip-path="url(#plot65p7573c14e54)">
+     <use xlink:href="#plot65m6572f60851" x="147.782258" y="70.818182" style="fill: #117a73; stroke: #117a73"/>
+    </g>
+   </g>
+   <g id="plot65patch_3">
+    <path d="M 55 74  L 55 4  " style="fill: none; stroke: #465c66; stroke-width: 0.55; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="plot65patch_4">
+    <path d="M 55 74  L 232 74  " style="fill: none; stroke: #465c66; stroke-width: 0.55; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="plot65p7573c14e54">
+   <rect x="55" y="4" width="177" height="70"/>
+  </clipPath>
+ </defs>
+</g><text x="16" y="311" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Points show task means and whiskers show 95% bootstrap CIs.</text><text x="16" y="322" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Parentheses give the number of simulation tasks.</text><text x="282" y="203" fill="#192e39" font-size="6.3" font-weight="bold" text-anchor="start">Calibrate actuation</text><text x="282" y="212" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Measure coil degrees of freedom and independent channels.</text><text x="282" y="227" fill="#192e39" font-size="6.3" font-weight="bold" text-anchor="start">Measure interference</text><text x="282" y="236" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Sweep pair spacing from 0.5 to 6 mm.</text><text x="282" y="251" fill="#192e39" font-size="6.3" font-weight="bold" text-anchor="start">Check catheter access</text><text x="282" y="260" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Verify accessible lumen and release timing.</text><text x="282" y="275" fill="#192e39" font-size="6.3" font-weight="bold" text-anchor="start">Acquire microscopy</text><text x="282" y="284" fill="#465c66" font-size="5.8" font-weight="normal" text-anchor="start">Record approach, bifurcation passage and arrival.</text><text x="282" y="308" fill="#b8502b" font-size="6.4" font-weight="bold" text-anchor="start">In vitro acquisition pending</text><text x="282" y="320" fill="#465c66" font-size="5.9" font-weight="normal" text-anchor="start">≥10 planned repeats per flow regime, 1–3 clusters.</text></svg>
